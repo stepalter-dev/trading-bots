@@ -16,11 +16,11 @@
   },
   "crypto": {
    "prices": {
-    "NEAR-USD": 2.9429,
-    "BTC-USD": 59279.57
+    "NEAR-USD": 2.8666,
+    "BTC-USD": 58354.1
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-11-29T02:26:58Z"
+ "updatedAt": "2026-11-29T10:50:36Z"
 }
