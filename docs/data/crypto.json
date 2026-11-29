@@ -3,13 +3,13 @@
   "cash": 3532.45228590918,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Searched NEAR Protocol news through Nov 18 (most recent coverage) and broad crypto sentiment for the current window - no fresh, dated catalyst beyond the already-priced-in issuance cut; ETF outflows and a minor NEAR AI data-exposure incident are old news already reflected in price. Fear & Greed has edged up from extreme fear (~10) to fear (~28-37) but market remains risk-off and every other watchlist name is still in DOWN trend, so no new buys are eligible. Holding NEAR unchanged (8/14 days into minimum hold, above stop, below target, existing plan stands); growth/core split stays 100%/0% since no core name qualifies to buy.",
-  "lastUpdated": "2026-11-29T14:11:42Z",
+  "lastRunNotes": "Checked for fresh NEAR catalysts and broad crypto sentiment; found nothing dated past Nov 18 beyond the already-priced-in issuance cut, old ETF outflows, and the old NEAR AI data incident. No new information changes the thesis. Every other watchlist name remains in DOWN trend, so no new swing buys are eligible this session. Holding NEAR unchanged (8/14 days into minimum hold, above stop, below target, existing plan stands); growth/core split stays 100%/0% since the only open position is growth.",
+  "lastUpdated": "2026-11-29T20:11:57Z",
   "positions": {
    "NEAR-USD": {
     "shares": 136.934459,
     "avgCost": 2.921085756812793,
-    "lastPrice": 2.9601,
+    "lastPrice": 2.9941,
     "bucket": "growth",
     "openedDate": "2026-11-21",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "BTC-USD",
    "shares": 0.02649852,
    "avgCost": 84447.72255577098,
-   "lastPrice": 59632.14
+   "lastPrice": 60391.71
   },
   "cashFreed": "2026-10-03"
  },
@@ -732,12 +732,12 @@
   },
   {
    "date": "2026-11-29",
-   "nav": 5517.96,
+   "nav": 5542.74,
    "cash": 3532.45,
-   "positionsValue": 1985.5,
-   "benchmarkNav": 4962.66,
-   "benchmarkClose": 59632.14,
-   "growthValue": 405.34,
+   "positionsValue": 2010.29,
+   "benchmarkNav": 5025.87,
+   "benchmarkClose": 60391.71,
+   "growthValue": 410.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
