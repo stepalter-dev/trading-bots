@@ -1,6 +1,6 @@
 {
  "state": {
-  "cash": 8648.0,
+  "cash": 8498.0,
   "startingCash": 10000.0,
   "holdings": {
    "yc-lyon": {
@@ -276,7 +276,7 @@
     "thesis": "AI eligibility/compliance automation for affordable-housing operators (LIHTC, Section 8 recertification), positioned as a drop-in replacement for compliance consultants. Niche but sticky government-adjacent recurring revenue with a cybersecurity-background CEO.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.65,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-ufoai": {
     "id": "yc-ufoai",
@@ -301,7 +301,7 @@
     "thesis": "Open-source agent platform reachable via Slack/iMessage/terminal, positioned as team-wide agent infrastructure. Two-person team in an already crowded 'agent OS' category makes this the most speculative of this week's picks.",
     "pRaise12m": 0.2,
     "pAlive12m": 0.5,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-keres": {
     "id": "yc-keres",
@@ -326,7 +326,7 @@
     "thesis": "Reusable, jet-class drone/cruise-missile interceptor aimed at the fast-growing counter-UAS market, positioned as a cheaper alternative to million-dollar missiles (cf. Anduril Roadrunner, Army Coyote). Already shows ~$125K raised pre-YC and a 3-person team; defense-tech capital is flowing freely in 2026, giving it a credible shot at a priced seed round.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.8,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-grep-ai": {
     "id": "yc-grep-ai",
@@ -351,7 +351,7 @@
     "thesis": "Builds 'self-improving' agents that convert repetitive ops work into code and save frontier-model reasoning for exceptions, with a named live customer (IG, a UK brokerage, using it for compliance-alert review). A 6-person team and a concrete enterprise logo at this stage is unusually strong traction for a YC F26 candidate, de-risking the next raise.",
     "pRaise12m": 0.45,
     "pAlive12m": 0.85,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-orca-aerospace": {
     "id": "yc-orca-aerospace",
@@ -376,7 +376,7 @@
     "thesis": "Onboard AI 'operators' that let satellites make mission decisions autonomously instead of relying on ground control, sold to spacecraft manufacturers/operators. Good timing as satellite constellations scale and ground-ops costs become the bottleneck; 5-person team is relatively large for this stage, suggesting real buildout already underway.",
     "pRaise12m": 0.25,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-archangel-health": {
     "id": "yc-archangel-health",
@@ -401,7 +401,7 @@
     "thesis": "Sources and de-identifies physician-graded clinical data to license to medical-AI developers, and helps health systems post-train models on their own data under HIPAA. Addresses the real scarcity of high-quality labeled clinical data for medical AI, but as a 2-person team it needs to land data-licensing customers quickly to prove the model.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.7,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-deploy": {
     "id": "yc-deploy",
@@ -426,7 +426,7 @@
     "thesis": "Robotics-as-a-service deployment layer that lets customers pay for robot labor as an opex line rather than buying hardware, hardware-agnostic across robot makers. Timely wedge (robotics deployment is genuinely underserved) but thin team of two and a capital-intensive services model make this the most speculative pick this week; sized as the smallest cheque.",
     "pRaise12m": 0.2,
     "pAlive12m": 0.6,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-boat": {
     "id": "yc-boat",
@@ -451,7 +451,7 @@
     "thesis": "Cloud VMs purpose-built for AI coding agents (Claude Code, Codex, OpenCode) with disk-level forking and a CLI/SDK -- rides the same agent-sandbox wave as E2B/Daytona. Infra picks-and-shovels plays in this space have been raising quickly; team of 3, real product with published pricing.",
     "pRaise12m": 0.4,
     "pAlive12m": 0.8,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-sona8": {
     "id": "yc-sona8",
@@ -476,7 +476,7 @@
     "thesis": "AI voice agents interview employees to map workflows for consulting/PE/transformation teams; already has a named pilot (several hundred interviews at a professional services firm) and MIT Sandbox backing. Team of 4 (founders + founding engineer) is more de-risked than typical solo YC teams.",
     "pRaise12m": 0.4,
     "pAlive12m": 0.82,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-openseo": {
     "id": "yc-openseo",
@@ -501,7 +501,7 @@
     "thesis": "Open-source Semrush/Ahrefs alternative (MIT licensed, self-host or $10/mo) with an MCP server for agent-driven SEO workflows. Real GitHub traction claimed and a clean open-core monetization path, though data is a thin layer over DataForSEO so differentiation risk is real.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-11-30"
    },
    "yc-sintropix": {
     "id": "yc-sintropix",
@@ -1002,28 +1002,135 @@
     "pRaise12m": 0.15,
     "pAlive12m": 0.5,
     "lastChecked": "2026-11-23"
+   },
+   "yc-risklytics": {
+    "id": "yc-risklytics",
+    "name": "Risklytics",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/risklytics",
+    "website": "https://www.risklytics.com",
+    "oneLiner": "Insurance for Frontier Tech",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/risklytics.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-11-30",
+    "tranches": [
+     {
+      "amount": 40.0,
+      "valuation": 18000000.0,
+      "date": "2026-11-30"
+     }
+    ],
+    "entryValuation": 18000000.0,
+    "markValuation": 18000000.0,
+    "status": "active",
+    "thesis": "Insurance brokerage for frontier AI/robotics firms, a real gap now that standard CGL policies carry AI exclusions. Already launched publicly with licensed-human review layered on AI intake, but it's a 2-person team entering a slow, compliance-heavy sales cycle.",
+    "pRaise12m": 0.25,
+    "pAlive12m": 0.7,
+    "lastChecked": "2026-11-30"
+   },
+   "yc-elimentary": {
+    "id": "yc-elimentary",
+    "name": "Elimentary",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/elimentary",
+    "website": "https://www.elimentary.com",
+    "oneLiner": "AI agents that run middle and back office for private credit funds",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/elimentary.json",
+    "teamSizeAtEntry": 3,
+    "investedDate": "2026-11-30",
+    "tranches": [
+     {
+      "amount": 40.0,
+      "valuation": 22000000.0,
+      "date": "2026-11-30"
+     }
+    ],
+    "entryValuation": 22000000.0,
+    "markValuation": 22000000.0,
+    "status": "active",
+    "thesis": "AI agents automating private-credit fund back-office work (NAV calcs, loan tape cracking); press reports a live multiyear customer relationship already in production, a strong signal at this stage. Market is validated but getting crowded (Ellis AI just raised a $10M seed in the same niche).",
+    "pRaise12m": 0.4,
+    "pAlive12m": 0.78,
+    "lastChecked": "2026-11-30"
+   },
+   "yc-armorer-labs": {
+    "id": "yc-armorer-labs",
+    "name": "Armorer Labs",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/armorer-labs",
+    "website": "https://armorerlabs.com",
+    "oneLiner": "Continuous security verification for AI in regulated industries",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/armorer-labs.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-11-30",
+    "tranches": [
+     {
+      "amount": 35.0,
+      "valuation": 17000000.0,
+      "date": "2026-11-30"
+     }
+    ],
+    "entryValuation": 17000000.0,
+    "markValuation": 17000000.0,
+    "status": "active",
+    "thesis": "Continuous security verification that confirms AI-agent exploit fixes actually hold without breaking legitimate workflows, aimed at regulated industries. Ex-AWS founders and a notable security adviser (Paul Vixie) help credibility, though AI-agent security is now a very crowded YC category.",
+    "pRaise12m": 0.3,
+    "pAlive12m": 0.72,
+    "lastChecked": "2026-11-30"
+   },
+   "yc-definite": {
+    "id": "yc-definite",
+    "name": "Definite",
+    "source": "YC Winter 2027",
+    "url": "https://www.ycombinator.com/companies/definite",
+    "website": "https://www.usedefinite.com",
+    "oneLiner": "Connect operational data with finance to see what drives the numbers.",
+    "ycApi": "https://yc-oss.github.io/api/batches/winter-2027/definite.json",
+    "teamSizeAtEntry": 4,
+    "investedDate": "2026-11-30",
+    "tranches": [
+     {
+      "amount": 35.0,
+      "valuation": 20000000.0,
+      "date": "2026-11-30"
+     }
+    ],
+    "entryValuation": 20000000.0,
+    "markValuation": 20000000.0,
+    "status": "active",
+    "thesis": "Read-only data layer that normalizes finance-system records so teams can build back-office/reporting agents on top, with an initial regulatory-reporting push for banks. Founders are Waterloo grads with BitGo/Meta backgrounds, a stronger-than-average pedigree for this stage.",
+    "pRaise12m": 0.3,
+    "pAlive12m": 0.75,
+    "lastChecked": "2026-11-30"
    }
   },
   "seen": [
    "gh-amosblomqvist/learnharness",
    "gh-anefzaoui/misterdownloadmanager",
+   "gh-anhao/ai-pose-gallery-zh",
    "gh-ccch1mneyyy/dsh-go",
    "gh-ebony-vinyl/dsh-our-free-model",
+   "gh-erkamyaman/rust-anything",
    "gh-gathin23/cleanyourtv",
    "gh-google-research/harness2",
    "gh-heydamir/unslop",
    "gh-horizon-rust/horizon",
    "gh-itsnotrexed/leonida",
+   "gh-jakeschincariol/day-trader-skill",
    "gh-jakeschincariol/replica-skill",
    "gh-janestreet/agent_skills",
    "gh-juneyaooo/rea-video",
    "gh-kingcharleslzy-ai/dsh-purge",
    "gh-knifelemon/filee",
    "gh-l0ng-ai/openidea",
+   "gh-lee-xeo/claude-cage",
    "gh-libracoder/kiri",
+   "gh-marvisak/victory",
    "gh-minireel/hghub",
    "gh-niko1221/strata",
+   "gh-patch-gg/pixelfx",
    "gh-pengchujin/aerial-tv",
+   "gh-routinemiku/apkstart",
    "gh-seedds/nxnative",
    "gh-storytold/craft-anything",
    "gh-storytold/filmcraft",
@@ -1034,6 +1141,7 @@
    "gh-tangency-labs/solidcraft",
    "gh-wangzan101/mika",
    "gh-wheresryan22/anatomy",
+   "gh-xiaoyang111222/cn-math-taxonomy",
    "gh-yetone/magpie",
    "gh-zagitta/gpu-unlock",
    "gh-zortos293/lichii",
@@ -1109,6 +1217,14 @@
    "hn-50561515",
    "hn-50590279",
    "hn-50599762",
+   "hn-50638503",
+   "hn-50655868",
+   "hn-50656036",
+   "hn-50658191",
+   "hn-50667726",
+   "hn-50669673",
+   "hn-50677091",
+   "hn-50681616",
    "ph-1203994",
    "ph-1238671",
    "ph-1249438",
@@ -1161,6 +1277,7 @@
    "ph-1299785",
    "ph-1302640",
    "ph-1302760",
+   "ph-1302938",
    "ph-1306739",
    "ph-1307253",
    "ph-1307385",
@@ -1178,16 +1295,27 @@
    "ph-1316260",
    "ph-1317808",
    "ph-1318840",
+   "ph-1321761",
    "ph-1322636",
    "ph-1322851",
    "ph-1323133",
+   "ph-1325736",
+   "ph-1328322",
+   "ph-1329055",
+   "ph-1330034",
+   "ph-1332717",
+   "ph-1334942",
+   "yc-0security",
    "yc-adalat-ai",
    "yc-agent-relay",
    "yc-altair-health",
    "yc-antimattr",
+   "yc-anyalpha",
    "yc-anywhere",
    "yc-archangel-health",
+   "yc-armorer-labs",
    "yc-asakana",
+   "yc-ascenix",
    "yc-aviern",
    "yc-axiomat",
    "yc-biomes",
@@ -1203,8 +1331,10 @@
    "yc-covera",
    "yc-cyclon",
    "yc-deepmark",
+   "yc-definite",
    "yc-deploy",
    "yc-dydema",
+   "yc-elimentary",
    "yc-everyapp",
    "yc-fire-wallet",
    "yc-frontrunner",
@@ -1225,12 +1355,14 @@
    "yc-linklane",
    "yc-liquid-energy",
    "yc-lucebox",
+   "yc-lux-foods",
    "yc-lyon",
    "yc-melty-gg",
    "yc-metalcraft",
    "yc-munito-ai",
    "yc-native",
    "yc-neomatter",
+   "yc-nodus-compute",
    "yc-nuum-robotics",
    "yc-open-actuation",
    "yc-openhack",
@@ -1253,6 +1385,8 @@
    "yc-reconero",
    "yc-reific",
    "yc-rhem-labs",
+   "yc-rightnow",
+   "yc-risklytics",
    "yc-rivereditor",
    "yc-rook-space",
    "yc-rote",
@@ -1272,8 +1406,10 @@
    "yc-taanai",
    "yc-talos-us",
    "yc-telamont",
+   "yc-tesser",
    "yc-the-agentic-data-co",
    "yc-the-company-company",
+   "yc-theo",
    "yc-tilion",
    "yc-tilo",
    "yc-tire-swing",
@@ -1290,8 +1426,8 @@
    "yc-vyra",
    "yc-xulux"
   ],
-  "lastUpdated": "2026-11-23T00:13:04Z",
-  "lastRunNotes": "Researched Caladh, Halmos Labs, TrueMile, Reason Machines, Rook Space, Xulux, OpenLake and the Dettato Show HN post, plus checked in on the 10 oldest holdings (Lyon, herdr, Forward, Agent Relay, Rystic, Talos, Whiteboard, Veltha, Hopper, Tilion). Backed Caladh (DARPA-pedigree maritime counter-drone founder, timely defense tailwind), Halmos Labs (automated biotech R&D with $500k already raised), TrueMile (AI trucking dispatch with reported revenue-per-mile gains, though crowded vertical), and a small speculative cheque into the Dettato audio-to-MIDI Show HN project given its strong 308-point reception. No new verified funding/shutdown events surfaced for the checked holdings beyond their original YC seed rounds (herdr's $6M seed and Tilion's $500k YC deal both predate or match our entry marks, so no update filed); skipped Reason Machines due to conflicting YC-batch/product-name signals."
+  "lastUpdated": "2026-11-30T00:12:36Z",
+  "lastRunNotes": "Checked all 10 holdings due this cycle (Tire Swing, UFO.ai, Keres, Grep AI, Orca Aerospace, Archangel Health, Deploy, Boat, Sona8, OpenSEO) via web search; found no verified raises, acquisitions, or shutdowns beyond their original ~US$125K YC deals already reflected in cost basis, so no marks changed. Backed four YC Fall 2026 B2B picks with real early traction in underserved enterprise niches: Risklytics (frontier-tech insurance brokerage, already launched with carrier relationships), Elimentary (AI back-office agents for private credit, has a live multiyear customer per press coverage), Armorer Labs (continuous AI-agent security verification with a notable security-industry adviser), and Definite (read-only finance data layer built by Waterloo/BitGo/Meta alumni). No own-research pick this week; stayed within the candidates list."
  },
  "nav_history": [
   {
@@ -1356,6 +1492,13 @@
    "cash": 8648.0,
    "holdingsValue": 1352.0,
    "deployed": 1352.0
+  },
+  {
+   "date": "2026-11-30",
+   "nav": 10000.0,
+   "cash": 8498.0,
+   "holdingsValue": 1502.0,
+   "deployed": 1502.0
   }
  ],
  "deals": [
@@ -1878,6 +2021,58 @@
    "pAlive12m": 0.5,
    "thesis": "Solo/small-team research project claiming a 60x more efficient audio-to-MIDI model, with strong Show HN reception (308 points, 70 comments) suggesting real technical differentiation versus incumbents like Spotify's Basic Pitch. Pre-company stage and unverified business plan, so a small speculative cheque.",
    "url": "https://news.ycombinator.com/item?id=50526023"
+  },
+  {
+   "type": "invest",
+   "id": "yc-risklytics",
+   "name": "Risklytics",
+   "source": "YC Fall 2026",
+   "date": "2026-11-30T00:12:36Z",
+   "amount": 40.0,
+   "valuation": 18000000.0,
+   "pRaise12m": 0.25,
+   "pAlive12m": 0.7,
+   "thesis": "Insurance brokerage for frontier AI/robotics firms, a real gap now that standard CGL policies carry AI exclusions. Already launched publicly with licensed-human review layered on AI intake, but it's a 2-person team entering a slow, compliance-heavy sales cycle.",
+   "url": "https://www.ycombinator.com/companies/risklytics"
+  },
+  {
+   "type": "invest",
+   "id": "yc-elimentary",
+   "name": "Elimentary",
+   "source": "YC Fall 2026",
+   "date": "2026-11-30T00:12:36Z",
+   "amount": 40.0,
+   "valuation": 22000000.0,
+   "pRaise12m": 0.4,
+   "pAlive12m": 0.78,
+   "thesis": "AI agents automating private-credit fund back-office work (NAV calcs, loan tape cracking); press reports a live multiyear customer relationship already in production, a strong signal at this stage. Market is validated but getting crowded (Ellis AI just raised a $10M seed in the same niche).",
+   "url": "https://www.ycombinator.com/companies/elimentary"
+  },
+  {
+   "type": "invest",
+   "id": "yc-armorer-labs",
+   "name": "Armorer Labs",
+   "source": "YC Fall 2026",
+   "date": "2026-11-30T00:12:36Z",
+   "amount": 35.0,
+   "valuation": 17000000.0,
+   "pRaise12m": 0.3,
+   "pAlive12m": 0.72,
+   "thesis": "Continuous security verification that confirms AI-agent exploit fixes actually hold without breaking legitimate workflows, aimed at regulated industries. Ex-AWS founders and a notable security adviser (Paul Vixie) help credibility, though AI-agent security is now a very crowded YC category.",
+   "url": "https://www.ycombinator.com/companies/armorer-labs"
+  },
+  {
+   "type": "invest",
+   "id": "yc-definite",
+   "name": "Definite",
+   "source": "YC Winter 2027",
+   "date": "2026-11-30T00:12:36Z",
+   "amount": 35.0,
+   "valuation": 20000000.0,
+   "pRaise12m": 0.3,
+   "pAlive12m": 0.75,
+   "thesis": "Read-only data layer that normalizes finance-system records so teams can build back-office/reporting agents on top, with an initial regulatory-reporting push for banks. Founders are Waterloo grads with BitGo/Meta backgrounds, a stronger-than-average pedigree for this stage.",
+   "url": "https://www.ycombinator.com/companies/definite"
   }
  ],
  "forecasts": [
@@ -2519,6 +2714,70 @@
    "prob": 0.5,
    "made": "2026-11-23",
    "due": "2027-11-23",
+   "outcome": null
+  },
+  {
+   "id": "yc-risklytics",
+   "event": "raise_12m",
+   "prob": 0.25,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-risklytics",
+   "event": "alive_12m",
+   "prob": 0.7,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-elimentary",
+   "event": "raise_12m",
+   "prob": 0.4,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-elimentary",
+   "event": "alive_12m",
+   "prob": 0.78,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-armorer-labs",
+   "event": "raise_12m",
+   "prob": 0.3,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-armorer-labs",
+   "event": "alive_12m",
+   "prob": 0.72,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-definite",
+   "event": "raise_12m",
+   "prob": 0.3,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-definite",
+   "event": "alive_12m",
+   "prob": 0.75,
+   "made": "2026-11-30",
+   "due": "2027-11-30",
    "outcome": null
   }
  ]
