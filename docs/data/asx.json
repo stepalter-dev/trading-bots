@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "XRO has now given back its entire post-result rally (-11% below avg cost, -3.6% today, -2.7% over 5 days) with trend flipped DOWN and no fresh news found explaining the slide - this matches the horizon's own exit trigger, so selling the full position rather than waiting out a further drift. WTC stays untouched (locked in by the 14-day minimum hold with 11 days left, and far from both target and stop). Checked STO, QBE and SUN (the Wikipedia attention spike) for a fresh catalyst to redeploy into or rebalance the now growth-heavy active sleeve, but found only stale leadership/board news or no news at all - no genuine catalyst, so no new buy this session; holding cash rather than forcing a trade.",
-  "lastUpdated": "2026-11-30T00:12:09Z",
+  "lastRunNotes": "No unusual volume or fresh catalysts found across the watchlist: bank/miner day gainers (MQG, NAB, WBC, RIO, BHP) are mostly trend-DOWN with no specific news behind today's move, and the SUN.AX Wikipedia attention spike traces back to stale storm-loss/buyback coverage, not a new catalyst. WTC stays untouched (12.1% of NAV, 11 days left on its 14-day min hold, far from both target and stop). Active sleeve remains 100% growth (WTC only) with no core exposure, but forcing a core buy without a genuine catalyst would just add churn/cost, so holding entirely this session.",
+  "lastUpdated": "2026-11-30T01:12:03Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 56.22,
+    "lastPrice": 56.39,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.92
+   "lastPrice": 80.11
   },
   "cashFreed": "2026-10-05"
  },
@@ -556,12 +556,12 @@
   },
   {
    "date": "2026-11-30",
-   "nav": 10211.8,
+   "nav": 10229.87,
    "cash": 2947.8,
-   "positionsValue": 7264.0,
-   "benchmarkNav": 10126.73,
-   "benchmarkClose": 79.92,
-   "growthValue": 1236.84,
+   "positionsValue": 7282.07,
+   "benchmarkNav": 10150.81,
+   "benchmarkClose": 80.11,
+   "growthValue": 1240.58,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -888,7 +888,10 @@
    "prob": 0.45,
    "rr": 2.45,
    "exitReason": null,
-   "review": null
+   "review": {
+    "verdict": "flawed",
+    "lesson": "Entry came 4 days after the HY27 beat, after the stock had already rallied ~14.5% over 5 days and 5% that day - buying into a move that largely already happened left little room before the thesis unwound, even though the"
+   }
   }
  ]
 }
