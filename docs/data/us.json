@@ -1,11 +1,27 @@
 {
  "state": {
-  "cash": 2545.045219231581,
+  "cash": 2130.637618731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Researched today's biggest movers (GOOGL, AVGO, AMD, ORCL, INTC) but all are trend-DOWN and unbuyable regardless. Checked UP-trend momentum leaders (XOM, XLE, TSLA, AAPL) and the CRM Wikipedia attention spike (likely just Tuesday's Q3 FY27 earnings approaching, and CRM is trend-DOWN anyway) and the INTC insider buy (CEO's Nov 2 purchase, already stale/priced-in, and INTC is trend-DOWN). No fresh, dated, ticker-specific catalyst found for any buyable name. No held positions to review. Staying fully in cash in the active sleeve again this session.",
-  "lastUpdated": "2026-11-30T19:11:46Z",
-  "positions": {},
+  "lastRunNotes": "Found one fresh, dated catalyst: WSJ/Bloomberg reports today (Nov 30) that Tesla-SpaceX merger talks are advancing toward an all-stock deal by year-end/January, and CLSA upgraded TSLA to Outperform with a $520 target (from $400) the same day. TSLA is UP-trend and buyable. Took a small, disciplined growth position sized to respect the 12% cap given whole-share constraints, since the stock has already run ~16-19% in a week and valuation/deal-timing risk (Texas AG scrutiny, possible slip to 2027) argues for modest sizing rather than chasing. No other buyable name had a comparably specific, dated catalyst (XOM/XLE energy strength looks like continuing trend, not a fresh trigger), so no second trade was forced. Portfolio remains 100% in the growth bucket by necessity since this is the first active position from an all-cash start; no core position met the catalyst bar today.",
+  "lastUpdated": "2026-11-30T20:12:27Z",
+  "positions": {
+   "TSLA": {
+    "shares": 1,
+    "avgCost": 414.4076005,
+    "lastPrice": 413.201,
+    "bucket": "growth",
+    "openedDate": "2026-11-30",
+    "plan": {
+     "target": 480.0,
+     "stop": 380.0,
+     "prob": 0.45,
+     "rr": 2.01,
+     "evPct": 2.51,
+     "entryRef": 413.201
+    }
+   }
+  },
   "startingCash": 7025.0,
   "rescaled": {
    "factor": 0.15611111,
@@ -16,7 +32,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 733.586
+   "lastPrice": 732.795
   },
   "cashFreed": "2026-10-05"
  },
@@ -547,12 +563,12 @@
   },
   {
    "date": "2026-11-30",
-   "nav": 6666.16,
-   "cash": 2545.05,
-   "positionsValue": 4121.11,
-   "benchmarkNav": 6773.07,
-   "benchmarkClose": 733.586,
-   "growthValue": 0.0,
+   "nav": 6660.51,
+   "cash": 2130.64,
+   "positionsValue": 4529.87,
+   "benchmarkNav": 6765.77,
+   "benchmarkClose": 732.795,
+   "growthValue": 413.2,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -913,6 +929,28 @@
    "realizedPnL": -75.63,
    "realizedPnLPct": -16.62,
    "exitReason": "stop"
+  },
+  {
+   "id": "2026-11-30-TSLA-jheu3g",
+   "ticker": "TSLA",
+   "action": "buy",
+   "shares": 1,
+   "price": 413.407601,
+   "refPrice": 413.201,
+   "fee": 1.0,
+   "date": "2026-11-30T20:12:27Z",
+   "bucket": "growth",
+   "rationale": "Merger talks with SpaceX are reportedly advancing toward an all-stock deal by year-end/January, with a same-day CLSA price-target raise to $520; upside to a more conservative $480 target is about 2x the downside to a stop just below the pre-rally support zone around $380, so the asymmetry holds even though the stock already ran up this week.",
+   "horizon": "Reassess by Tesla's Dec 3/6 shareholder meeting or on any official merger announcement/terms; exit early if deal talks stall, terms disappoint, or price reaches target.",
+   "plan": {
+    "target": 480.0,
+    "stop": 380.0,
+    "prob": 0.45,
+    "rr": 2.01,
+    "evPct": 2.51,
+    "entryRef": 413.201
+   },
+   "sentimentSummary": "Retail and financial-media sentiment is bullish/excited on the merger talk, though some commentary flags stretched valuation (400x trailing earnings) and deal-timing risk."
   }
  ],
  "lessons": [],
