@@ -2,7 +2,8 @@
  "markets": {
   "us": {
    "prices": {
-    "SPY": 728.32
+    "TSLA": 413.73,
+    "SPY": 732.92
    },
    "benchmark": "SPY"
   },
@@ -15,11 +16,11 @@
   },
   "crypto": {
    "prices": {
-    "NEAR-USD": 2.9862,
-    "BTC-USD": 59179.72
+    "NEAR-USD": 3.0952,
+    "BTC-USD": 59417.08
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-11-30T09:56:01Z"
+ "updatedAt": "2026-11-30T23:09:17Z"
 }
