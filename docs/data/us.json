@@ -3,8 +3,8 @@
   "cash": 2545.045219231581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked today's biggest movers (TSLA +5.0%, AMZN +3.9%, META +3.0%) and the INTC insider-buy signal via web search; found no specific, dated catalyst for any of them, only stale/generic coverage, consistent with the still-thin Black Friday volume (vol_x under 0.6 across the entire watchlist, no unusual-volume signal). INTC's CEO Form 4 buy is real but INTC trend is DOWN so it's not buyable anyway. No active positions and no new trades this session; staying fully in cash in the active sleeve, 62% in the index anchor.",
-  "lastUpdated": "2026-11-27T17:11:54Z",
+  "lastRunNotes": "Searched TSLA (AI5 chip / analyst upgrade coverage was all from April 2026, not current), AMZN, XOM and general market-mover news; found no specific, dated catalyst for any of today's biggest movers, consistent with last session's finding that search results here skew stale/generic. Most buyable (trend UP) names with strong recent moves (TSLA, XOM, XLE) have no confirmed fresh news behind the move, and the rest of the strongest movers (GOOGL, NVDA, AVGO, ORCL, ADBE) are trend DOWN and not buyable anyway. No active positions and no new trades this session; staying fully in cash in the active sleeve, ~62% in the index anchor.",
+  "lastUpdated": "2026-11-30T15:13:52Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 725.93
+   "lastPrice": 730.59
   },
   "cashFreed": "2026-10-05"
  },
@@ -541,6 +541,17 @@
    "positionsValue": 4078.1,
    "benchmarkNav": 6702.39,
    "benchmarkClose": 725.93,
+   "growthValue": 0.0,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "nav": 6649.33,
+   "cash": 2545.05,
+   "positionsValue": 4104.28,
+   "benchmarkNav": 6745.41,
+   "benchmarkClose": 730.59,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
