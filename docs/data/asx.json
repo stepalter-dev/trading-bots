@@ -1,30 +1,15 @@
 {
  "state": {
-  "cash": 1943.111740532757,
+  "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Fresh, real catalyst found for WTC: 27-Nov AGM trading update reaffirmed FY27 revenue/EBITDA guidance, CargoWise revenue +11% through October, and e2open cost synergies running ahead of plan (A$64m vs A$50m FY27 target) - stock up ~15-16% on the news with trend UP, so adding a growth swing buy. XRO still has no new news and is within its 14-day minimum hold (3 days left, held toward its A$112 target) so left unchanged. WTC's prior ASIC-probe-closure news is from mid-October and stale; passed on that as a standalone reason as in prior sessions. No social-sentiment signal found for WTC specifically. Active sleeve stays growth-heavy (no fresh core catalyst found this session) with cash well above the 5% floor.",
-  "lastUpdated": "2026-11-27T04:12:35Z",
+  "lastRunNotes": "XRO has now given back its entire post-result rally (-11% below avg cost, -3.6% today, -2.7% over 5 days) with trend flipped DOWN and no fresh news found explaining the slide - this matches the horizon's own exit trigger, so selling the full position rather than waiting out a further drift. WTC stays untouched (locked in by the 14-day minimum hold with 11 days left, and far from both target and stop). Checked STO, QBE and SUN (the Wikipedia attention spike) for a fresh catalyst to redeploy into or rebalance the now growth-heavy active sleeve, but found only stale leadership/board news or no news at all - no genuine catalyst, so no new buy this session; holding cash rather than forcing a trade.",
+  "lastUpdated": "2026-11-30T00:12:09Z",
   "positions": {
-   "XRO.AX": {
-    "shares": 14,
-    "avgCost": 81.23816742857142,
-    "lastPrice": 75.41,
-    "bucket": "growth",
-    "openedDate": "2026-11-16",
-    "plan": {
-     "target": 112.0,
-     "stop": 68.0,
-     "prob": 0.45,
-     "rr": 2.45,
-     "evPct": 7.58,
-     "entryRef": 80.745
-    }
-   },
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 54.02,
+    "lastPrice": 56.22,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -47,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.28
+   "lastPrice": 79.92
   },
   "cashFreed": "2026-10-05"
  },
@@ -568,6 +553,17 @@
    "growthValue": 2244.18,
    "coreValue": 0.0,
    "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "nav": 10211.8,
+   "cash": 2947.8,
+   "positionsValue": 7264.0,
+   "benchmarkNav": 10126.73,
+   "benchmarkClose": 79.92,
+   "growthValue": 1236.84,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
   }
  ],
  "trades": [
@@ -795,6 +791,20 @@
     "entryRef": 54.02
    },
    "sentimentSummary": "No notable Reddit/Bluesky chatter found specific to today's move; mainstream coverage is matter-of-fact, not euphoric."
+  },
+  {
+   "id": "2026-11-30-XRO.AX-1phbdq",
+   "ticker": "XRO.AX",
+   "action": "sell",
+   "shares": 14,
+   "price": 72.1922,
+   "refPrice": 72.25,
+   "fee": 6.0,
+   "date": "2026-11-30T00:12:09Z",
+   "bucket": "growth",
+   "rationale": "Post-result rally (Nov 12 beat) has fully reversed - price is now below average cost (-11%), down 3.6% today and 2.7% over 5 days with trend flipped to DOWN, and no new news explains the move. The position's own horizon explicitly called for reassessment if the rally stalled or gave back gains without new news; it has given back more than that, so exiting rather than waiting for the stop.",
+   "realizedPnL": -132.64,
+   "realizedPnLPct": -11.66
   }
  ],
  "lessons": [],
@@ -861,6 +871,24 @@
     "verdict": "sound",
     "lesson": "Taking profit at the pre-set target when no fresh catalyst has emerged to justify a higher plan is the right call, even if a popular narrative (outage/buyback) is still floating around stale."
    }
+  },
+  {
+   "id": "2026-11-30-XRO.AX-1phbdq",
+   "date": "2026-11-30T00:12:09Z",
+   "ticker": "XRO.AX",
+   "bucket": "growth",
+   "entryPrice": 81.7209,
+   "exitPrice": 72.1922,
+   "pnl": -132.64,
+   "pnlPct": -11.66,
+   "daysHeld": 14,
+   "whyBought": "HY27 result (Nov 12) beat with 46% revenue growth, raised FY27 guidance and a new A$1b buyback; stock is up 5% today and 14.5% over 5 days re-rating off 12-month lows, trend now UP, and analyst consensus (Buy, targets well above current price) leaves room to the upside even after accounting for ongo",
+   "horizon": "Reassess by mid-Dec if the post-result rally stalls or gives back more than half its gains without new news; otherwise hold toward target as FY27 guidance plays out.",
+   "whySold": "Post-result rally (Nov 12 beat) has fully reversed - price is now below average cost (-11%), down 3.6% today and 2.7% over 5 days with trend flipped to DOWN, and no new news explains the move. The position's own horizon explicitly called for reassessment if the rally stalled or gave back gains witho",
+   "prob": 0.45,
+   "rr": 2.45,
+   "exitReason": null,
+   "review": null
   }
  ]
 }
