@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked today's biggest eligible (trend-UP) movers - QBE (+2.55%, mom 36%), CBA (+1.65%), ANZ (+1.67%), WOW (flat, mom 37%) - plus WTC and the broader ASX rally, but web search turned up no dated, specific catalyst behind any of them; day-trend-DOWN names (NAB, MQG, RIO, BHP, WBC) are ineligible for new buys anyway. WTC (12.1% of NAV, growth) stays untouched with 11 days left on its minimum hold and an existing plan (target A$72/stop A$47); active sleeve remains 100% growth with no core exposure, but adding a core position without a real catalyst would just add churn/cost. Holding entirely this session.",
-  "lastUpdated": "2026-11-30T03:12:04Z",
+  "lastRunNotes": "Checked the day's eligible (trend-UP) movers and the broader ASX rally (+1.04%): QBE (+2.52%, mom 36%), ANZ (+1.33%), WOW (flat, mom 37%), SUN (+0.95%, Wikipedia attention 1.9x), STO (mom 43.6%, top rank), CPU and ALL (AGM/FY26 results already digested by the market in mid-November). Web search found no fresh, dated, stock-specific catalyst for any of them today - QBE's defensive-rotation bid and Q3 update were already a week old, SUN's attention spike traces to a mid-November storm/buyback story, and CPU/ALL news is all from their AGMs/results two-plus weeks ago. WTC (12.2% of NAV, growth) stays untouched with 11 days left on its minimum hold and its existing plan (target A$72/stop A$47); no held position is without a plan. Active sleeve remains 100% growth with no core exposure, but adding a core position without a real catalyst would just add churn and cost, so holding again this session.",
+  "lastUpdated": "2026-11-30T04:12:37Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 56.27,
+    "lastPrice": 56.9,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.05
+   "lastPrice": 80.03
   },
   "cashFreed": "2026-10-05"
  },
@@ -556,12 +556,12 @@
   },
   {
    "date": "2026-11-30",
-   "nav": 10222.7,
+   "nav": 10235.06,
    "cash": 2947.8,
-   "positionsValue": 7274.9,
-   "benchmarkNav": 10143.21,
-   "benchmarkClose": 80.05,
-   "growthValue": 1237.94,
+   "positionsValue": 7287.25,
+   "benchmarkNav": 10140.68,
+   "benchmarkClose": 80.03,
+   "growthValue": 1251.8,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
