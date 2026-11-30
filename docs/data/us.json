@@ -3,8 +3,8 @@
   "cash": 2545.045219231581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Searched oil/XOM/XLE (strongest UP-trend movers by momentum), TSLA, AWS re:Invent/AMZN, and general market news for Nov 30 2026; found no specific, dated catalyst behind any move - results kept surfacing stale 2025 or early-2026 articles. Today's biggest movers (GOOGL +5.86%, AVGO +5.04%, AMD +2.28%, ORCL +3.61%, INTC +2.79%) are all trend DOWN and not buyable anyway; the UP-trend names with strong momentum (XOM, XLE, TSLA) have no confirmed fresh news to justify a new position. No held positions, no trades this session - staying fully in cash in the active sleeve.",
-  "lastUpdated": "2026-11-30T17:12:34Z",
+  "lastRunNotes": "Researched today's biggest movers (GOOGL, AVGO, AMD, ORCL, INTC) but all are trend-DOWN and unbuyable regardless. Checked UP-trend momentum leaders (XOM, XLE, TSLA, AAPL) and the CRM Wikipedia attention spike (likely just Tuesday's Q3 FY27 earnings approaching, and CRM is trend-DOWN anyway) and the INTC insider buy (CEO's Nov 2 purchase, already stale/priced-in, and INTC is trend-DOWN). No fresh, dated, ticker-specific catalyst found for any buyable name. No held positions to review. Staying fully in cash in the active sleeve again this session.",
+  "lastUpdated": "2026-11-30T19:11:46Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 732.5
+   "lastPrice": 733.586
   },
   "cashFreed": "2026-10-05"
  },
@@ -547,11 +547,11 @@
   },
   {
    "date": "2026-11-30",
-   "nav": 6660.06,
+   "nav": 6666.16,
    "cash": 2545.05,
-   "positionsValue": 4115.01,
-   "benchmarkNav": 6763.04,
-   "benchmarkClose": 732.5,
+   "positionsValue": 4121.11,
+   "benchmarkNav": 6773.07,
+   "benchmarkClose": 733.586,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
