@@ -3,8 +3,8 @@
   "cash": 2545.045219231581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Searched TSLA (AI5 chip / analyst upgrade coverage was all from April 2026, not current), AMZN, XOM and general market-mover news; found no specific, dated catalyst for any of today's biggest movers, consistent with last session's finding that search results here skew stale/generic. Most buyable (trend UP) names with strong recent moves (TSLA, XOM, XLE) have no confirmed fresh news behind the move, and the rest of the strongest movers (GOOGL, NVDA, AVGO, ORCL, ADBE) are trend DOWN and not buyable anyway. No active positions and no new trades this session; staying fully in cash in the active sleeve, ~62% in the index anchor.",
-  "lastUpdated": "2026-11-30T15:13:52Z",
+  "lastRunNotes": "Searched oil/XOM/XLE (strongest UP-trend movers by momentum), TSLA, AWS re:Invent/AMZN, and general market news for Nov 30 2026; found no specific, dated catalyst behind any move - results kept surfacing stale 2025 or early-2026 articles. Today's biggest movers (GOOGL +5.86%, AVGO +5.04%, AMD +2.28%, ORCL +3.61%, INTC +2.79%) are all trend DOWN and not buyable anyway; the UP-trend names with strong momentum (XOM, XLE, TSLA) have no confirmed fresh news to justify a new position. No held positions, no trades this session - staying fully in cash in the active sleeve.",
+  "lastUpdated": "2026-11-30T17:12:34Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 730.59
+   "lastPrice": 732.5
   },
   "cashFreed": "2026-10-05"
  },
@@ -547,11 +547,11 @@
   },
   {
    "date": "2026-11-30",
-   "nav": 6649.33,
+   "nav": 6660.06,
    "cash": 2545.05,
-   "positionsValue": 4104.28,
-   "benchmarkNav": 6745.41,
-   "benchmarkClose": 730.59,
+   "positionsValue": 4115.01,
+   "benchmarkNav": 6763.04,
+   "benchmarkClose": 732.5,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
