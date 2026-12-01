@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked today's standout mover PME.AX (+3.71% day, +10.42% 5d, mom12_1 -25.2%) and the held WTC.AX position for any fresh news; ASX announcements for PME show nothing newer than an Oct 21 Virtua Health contract, and WTC has nothing newer than the Nov 27 AGM update already priced in and reviewed last session. No other watchlist name had a dated, stock-specific catalyst today. Holding: no new trades. Active sleeve remains 100% growth (WTC only, 12.3% of NAV) with 29% cash - no genuine core catalyst found to rebalance toward the 35-65% band, so leaving it rather than forcing a trade.",
-  "lastUpdated": "2026-12-01T00:11:56Z",
+  "lastRunNotes": "Checked today's notable movers (PME.AX +4.26% day, CPU.AX +1.82%, QBE.AX buyback/leadership news, STO.AX Papua LNG FID status) and found no fresh, dated catalyst for any of them beyond stale news already priced in or reviewed in prior sessions - Papua LNG FID remains pending, not fired. WTC.AX (only held position, 12.4% of NAV) already has a plan, is below target and above stop, and is inside its 14-day minimum hold, so no action needed there. Active sleeve stays 100% growth / 0% core with 29% cash; no genuine core catalyst found to rebalance toward the 35-65% band, so holding rather than forcing a trade.",
+  "lastUpdated": "2026-12-01T01:11:55Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 57.52,
+    "lastPrice": 57.81,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.47
+   "lastPrice": 80.41
   },
   "cashFreed": "2026-10-05"
  },
@@ -567,12 +567,12 @@
   },
   {
    "date": "2026-12-01",
-   "nav": 10281.88,
+   "nav": 10283.73,
    "cash": 2947.8,
-   "positionsValue": 7334.08,
-   "benchmarkNav": 10196.43,
-   "benchmarkClose": 80.47,
-   "growthValue": 1265.44,
+   "positionsValue": 7335.93,
+   "benchmarkNav": 10188.83,
+   "benchmarkClose": 80.41,
+   "growthValue": 1271.82,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
