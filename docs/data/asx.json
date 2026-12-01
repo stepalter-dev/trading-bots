@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked WTC.AX (only holding) plus mover/signal names SUN.AX (Wikipedia attention 2.0x), WOW.AX, QBE.AX, WDS.AX and STO.AX (Papua LNG FID still pending, not fired). Found only stale or routine items (buy-back notices, leadership appointments, old reinsurance/results news) with no fresh, dated catalyst and no price-moving surprise. WTC.AX is within its 14-day minimum hold, above stop, below target, plan unchanged. Active sleeve stays 100% growth / 0% core with ~29% cash; no genuine core catalyst found, so holding rather than forcing a rebalance.",
-  "lastUpdated": "2026-12-01T03:11:20Z",
+  "lastRunNotes": "Checked the biggest movers (STO.AX, WDS.AX, PME.AX, CPU.AX) plus the Papua LNG FID status flagged last session. Found no fresh dated catalyst: today's gains across energy, banks and insurers track the broad +1.00% index rally (STW), not stock-specific news, and Papua LNG FID is still pending per Santos' own Q4-2026 timeline with no new confirmation. WTC.AX remains the only active-sleeve holding (within its 14-day minimum hold, above stop A$47, below target A$72, plan unchanged); no genuine core catalyst found, so holding rather than forcing a rebalance of the 100% growth / 0% core split. This is also the last session of the day with day-trading paused, so no day-trade candidates were considered.",
+  "lastUpdated": "2026-12-01T04:11:24Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 58.86,
+    "lastPrice": 58.97,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.66
+   "lastPrice": 80.86
   },
   "cashFreed": "2026-10-05"
  },
@@ -567,12 +567,12 @@
   },
   {
    "date": "2026-12-01",
-   "nav": 10325.69,
+   "nav": 10343.19,
    "cash": 2947.8,
-   "positionsValue": 7377.89,
-   "benchmarkNav": 10220.51,
-   "benchmarkClose": 80.66,
-   "growthValue": 1294.92,
+   "positionsValue": 7395.39,
+   "benchmarkNav": 10245.85,
+   "benchmarkClose": 80.86,
+   "growthValue": 1297.34,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
