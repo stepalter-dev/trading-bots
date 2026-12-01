@@ -3,13 +3,13 @@
   "cash": 2130.637618731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked TSLA (held, plan intact: target 480/stop 380/45%) - SpaceX merger talk is unchanged from prior sessions: special committees are still just discussing, no signed deal or vote, and the Dec 3 annual meeting agenda has no merger item, so no new catalyst to act on before the meeting actually happens. AMD's big day move and #1 momentum rank traces only to a generic chip-sector rally, not any dated company-specific news (no new OpenAI/AI deal found); three prior AMD round-trips lost money and this record's 40-55% confidence bucket has a 0% win rate, so passing. AVGO/NVDA/INTC are moving but all DOWN-trend (buys blocked regardless); CRM has a Wikipedia attention spike but no identifiable news behind it and CRM is also DOWN-trend. No fresh, specific catalyst found anywhere on the watchlist today, so holding with no trades. Growth/core balance unaffected (only active position is TSLA growth, well under caps).",
-  "lastUpdated": "2026-12-01T19:12:23Z",
+  "lastRunNotes": "Checked TSLA (held): SpaceX merger still stuck at special-committee stage, no signed deal, and the Dec 3 AGM agenda has no merger item, so the plan (target 480/stop 380/45%) stands unchanged with 13 days left in the min hold. AMD's +8.6% day and #1 momentum rank traces to generic chip-sector enthusiasm, not a new dated catalyst, and heavy insider selling plus 3 prior losing round-trips keep it a pass. CRM's Wikipedia attention spike and today's broad market movers (META, XOM, AVGO, INTC) turned up no specific news from today - just older/undated pieces - so no real catalyst to act on. Holding with no new trades; growth/core balance unchanged (TSLA only active position, well under the 35% sleeve target, but no name cleared both the trend filter and a genuine catalyst today).",
+  "lastUpdated": "2026-12-01T20:12:18Z",
   "positions": {
    "TSLA": {
     "shares": 1,
     "avgCost": 414.4076005,
-    "lastPrice": 422.38,
+    "lastPrice": 422.13,
     "bucket": "growth",
     "openedDate": "2026-11-30",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 738.89
+   "lastPrice": 739.23
   },
   "cashFreed": "2026-10-05"
  },
@@ -574,12 +574,12 @@
   },
   {
    "date": "2026-12-01",
-   "nav": 6703.93,
+   "nav": 6705.59,
    "cash": 2130.64,
-   "positionsValue": 4573.29,
-   "benchmarkNav": 6822.04,
-   "benchmarkClose": 738.89,
-   "growthValue": 422.38,
+   "positionsValue": 4574.95,
+   "benchmarkNav": 6825.18,
+   "benchmarkClose": 739.23,
+   "growthValue": 422.13,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
