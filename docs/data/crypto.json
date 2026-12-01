@@ -3,13 +3,13 @@
   "cash": 3532.45228590918,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No new NEAR-specific catalyst found for late Nov/Dec 2026; most recent verifiable coverage is mid-November (ETF outflows ~$7.81M over 11 sessions) with no December update located. NEAR is 10 of 14 days into its minimum hold, trading between stop ($2.45) and target ($3.85), so it stays untouched. Every other watchlist name remains DOWN trend, so no new swing buys are eligible. Active sleeve remains 100% growth (NEAR) vs 0% core, outside the 35-65% band, but there is no genuine catalyst or trend-eligible core name to force a rebalance, so holding is correct again this session.",
-  "lastUpdated": "2026-12-01T14:13:34Z",
+  "lastRunNotes": "Checked NEAR Protocol and broader crypto news for a December catalyst; found none beyond stale mid-November items (ETF outflows, no post-quantum/Universal Account ID updates since August) and a broadly bearish market (BTC near 4-month lows, risk-off sentiment). NEAR remains the only UP-trend name on the watchlist and is only 10 of 14 days into its minimum hold, trading between stop ($2.45) and target ($3.85), so it stays untouched. Every other watchlist name is DOWN-trend, so no new swing buys are trend-eligible regardless of any catalyst found. Active sleeve stays 100% growth (NEAR) vs 0% core; holding is correct again this session as there is no genuine catalyst or trend-eligible core name to act on.",
+  "lastUpdated": "2026-12-01T20:11:47Z",
   "positions": {
    "NEAR-USD": {
     "shares": 136.934459,
     "avgCost": 2.921085756812793,
-    "lastPrice": 3.2208,
+    "lastPrice": 3.2632,
     "bucket": "growth",
     "openedDate": "2026-11-21",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "BTC-USD",
    "shares": 0.02649852,
    "avgCost": 84447.72255577098,
-   "lastPrice": 60396.98
+   "lastPrice": 60463.95
   },
   "cashFreed": "2026-10-03"
  },
@@ -754,12 +754,12 @@
   },
   {
    "date": "2026-12-01",
-   "nav": 5573.92,
+   "nav": 5581.5,
    "cash": 3532.45,
-   "positionsValue": 2041.47,
-   "benchmarkNav": 5026.31,
-   "benchmarkClose": 60396.98,
-   "growthValue": 441.04,
+   "positionsValue": 2049.05,
+   "benchmarkNav": 5031.88,
+   "benchmarkClose": 60463.95,
+   "growthValue": 446.84,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -1757,7 +1757,7 @@
   },
   {
    "date": "2026-12-01",
-   "rank": 49
+   "rank": 51
   }
  ]
 }
