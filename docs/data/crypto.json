@@ -3,13 +3,13 @@
   "cash": 3532.45228590918,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Searched NEAR Protocol and broad BTC/crypto market news for fresh December catalysts; found none - latest NEAR coverage (ETF outflows vs Intents buybacks, post-quantum roadmap, gas rebate change) predates mid-November, and latest BTC coverage is a mid-November low near $62k with no new December headline. NEAR remains the only UP-trend watchlist name, is 11/14 days into its minimum hold, trading between stop ($2.45) and target ($3.85) with no trigger to add or trim. Every other name is DOWN-trend and ineligible for new swing buys. Active sleeve stays 100% growth (NEAR); holding with no trades.",
-  "lastUpdated": "2026-12-02T08:12:07Z",
+  "lastRunNotes": "Searched for fresh NEAR and BTC/crypto catalysts; found nothing dated after mid-November 2026 - NEAR coverage still the same ETF-outflows-vs-Intents-buybacks and gas-rebate/post-quantum items, and BTC market news still describes the mid-November drop to ~$62k with broad risk-off, no new December headline. NEAR remains the only UP-trend name, is 11/14 days into its minimum hold with no new trigger to add or trim, and all other watchlist names stay DOWN-trend and ineligible for new swing buys. Active sleeve stays 100% growth (NEAR); holding with no trades.",
+  "lastUpdated": "2026-12-02T14:12:14Z",
   "positions": {
    "NEAR-USD": {
     "shares": 136.934459,
     "avgCost": 2.921085756812793,
-    "lastPrice": 3.1277,
+    "lastPrice": 3.0817,
     "bucket": "growth",
     "openedDate": "2026-11-21",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "BTC-USD",
    "shares": 0.02649852,
    "avgCost": 84447.72255577098,
-   "lastPrice": 60292.65
+   "lastPrice": 59287.35
   },
   "cashFreed": "2026-10-03"
  },
@@ -765,12 +765,12 @@
   },
   {
    "date": "2026-12-02",
-   "nav": 5558.41,
+   "nav": 5525.47,
    "cash": 3532.45,
-   "positionsValue": 2025.96,
-   "benchmarkNav": 5017.62,
-   "benchmarkClose": 60292.65,
-   "growthValue": 428.29,
+   "positionsValue": 1993.02,
+   "benchmarkNav": 4933.96,
+   "benchmarkClose": 59287.35,
+   "growthValue": 421.99,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -1772,7 +1772,7 @@
   },
   {
    "date": "2026-12-02",
-   "rank": 53
+   "rank": 49
   }
  ]
 }
