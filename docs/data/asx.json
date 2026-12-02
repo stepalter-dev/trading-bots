@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Found the real catalyst behind today's huge STO.AX move (26x volume, +14% day): US investor MidOcean built a ~5% stake via swap and signalled a possible acquisition approach, compounded by an overnight oil price spike lifting the whole energy sector (also explains WDS.AX's unremarkable-volume +4.8% day). But STO is already at a 12-year high after a 16% intraday spike with no confirmed bid or timeline, so most of the move looks priced in and a swing entry here can't clear the 2:1 reward:risk bar without an unrealistic target or an inflated probability - passing rather than chasing it. WDS has no stock-specific catalyst, just sector beta. WTC.AX (only active-sleeve holding, 100% growth/0% core) has no new news since the 27-Nov AGM update; thesis intact, within its 14-day minimum hold, above stop, below target - holding unchanged.",
-  "lastUpdated": "2026-12-02T00:12:45Z",
+  "lastRunNotes": "No new swing trades: WTC's AGM catalyst already has a plan (target A$72/stop A$47) and isn't due for review for 9 more days with no new news this week. Checked STO.AX (still no confirmed bid, move looks priced in, consistent with last session's pass) and WDS.AX (move tracks a broader oil-price/energy-sector rally, not a stock-specific catalyst). No fresh news on CPU.AX, ALL.AX, or other UP-trend watchlist names with unusual volume. Growth/core balance unchanged (one growth position, WTC, no core swings open); holding is appropriate this session.",
+  "lastUpdated": "2026-12-02T01:12:20Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 60.055,
+    "lastPrice": 60.24,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.38
+   "lastPrice": 80.82
   },
   "cashFreed": "2026-10-05"
  },
@@ -578,12 +578,12 @@
   },
   {
    "date": "2026-12-02",
-   "nav": 10406.28,
+   "nav": 10368.11,
    "cash": 2947.8,
-   "positionsValue": 7458.47,
-   "benchmarkNav": 10311.74,
-   "benchmarkClose": 81.38,
-   "growthValue": 1321.21,
+   "positionsValue": 7420.31,
+   "benchmarkNav": 10240.78,
+   "benchmarkClose": 80.82,
+   "growthValue": 1325.28,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
