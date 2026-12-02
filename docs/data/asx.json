@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "STO.AX's huge move (+13% day / +20% 5d on 7.5x volume) does have a fresh, dated catalyst: MidOcean/EIG disclosed a 4.99% stake-build via swap, reportedly targeting up to 9.99% - a genuine new takeover-speculation trigger distinct from the dead 2025 ADNOC/XRG bid. But it's speculative stake accumulation, not a confirmed bid with a price, and the stock already ran hard before this could be acted on, so reward:risk doesn't clearly clear the bar - passing. WDS's rally still looks sector/oil-price driven with no stock-specific news this week. SUN's 2x Wikipedia attention spike has no corresponding news found - likely noise. WTC's plan (target A$72/stop A$47) is unchanged and not due for review for 9 more days. No new swing trades this session; growth/core balance stays at one growth position with no core open, which is acceptable since no genuine new catalyst justifies forcing a core buy just to rebalance.",
-  "lastUpdated": "2026-12-02T03:13:05Z",
+  "lastRunNotes": "No fresh, specific catalyst with a clean reward:risk emerged today. STO.AX ran even further (+12.8% day, +20% 5d) on the same speculative MidOcean/EIG stake-build story already assessed last session — still no confirmed bid price, and the move has run too hard to chase. WDS's rally remains sector/oil-price driven with no stock-specific news. WTC (held, growth) has no new catalyst beyond the already-priced AGM update; keeping its existing plan (target A$72, stop A$47). Holding everything this session — growth/core balance unchanged at ~100% growth (WTC only) since no core positions are open.",
+  "lastUpdated": "2026-12-02T04:12:28Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 60.68,
+    "lastPrice": 60.49,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.23
+   "lastPrice": 81.16
   },
   "cashFreed": "2026-10-05"
  },
@@ -578,12 +578,12 @@
   },
   {
    "date": "2026-12-02",
-   "nav": 10408.71,
+   "nav": 10399.26,
    "cash": 2947.8,
-   "positionsValue": 7460.91,
-   "benchmarkNav": 10292.73,
-   "benchmarkClose": 81.23,
-   "growthValue": 1334.96,
+   "positionsValue": 7451.45,
+   "benchmarkNav": 10283.86,
+   "benchmarkClose": 81.16,
+   "growthValue": 1330.78,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
