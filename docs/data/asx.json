@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked the biggest movers (STO.AX, WDS.AX, PME.AX, CPU.AX) plus the Papua LNG FID status flagged last session. Found no fresh dated catalyst: today's gains across energy, banks and insurers track the broad +1.00% index rally (STW), not stock-specific news, and Papua LNG FID is still pending per Santos' own Q4-2026 timeline with no new confirmation. WTC.AX remains the only active-sleeve holding (within its 14-day minimum hold, above stop A$47, below target A$72, plan unchanged); no genuine core catalyst found, so holding rather than forcing a rebalance of the 100% growth / 0% core split. This is also the last session of the day with day-trading paused, so no day-trade candidates were considered.",
-  "lastUpdated": "2026-12-01T04:11:24Z",
+  "lastRunNotes": "Found the real catalyst behind today's huge STO.AX move (26x volume, +14% day): US investor MidOcean built a ~5% stake via swap and signalled a possible acquisition approach, compounded by an overnight oil price spike lifting the whole energy sector (also explains WDS.AX's unremarkable-volume +4.8% day). But STO is already at a 12-year high after a 16% intraday spike with no confirmed bid or timeline, so most of the move looks priced in and a swing entry here can't clear the 2:1 reward:risk bar without an unrealistic target or an inflated probability - passing rather than chasing it. WDS has no stock-specific catalyst, just sector beta. WTC.AX (only active-sleeve holding, 100% growth/0% core) has no new news since the 27-Nov AGM update; thesis intact, within its 14-day minimum hold, above stop, below target - holding unchanged.",
+  "lastUpdated": "2026-12-02T00:12:45Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 58.97,
+    "lastPrice": 60.055,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.86
+   "lastPrice": 81.38
   },
   "cashFreed": "2026-10-05"
  },
@@ -573,6 +573,17 @@
    "benchmarkNav": 10245.85,
    "benchmarkClose": 80.86,
    "growthValue": 1297.34,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "nav": 10406.28,
+   "cash": 2947.8,
+   "positionsValue": 7458.47,
+   "benchmarkNav": 10311.74,
+   "benchmarkClose": 81.38,
+   "growthValue": 1321.21,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
