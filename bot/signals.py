@@ -53,7 +53,8 @@ REPOS = {
 
 
 def _get(url, accept_json=True):
-    ua = f"{UA} {SEC_CONTACT}" if "sec.gov" in url and SEC_CONTACT else UA
+    # SEC rejects user agents with anything beyond "Name email" (a URL or brackets earn a 403)
+    ua = f"Trading Bots Research {SEC_CONTACT}" if "sec.gov" in url and SEC_CONTACT else UA
     req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json" if accept_json else "*/*"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         body = r.read().decode("utf-8", errors="replace")
