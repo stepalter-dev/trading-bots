@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh, specific catalyst with a clean reward:risk emerged today. STO.AX ran even further (+12.8% day, +20% 5d) on the same speculative MidOcean/EIG stake-build story already assessed last session — still no confirmed bid price, and the move has run too hard to chase. WDS's rally remains sector/oil-price driven with no stock-specific news. WTC (held, growth) has no new catalyst beyond the already-priced AGM update; keeping its existing plan (target A$72, stop A$47). Holding everything this session — growth/core balance unchanged at ~100% growth (WTC only) since no core positions are open.",
-  "lastUpdated": "2026-12-02T04:12:28Z",
+  "lastRunNotes": "No fresh, specific catalyst with a clean reward:risk emerged today across the watchlist. STO's MidOcean/EIG stake-build story remains speculative with no confirmed bid price, same as last session, and the move has already run hard. WDS's rally stays sector/oil-price driven with nothing stock-specific. QBE's CEO-Pacific appointment effective today is a scheduled leadership item, not a trading catalyst. WTC (held, growth) has no new catalyst beyond the already-priced AGM update; keeping its existing plan (target A$72, stop A$47). Holding everything this session - growth/core balance unchanged at ~100% growth (WTC only) since no core positions are open.",
+  "lastUpdated": "2026-12-03T00:12:16Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 60.49,
+    "lastPrice": 60.47,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.16
+   "lastPrice": 81.99
   },
   "cashFreed": "2026-10-05"
  },
@@ -584,6 +584,17 @@
    "benchmarkNav": 10283.86,
    "benchmarkClose": 81.16,
    "growthValue": 1330.78,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "nav": 10461.41,
+   "cash": 2947.8,
+   "positionsValue": 7513.61,
+   "benchmarkNav": 10389.03,
+   "benchmarkClose": 81.99,
+   "growthValue": 1330.34,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
