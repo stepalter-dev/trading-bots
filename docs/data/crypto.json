@@ -3,13 +3,13 @@
   "cash": 3532.45228590918,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Searched for fresh NEAR and BTC catalysts; found nothing dated after mid-November 2026 beyond the known ETF-outflows-vs-Intents-buybacks and gas-rebate/post-quantum items, and no new December BTC headline. NEAR is still the only UP-trend watchlist name, is 11/14 days into its minimum hold with no new trigger and not at target, and every other name remains DOWN-trend and ineligible for new swing buys. Active sleeve stays 100% growth (NEAR); holding with no trades.",
-  "lastUpdated": "2026-12-02T20:12:12Z",
+  "lastRunNotes": "Searched for fresh NEAR and BTC catalysts dated December 2026; found none - the most recent NEAR-specific items are still the mid-November ETF-outflows-vs-Intents-buybacks story and the known gas-rebate/post-quantum items, and BTC searches surfaced no current December 2026 coverage at all. NEAR remains the only UP-trend watchlist name, is now 12/14 days into its minimum hold with no new trigger and not at target; every other name is DOWN-trend and ineligible for new swing buys. Active sleeve stays 100% growth (NEAR); holding with no trades.",
+  "lastUpdated": "2026-12-03T02:11:52Z",
   "positions": {
    "NEAR-USD": {
     "shares": 136.934459,
     "avgCost": 2.921085756812793,
-    "lastPrice": 3.1468,
+    "lastPrice": 3.1602,
     "bucket": "growth",
     "openedDate": "2026-11-21",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "BTC-USD",
    "shares": 0.02649852,
    "avgCost": 84447.72255577098,
-   "lastPrice": 59684.07
+   "lastPrice": 59474.19
   },
   "cashFreed": "2026-10-03"
  },
@@ -771,6 +771,17 @@
    "benchmarkNav": 4966.98,
    "benchmarkClose": 59684.07,
    "growthValue": 430.91,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "nav": 5541.17,
+   "cash": 3532.45,
+   "positionsValue": 2008.72,
+   "benchmarkNav": 4949.51,
+   "benchmarkClose": 59474.19,
+   "growthValue": 432.74,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -1773,6 +1784,10 @@
   {
    "date": "2026-12-02",
    "rank": 52
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 58
   }
  ]
 }
