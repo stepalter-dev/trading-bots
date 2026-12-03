@@ -3,13 +3,13 @@
   "cash": 2947.802540532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Researched WTC (held), NAB, CPU, STO/MidOcean-EIG, and the bank-sector move. WiseTech's ASIC probe into founder Richard White was already closed in mid-October with no-action letters - old news, no fresh catalyst beyond the already-priced 27-Nov AGM update, so keeping the existing WTC plan unchanged. NAB/WBC/ANZ's daily gains look like a broad sector move with no stock-specific news found, and NAB's trend is DOWN anyway. Santos' MidOcean/EIG stake story remains speculative with no confirmed bid, same as last session. No clean, specific catalyst with acceptable reward:risk emerged, so holding everything this session; growth/core balance unchanged.",
-  "lastUpdated": "2026-12-03T01:12:34Z",
+  "lastRunNotes": "Checked WTC (held), STO/MidOcean-EIG, QBE, BHP, MQG, WOW and the bank-sector move for a fresh catalyst. Found nothing dated to this session: WTC's AGM update is already priced in with no new news, STO's MidOcean/EIG stake chatter is still speculative with no confirmed deal, and the bank/mining movers (CBA, MQG, BHP, STO) look like a broad sector move with no stock-specific trigger I could confirm. No clean, specific catalyst cleared the reward:risk bar, so holding with no trades this session. Growth/core mix stays 100%/0% of the active sleeve (just WTC), outside the 35-65% band, but I'm not forcing a core buy without a real catalyst.",
+  "lastUpdated": "2026-12-03T03:12:12Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 60.11,
+    "lastPrice": 61.32,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.88
+   "lastPrice": 81.83
   },
   "cashFreed": "2026-10-05"
  },
@@ -589,12 +589,12 @@
   },
   {
    "date": "2026-12-03",
-   "nav": 10445.19,
+   "nav": 10468.04,
    "cash": 2947.8,
-   "positionsValue": 7497.39,
-   "benchmarkNav": 10375.09,
-   "benchmarkClose": 81.88,
-   "growthValue": 1322.42,
+   "positionsValue": 7520.24,
+   "benchmarkNav": 10368.75,
+   "benchmarkClose": 81.83,
+   "growthValue": 1349.04,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
