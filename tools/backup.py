@@ -1,6 +1,6 @@
 """Refresh the Google Drive backup of github.com/stepalter-dev/trading-bots.
 
-    python backup.py        (works from anywhere - no local copy of the repo needed)
+    python backup.py        (run the copy inside the backup folder; no local copy of the repo needed)
 
 Clones the latest repository from GitHub into a temporary folder, then writes to Google Drive:
 - trading-bots.bundle : the whole git repository with full history in one file
@@ -15,7 +15,10 @@ import tarfile
 import tempfile
 
 REPO = "https://github.com/stepalter-dev/trading-bots.git"
-DEST = r"<backup folder>"
+# Where the backup lives: the BACKUP_DEST setting, or else the folder this script sits in when it is
+# run from an existing backup folder (the copy kept next to trading-bots.bundle).
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEST = os.environ.get("BACKUP_DEST") or (HERE if os.path.exists(os.path.join(HERE, "trading-bots.bundle")) else "")
 
 
 def git(cwd, *args):
@@ -23,6 +26,8 @@ def git(cwd, *args):
 
 
 def main():
+    if not DEST:
+        raise SystemExit("Set BACKUP_DEST to the backup folder, or run the copy of backup.py that lives in the backup folder.")
     os.makedirs(DEST, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
         repo = os.path.join(td, "repo")

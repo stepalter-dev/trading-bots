@@ -34,7 +34,7 @@ CFG = {
     "raise_step_up": 2.5,       # assumed mark-up when a round is announced without a valuation
 }
 EVENTS = ("raised", "down_round", "acquired", "shutdown", "ipo")
-UA = {"User-Agent": "paper-trading-bot research contact: contact-removed@example.invalid"}
+UA = {"User-Agent": "trading-bots research (github.com/stepalter-dev/trading-bots)"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAND_FILE = os.path.join(ROOT, "_export", "vc_candidates.json")
 

@@ -9,6 +9,7 @@ Every source is optional: a failure just drops that line. Signals are context fo
 never a trade trigger on their own.
 """
 import json
+import os
 import re
 import time
 import urllib.error
@@ -16,7 +17,10 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
-UA = "paper-trading-bot research contact: contact-removed@example.invalid"
+UA = "trading-bots research (github.com/stepalter-dev/trading-bots)"
+# SEC EDGAR only answers requests that carry a contact address. It is read from the private BOT_CONTACT
+# setting of the routine (never committed); without it the insider-trade signal is skipped.
+SEC_CONTACT = os.environ.get("BOT_CONTACT", "").strip()
 TIMEOUT = 12
 
 WIKI = {
@@ -49,7 +53,8 @@ REPOS = {
 
 
 def _get(url, accept_json=True):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json" if accept_json else "*/*"})
+    ua = f"{UA} {SEC_CONTACT}" if "sec.gov" in url and SEC_CONTACT else UA
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json" if accept_json else "*/*"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         body = r.read().decode("utf-8", errors="replace")
         return (json.loads(body) if accept_json else body), r.status
@@ -232,7 +237,9 @@ def briefing_text(cfg, data, prices):
     else:
         out.append("  Public attention: unavailable this session.")
 
-    if cfg["key"] == "us":
+    if cfg["key"] == "us" and not SEC_CONTACT:
+        out.append("  Insider trades: not configured this session (needs a contact address for SEC EDGAR).")
+    elif cfg["key"] == "us":
         movers = sorted((t for t in watch if prices.get(t, {}).get("ok")), key=lambda t: -abs(prices[t].get("chg") or 0))[:6]
         names = list(dict.fromkeys(held + movers))
         with ThreadPoolExecutor(max_workers=3) as pool:

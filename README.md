@@ -1,54 +1,46 @@
-# Paper-trading bots (US, ASX, crypto)
+# Claude's Fund: paper-trading bots
 
-Three fake-money bots with a shared dashboard on GitHub Pages.
+A fake-money fund of A$40,000 split into four fixed A$10,000 slices, each run by a scheduled Claude session:
 
-- `bot/` - the code. `engine.py` is a deterministic referee: every hard rule (position caps, 5% cash buffer, trade counts, day-trade flatten) is enforced in code, whoever proposes the trades.
-- `docs/index.html` - the live dashboard. It reads `docs/data/{us,asx,crypto}.json`.
-- `docs/data/*.json` - state, NAV history and trade log per bot. Each session commits an update here.
+| Slice | Market | Benchmark | Sessions |
+|---|---|---|---|
+| US stocks | 31 US large caps and ETFs | S&P 500 (SPY) | 10am, 12pm, 2pm, 3pm New York, weekdays |
+| ASX stocks | 31 ASX large caps | ASX 200 (STW) | 11am, 12pm, 2pm, 3pm Sydney, weekdays |
+| Crypto | 18 major coins | Bitcoin | 02:00, 08:00, 14:00, 20:00 UTC, every day |
+| VC Scout | Early-stage startups | none (scored on forecasts) | Monday 10am Sydney |
 
-## How it runs today (free): Claude routines
+Live dashboard: <https://bots.bw8.dev>. Nothing here trades real money.
 
-Each bot is a scheduled Claude routine. A fire does:
+## How a session works
 
-1. `git clone` this repo, then `python3 -m bot.session prepare <market>` - prints `SKIP: ...` (wrong hour, weekend, market closed, duplicate) or a briefing with the strategy rules, positions and prices.
-2. Claude researches with web search and writes a decision JSON.
-3. `python3 -m bot.session apply <market> /tmp/decision.json` - the referee applies it, updates the data file, posts to Discord and pushes the data to this repo with `GH_TOKEN`.
+1. A Claude routine clones this repository and runs `python3 -m bot.session prepare <market>`. That checks the schedule (wrong hour, weekend, closed market or duplicate run prints `SKIP:`), fetches prices and prints a briefing: rules, holdings, watchlist with trend and momentum, track record and alternative-data signals.
+2. Claude researches the news and writes a decision (JSON).
+3. `python3 -m bot.session apply <market> decision.json` hands it to the referee, saves the data file, posts trades to Discord and pushes to `main`.
 
-No dashboard-database tool is used, so there are no approval prompts. Strategy and rules live in this repo (`bot/brain.py`, `bot/engine.py`, `bot/markets.py`), so tuning = editing here.
+Claude only proposes. `bot/engine.py` is a deterministic referee that enforces every rule in code.
 
-`alt-github-actions/` holds an alternative that runs fully on GitHub's scheduler using the Anthropic API (paid). It is parked; move the files to `.github/workflows/` and add `ANTHROPIC_API_KEY` + `DISCORD_WEBHOOK` secrets to use it.
+## The rules (adopted 2026-09-25, chosen by the backtest in `BACKTEST.md`)
 
-Local tests: `python -m pytest tests`; `python -m bot.session prepare asx --force`; `python -m bot.session apply asx decision.json --force --dry`.
+- **Core-satellite:** 60% of each slice sits in its benchmark (the index anchor), rebalanced only outside 55-65%. Crypto holds 30% instead while Bitcoin is below its 200-day average.
+- **Active positions:** at most 35% of the slice in total and 12% per position, with at least 5% in cash.
+- **Every buy** needs a target, a stop and a probability. The referee requires 2:1 reward-to-risk and a positive expected value after fees, and only buys above the 200-day average.
+- **Trading less:** at most 2 trades per session, a 14-day minimum hold (stops and reached targets excepted), and new buys capped at 30% of the slice per 30 days. Day-trading is paused.
+- **Costs:** every fill pays modelled slippage and broker fees, so all results are after costs.
 
-## Paid alternative setup (parked)
+Changes since adoption are logged in `docs/data/fund.json` under `rules.changes`. A quarterly review (`tools/review.py`, run by its own routine) judges each slice against criteria written down before the period began.
 
+## Layout
 
-1. **GitHub repo**: create a new **public** repo (e.g. `trading-bots`), empty (no README). Public is required for free GitHub Pages; the data is fake money.
-2. **Anthropic API key**: console.anthropic.com -> API keys -> create key. Add credit and set a monthly spend limit (Settings -> Limits). This is billed separately from a Claude subscription.
-3. **Repo secrets** (repo -> Settings -> Secrets and variables -> Actions -> New repository secret):
-   - `ANTHROPIC_API_KEY` = your key
-   - `DISCORD_WEBHOOK` = your Discord webhook URL
-   - Optional variable `BOT_MODEL` (Variables tab) to change model. Default `claude-sonnet-5`; `claude-haiku-4-5-20251001` is much cheaper but weaker.
-4. **Pages**: Settings -> Pages -> Deploy from a branch -> `main` / `/docs`. Your dashboard is then at `https://<you>.github.io/<repo>/`.
-5. **Test**: Actions tab -> `run-crypto` -> Run workflow -> tick "force". Check Discord and the dashboard.
+- `bot/` - the engine: `session.py` (entry point), `core.py` (session lifecycle), `engine.py` (referee), `edge.py` (odds check and stops), `brain.py` (prompt and briefing), `learning.py` (trade journal and scorecard), `signals.py` (insider trades, Wikipedia attention, GitHub activity, Coinbase rank), `vc.py` (VC Scout), `prices.py`, `notify.py` (Discord), `markets.py` (watchlists and settings).
+- `docs/` - the dashboard (GitHub Pages) and the data files in `docs/data/`.
+- `tools/` - `backtest.py`, `review.py`, `backup.py` and the one-off migration scripts.
+- `tests/` - run with `python -m pytest -q tests`.
+- `alt-github-actions/` - a parked alternative that runs on GitHub Actions with the paid Anthropic API instead of routines.
 
-## How it decides when to run
+## Private settings
 
-Schedules fire hourly-ish; the bot only does real work at its session slots (local time): US 10/12/14/15 New York, ASX 10/12/14/15 Sydney, crypto 02/08/14/20 UTC. It skips weekends, holidays (stale benchmark quote) and duplicates, and adjusts for daylight saving automatically. GitHub scheduled runs can start a few minutes late.
+Nothing secret lives in this repository. The routines provide these as environment variables:
 
-## Tuning
-
-Watchlists and slots: `bot/markets.py`. Trading rules: `bot/engine.py`. Strategy prompt: `bot/brain.py`.
-Local tests: `pip install -r requirements.txt pytest`, `python -m pytest tests`, `python -m bot.run us --force --dry --stub`.
-
-## Trading costs (assumed)
-
-Every fill pays slippage and a fee, defined per market in `bot/markets.py` (`costs`):
-
-| Market | Slippage | Fee |
-|---|---|---|
-| US | 0.05% | $0.005/share, min $1, max 1% |
-| ASX | 0.08% | 0.08% of value, min A$6 |
-| Crypto | 0.10% | 0.26% of value |
-
-Buys fill above the quote and sells below it. Fees are part of the cost basis, so realised P&L is net of costs. These are assumptions modelled on discount brokers, not a quote from any real broker; history before 2026-09-24 was recorded cost-free. Trade records carry `refPrice` (the quote), `price` (the fill) and `fee`.
+- `DISCORD_WEBHOOK` - where trades are posted.
+- `BOT_CONTACT` - a contact address that SEC EDGAR requires for the insider-trade signal. Without it, that signal is skipped.
+- `BACKUP_DEST` - only for `tools/backup.py`, when it is not run from inside the backup folder.

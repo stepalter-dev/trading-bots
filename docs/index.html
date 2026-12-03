@@ -3,71 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude's Portfolio</title>
+<title>Claude's Fund</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap');
 
   :root {
-    --bg: #eef0ea;
+    --bg: #f4f5f7;
     --surface: #ffffff;
-    --surface-alt: #e3e6dd;
-    --line: #cfd3c7;
-    --ink: #1a2421;
-    --ink-soft: #57625a;
-    --ink-faint: #8a938a;
-    --accent: #2f5d50;
-    --accent-soft: #dde8e2;
-    --gold: #a9832b;
-    --gold-soft: #f1e7cd;
-    --gain: #2e7d46;
-    --gain-soft: #e3f0e5;
-    --loss: #b3452f;
-    --loss-soft: #f5e6e1;
-    --daytrade: #6b4c9a;
-    --daytrade-soft: #ebe4f3;
-    --shadow: 0 1px 2px rgba(26,36,33,0.06), 0 8px 24px rgba(26,36,33,0.05);
+    --surface-alt: #edf0f3;
+    --line: #dce1e7;
+    --ink: #152232;
+    --ink-soft: #4d5b6b;
+    --ink-faint: #7d8896;
+    --accent: #1f4b78;
+    --accent-soft: #e3ecf5;
+    --gold: #9a6a12;
+    --gold-soft: #f5ecdb;
+    --gain: #127247;
+    --gain-soft: #e1f1e8;
+    --loss: #b0362a;
+    --loss-soft: #f8e5e2;
+    --daytrade: #6a4c93;
+    --daytrade-soft: #eee8f5;
+    --shadow: none;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #131a17;
-      --surface: #1b2420;
-      --surface-alt: #232f29;
-      --line: #2f3b34;
-      --ink: #edefe9;
-      --ink-soft: #a7b1a8;
-      --ink-faint: #737f76;
-      --accent: #74c2a9;
-      --accent-soft: #223730;
-      --gold: #d9b65b;
-      --gold-soft: #2e2818;
-      --gain: #63c084;
-      --gain-soft: #1c3324;
-      --loss: #e0876a;
-      --loss-soft: #3a241d;
-      --daytrade: #b09bda;
-      --daytrade-soft: #2c2440;
-      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+      --bg: #0d131a;
+      --surface: #141c25;
+      --surface-alt: #1b2530;
+      --line: #27323f;
+      --ink: #e3e9ef;
+      --ink-soft: #a3afbc;
+      --ink-faint: #6f7c8a;
+      --accent: #86b0db;
+      --accent-soft: #1a2a3b;
+      --gold: #d7a64b;
+      --gold-soft: #2b2316;
+      --gain: #4cc38a;
+      --gain-soft: #12291e;
+      --loss: #f0806f;
+      --loss-soft: #33191a;
+      --daytrade: #b39bdb;
+      --daytrade-soft: #261f36;
+      --shadow: none;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #131a17;
-    --surface: #1b2420;
-    --surface-alt: #232f29;
-    --line: #2f3b34;
-    --ink: #edefe9;
-    --ink-soft: #a7b1a8;
-    --ink-faint: #737f76;
-    --accent: #74c2a9;
-    --accent-soft: #223730;
-    --gold: #d9b65b;
-    --gold-soft: #2e2818;
-    --gain: #63c084;
-    --gain-soft: #1c3324;
-    --loss: #e0876a;
-    --loss-soft: #3a241d;
-    --daytrade: #b09bda;
-    --daytrade-soft: #2c2440;
-    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    --bg: #0d131a;
+    --surface: #141c25;
+    --surface-alt: #1b2530;
+    --line: #27323f;
+    --ink: #e3e9ef;
+    --ink-soft: #a3afbc;
+    --ink-faint: #6f7c8a;
+    --accent: #86b0db;
+    --accent-soft: #1a2a3b;
+    --gold: #d7a64b;
+    --gold-soft: #2b2316;
+    --gain: #4cc38a;
+    --gain-soft: #12291e;
+    --loss: #f0806f;
+    --loss-soft: #33191a;
+    --daytrade: #b39bdb;
+    --daytrade-soft: #261f36;
+    --shadow: none;
   }
 
   [hidden] { display: none !important; }
@@ -76,11 +76,11 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+    font-family: "Schibsted Grotesk", system-ui, -apple-system, sans-serif;
     padding: clamp(16px, 4vw, 40px);
     padding-block: clamp(20px, 4vw, 44px);
   }
-  .num { font-family: "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  .num { font-family: "Schibsted Grotesk", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
 
   .wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
 
@@ -94,14 +94,14 @@
     padding-bottom: 18px;
   }
   .eyebrow {
-    font-family: "IBM Plex Mono", monospace;
+    font-family: "Schibsted Grotesk", monospace;
     font-size: 11px;
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--ink-faint);
   }
   h1 {
-    font-family: "Fraunces", Georgia, serif;
+    font-family: "Schibsted Grotesk", Georgia, serif;
     font-optical-sizing: auto;
     font-weight: 600;
     font-size: clamp(24px, 4vw, 34px);
@@ -157,7 +157,7 @@
   .rt-id { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
   .rt-move { font-size: 12px; color: var(--ink-faint); }
   .rt-diff { margin-left: auto; text-align: right; }
-  .rt-diff .rr-value { display: block; font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 13px; }
+  .rt-diff .rr-value { display: block; font-family: "Schibsted Grotesk", monospace; font-weight: 600; font-size: 13px; }
   .rt-diff .rt-pct { display: block; font-size: 11px; opacity: 0.8; }
 
   .panel {
@@ -168,7 +168,7 @@
     padding: 20px 22px 22px;
   }
   .panel h2 {
-    font-family: "Fraunces", Georgia, serif;
+    font-family: "Schibsted Grotesk", Georgia, serif;
     font-weight: 600;
     font-size: 17px;
     margin: 0 0 4px;
@@ -181,7 +181,7 @@
 
   .chart-wrap { overflow-x: auto; }
   svg.chart { width: 100%; height: auto; display: block; min-width: 480px; }
-  .chart text { font-family: "IBM Plex Mono", monospace; font-size: 10px; fill: var(--ink-faint); }
+  .chart text { font-family: "Schibsted Grotesk", monospace; font-size: 10px; fill: var(--ink-faint); }
   .grid-line { stroke: var(--line); stroke-width: 1; }
   .nav-line { fill: none; stroke: var(--accent); stroke-width: 2.25; }
   .bench-line { fill: none; stroke: var(--gold); stroke-width: 1.75; stroke-dasharray: 4 3; }
@@ -189,7 +189,7 @@
   .plan-row { margin-top: 10px; font-size: 12px; }
   .plan-row.muted { color: var(--ink-faint); font-style: italic; }
   .plan-nums { display: flex; gap: 14px; flex-wrap: wrap; }
-  .plan-nums b { font-family: "IBM Plex Mono", monospace; }
+  .plan-nums b { font-family: "Schibsted Grotesk", monospace; }
   .plan-nums .pos { color: var(--accent); }
   .plan-nums .neg { color: #b3402f; }
   .plan-bar { position: relative; height: 6px; margin-top: 6px; border-radius: 3px; background: linear-gradient(90deg, #b3402f55, var(--line) 50%, var(--accent)); }
@@ -210,7 +210,7 @@
   .range-tabs button { font: inherit; font-size: 12px; padding: 4px 12px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-soft); cursor: pointer; }
   .range-tabs button.active { background: var(--accent); color: #fff; }
   .perf-summary { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; margin: 0 0 10px; }
-  .perf-summary b { font-family: "IBM Plex Mono", monospace; }
+  .perf-summary b { font-family: "Schibsted Grotesk", monospace; }
   .perf-summary .pos { color: var(--accent); }
   .perf-summary .neg { color: #b3402f; }
   .chart-tip { position: absolute; pointer-events: none; background: var(--card, #fff); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; font-size: 12px; line-height: 1.45; box-shadow: 0 2px 8px rgba(0,0,0,.12); white-space: nowrap; display: none; z-index: 5; }
@@ -227,7 +227,7 @@
   th { text-align: left; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); font-weight: 500; padding: 0 8px 8px 0; border-bottom: 1px solid var(--line); }
   td { padding: 9px 8px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
   tr:last-child td { border-bottom: none; }
-  .ticker { font-family: "IBM Plex Mono", monospace; font-weight: 600; }
+  .ticker { font-family: "Schibsted Grotesk", monospace; font-weight: 600; }
   .empty-row td { color: var(--ink-faint); font-style: italic; padding: 14px 0; }
 
   .trade-list { display: flex; flex-direction: column; gap: 0; max-height: 480px; overflow-y: auto; }
@@ -241,7 +241,7 @@
   .pill {
     flex: 0 0 auto;
     align-self: flex-start;
-    font-family: "IBM Plex Mono", monospace;
+    font-family: "Schibsted Grotesk", monospace;
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 0.03em;
@@ -297,7 +297,7 @@
 
   .market-switch { display: flex; gap: 6px; }
   .market-btn {
-    font-family: "IBM Plex Sans", sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     font-size: 12.5px;
     font-weight: 600;
     padding: 6px 14px;
@@ -320,7 +320,7 @@
   .tab-btn {
     background: none;
     border: none;
-    font-family: "IBM Plex Sans", sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     font-size: 13.5px;
     font-weight: 500;
     color: var(--ink-faint);
@@ -351,7 +351,7 @@
   .thesis-id .entry { font-size: 12px; color: var(--ink-faint); }
   .horizon-pill {
     flex: 0 0 auto;
-    font-family: "IBM Plex Mono", monospace;
+    font-family: "Schibsted Grotesk", monospace;
     font-size: 11px;
     font-weight: 600;
     padding: 3px 9px;
@@ -377,7 +377,7 @@
   .yn-banner { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
   .yn-badge {
     flex: 0 0 auto;
-    font-family: "Fraunces", Georgia, serif;
+    font-family: "Schibsted Grotesk", Georgia, serif;
     font-weight: 600;
     font-size: 22px;
     padding: 6px 18px;
@@ -386,7 +386,7 @@
   .yn-badge.yes { background: var(--gain-soft); color: var(--gain); }
   .yn-badge.no { background: var(--surface-alt); color: var(--ink-soft); }
   .yn-detail { flex: 1 1 260px; min-width: 0; font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
-  .yn-detail .yn-date { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--ink-faint); display: block; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .yn-detail .yn-date { font-family: "Schibsted Grotesk", monospace; font-size: 11px; color: var(--ink-faint); display: block; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
 
   .alloc-bar { display: flex; height: 16px; border-radius: 8px; overflow: hidden; background: var(--surface-alt); }
   .alloc-seg { height: 100%; }
@@ -399,10 +399,10 @@
   .alloc-legend .dot.growth { background: var(--gold); }
   .alloc-legend .dot.core { background: var(--accent); }
   .alloc-legend .dot.cash { background: var(--line); }
-  .alloc-legend .pct { font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--ink); }
+  .alloc-legend .pct { font-family: "Schibsted Grotesk", monospace; font-weight: 600; color: var(--ink); }
 
   .risk-pill {
-    font-family: "IBM Plex Mono", monospace;
+    font-family: "Schibsted Grotesk", monospace;
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 0.03em;
@@ -426,7 +426,7 @@
   .dt-stats .tile .value { font-size: 20px; }
 
   .deadline-tag {
-    font-family: "IBM Plex Mono", monospace;
+    font-family: "Schibsted Grotesk", monospace;
     font-size: 10.5px;
     color: var(--loss);
     background: var(--loss-soft);
@@ -438,7 +438,62 @@
   .dt-history { display: flex; flex-direction: column; }
   .dt-row { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); align-items: baseline; flex-wrap: wrap; }
   .dt-row:last-child { border-bottom: none; }
-  .dt-pnl { font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 13px; margin-left: auto; }
+  .dt-pnl { font-family: "Schibsted Grotesk", monospace; font-weight: 600; font-size: 13px; margin-left: auto; }
+
+  /* ===== 2026-12 redesign: statement style ===== */
+  body { font-family: "Schibsted Grotesk", system-ui, sans-serif; font-size: 14px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+  /* this face widens punctuation in tabular mode, so figures stay proportional and number columns align right */
+  .num, li::marker { font-variant-numeric: normal; }
+  #special-view td.num, #special-view th:nth-child(n+2):not(:last-child) { text-align: right; padding-right: 20px; }
+  #special-view .hero { margin-bottom: 20px; }
+  .wrap { max-width: 1120px; gap: 24px; }
+  header { border-bottom: 0; padding-bottom: 0; align-items: flex-end; }
+  .eyebrow { font-size: 13px; letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
+  h1 { font-family: "Schibsted Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 4.4vw, 40px); letter-spacing: -0.025em; margin-top: 2px; }
+  .updated { font-size: 12.5px; line-height: 1.5; }
+  .tile .label, th, .return-section-label, .yn-detail .yn-date { text-transform: none; letter-spacing: 0; font-size: 12.5px; }
+  .tile .label { color: var(--ink-soft); }
+  .tile .value { font-weight: 600; letter-spacing: -0.01em; }
+  .pill, .risk-pill, .horizon-pill, .deadline-tag { text-transform: none; letter-spacing: 0; font-weight: 600; }
+  .risk-pill { font-size: 11px; border-radius: 4px; padding: 1px 6px; }
+  .pill { border-radius: 4px; }
+  .hero, .panel, .dt-stats { box-shadow: none; border-radius: 8px; }
+  .panel { padding: 22px 24px 24px; }
+  .panel h2 { font-family: "Schibsted Grotesk", sans-serif; font-size: 16px; font-weight: 650; letter-spacing: -0.005em; }
+  .panel .caption { font-size: 13px; color: var(--ink-soft); max-width: 72ch; }
+  .ticker { font-weight: 650; }
+  .chart text { font-size: 11px; }
+  .bench-line { stroke: var(--ink-faint); }
+  .nav-area { opacity: 0.07; }
+  .alloc-seg.growth, .alloc-legend .dot.growth { background: var(--gold); }
+
+  /* market switch: the primary navigation, a plain tab bar */
+  .market-switch { display: flex; gap: 0; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+  .market-btn { border: 0; border-radius: 0; background: none; padding: 12px 0 11px; margin: 0 28px -1px 0; font-size: 14.5px; font-weight: 600; color: var(--ink-faint); border-bottom: 2px solid transparent; }
+  .market-btn:hover { color: var(--ink); background: none; }
+  .market-btn.active { background: none; color: var(--ink); border-bottom-color: var(--ink); }
+  /* section tabs: secondary, smaller, accent underline */
+  .tabs { margin-top: -10px; }
+  .tab-btn { font-size: 13px; padding: 9px 0; margin-right: 22px; }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .range-tabs { border-radius: 6px; }
+  .range-tabs button { border-radius: 4px; }
+
+  /* the versus line: is this bot beating its market? */
+  .versus { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1.4fr); gap: 0; padding: 4px 0 2px; }
+  .versus > div { padding: 0 24px; border-left: 1px solid var(--line); }
+  .versus > div:first-child { padding-left: 0; border-left: 0; }
+  .versus .v-label { font-size: 13px; color: var(--ink-soft); }
+  .versus .v-big { font-size: clamp(34px, 5.4vw, 52px); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; margin-top: 4px; }
+  .versus .v-mid { font-size: clamp(24px, 3.4vw, 32px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; margin-top: 10px; color: var(--ink-soft); }
+  .versus .v-verdict { font-size: clamp(17px, 2vw, 20px); font-weight: 600; line-height: 1.3; margin-top: 12px; max-width: 26ch; }
+  .versus .v-sub { font-size: 12.5px; color: var(--ink-faint); margin-top: 6px; }
+  @media (max-width: 700px) {
+    .versus { grid-template-columns: 1fr 1fr; row-gap: 18px; }
+    .versus > div:nth-child(3) { grid-column: 1 / -1; padding-left: 0; border-left: 0; }
+  }
+  @media (max-width: 600px) { .updated { text-align: left; } header { align-items: flex-start; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
@@ -446,7 +501,7 @@
 <div class="wrap">
   <header>
     <div>
-      <div class="eyebrow" id="page-eyebrow">Paper trading ledger · fake money only</div>
+      <div class="eyebrow" id="page-eyebrow">Paper trading with fake money</div>
       <h1 id="page-title">Claude's Portfolio</h1>
     </div>
     <div class="updated">
@@ -456,11 +511,11 @@
   </header>
 
   <div class="market-switch" role="tablist" aria-label="Market">
-    <button class="market-btn active" id="marketbtn-fund" data-market="fund" role="tab" aria-selected="true">💼 Fund</button>
-    <button class="market-btn" id="marketbtn-us" data-market="us" role="tab" aria-selected="false">🇺🇸 US Bot</button>
-    <button class="market-btn" id="marketbtn-asx" data-market="asx" role="tab" aria-selected="false">🇦🇺 ASX Bot</button>
-    <button class="market-btn" id="marketbtn-crypto" data-market="crypto" role="tab" aria-selected="false">🪙 Crypto Bot</button>
-    <button class="market-btn" id="marketbtn-vc" data-market="vc" role="tab" aria-selected="false">🚀 VC Scout</button>
+    <button class="market-btn active" id="marketbtn-fund" data-market="fund" role="tab" aria-selected="true">Fund</button>
+    <button class="market-btn" id="marketbtn-us" data-market="us" role="tab" aria-selected="false">US stocks</button>
+    <button class="market-btn" id="marketbtn-asx" data-market="asx" role="tab" aria-selected="false">ASX stocks</button>
+    <button class="market-btn" id="marketbtn-crypto" data-market="crypto" role="tab" aria-selected="false">Crypto</button>
+    <button class="market-btn" id="marketbtn-vc" data-market="vc" role="tab" aria-selected="false">VC Scout</button>
   </div>
 
   <div class="feed-alert" id="feed-alert" hidden></div>
@@ -476,6 +531,7 @@
   <section id="special-view" hidden></section>
 
   <section id="tab-overview" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-overview">
+    <div class="versus" id="versus" aria-live="polite"></div>
     <div class="hero">
       <div class="tile">
         <div class="label">Net asset value</div>
@@ -626,7 +682,7 @@
   const MARKETS = {
     us: {
       label: "Claude's US Portfolio",
-      eyebrow: "Paper trading ledger · US market · fake money only",
+      eyebrow: "A$10,000 slice, held in US dollars. Paper trading with fake money.",
       currency: "$",
       unitAt: " sh @ ",
       locale: "en-US",
@@ -639,7 +695,7 @@
     },
     asx: {
       label: "Claude's ASX Portfolio",
-      eyebrow: "Paper trading ledger · ASX market · fake money only",
+      eyebrow: "A$10,000 slice. Paper trading with fake money.",
       currency: "A$",
       unitAt: " sh @ ",
       locale: "en-AU",
@@ -652,7 +708,7 @@
     },
     crypto: {
       label: "Claude's Crypto Portfolio",
-      eyebrow: "Paper trading ledger · crypto market (24/7) · fake money only",
+      eyebrow: "A$10,000 slice, held in US dollars. Trades around the clock. Paper trading with fake money.",
       currency: "$",
       locale: "en-US",
       unitAt: " units @ ",
@@ -749,9 +805,10 @@
     const nav = cash + positionsValue;
     const totalReturn = nav - startingCash;
     const totalReturnPct = startingCash ? (totalReturn / startingCash) * 100 : 0;
+    renderVersus(nav, startingCash, totalReturnPct);
 
     document.getElementById("nav-value").textContent = fmtUSD(nav);
-    document.getElementById("nav-note").textContent = portfolioState ? (stores[currentMarket].liveAt ? "Live prices · " + new Date(stores[currentMarket].liveAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "As of last session") : "Starting balance";
+    document.getElementById("nav-note").textContent = portfolioState ? (stores[currentMarket].liveAt ? "Live prices at " + new Date(stores[currentMarket].liveAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "As of last session") : "Starting balance";
     document.getElementById("cash-value").textContent = fmtUSD(cash);
     document.getElementById("cash-pct").textContent = nav ? Math.round((cash / nav) * 100) + "% of book" : "—";
     document.getElementById("positions-value").textContent = fmtUSD(positionsValue);
@@ -769,7 +826,7 @@
     const feedAlertEl = document.getElementById("feed-alert");
     if (portfolioState && portfolioState.dataFeedAlert) {
       feedAlertEl.hidden = false;
-      feedAlertEl.innerHTML = '<span class="icon">⚠️</span><div><strong>Data feed issue</strong>' + portfolioState.dataFeedAlert + '</div>';
+      feedAlertEl.innerHTML = '<div><strong>Data feed issue</strong>' + portfolioState.dataFeedAlert + '</div>';
     } else {
       feedAlertEl.hidden = true;
     }
@@ -816,6 +873,28 @@
     renderReturnDetail(posEntries);
   }
 
+  const BENCH_NAME = { us: "the S&P 500", asx: "the ASX 200", crypto: "Bitcoin" };
+  function renderVersus(nav, startingCash, botPct) {
+    const el = document.getElementById("versus");
+    const hist = navHistory.slice().sort((a, b) => a.date.localeCompare(b.date));
+    const last = hist[hist.length - 1];
+    let bench = last && last.benchmarkNav != null ? last.benchmarkNav : null;
+    const st = stores[currentMarket];
+    if (bench != null && st.liveAt && st.liveBench && last.benchmarkClose) bench = last.benchmarkNav * st.liveBench / last.benchmarkClose;
+    if (bench == null || !startingCash) { el.innerHTML = ""; return; }
+    const benchPct = (bench / startingCash - 1) * 100;
+    const gap = botPct - benchPct;
+    const name = BENCH_NAME[currentMarket] || "its market";
+    const since = hist.length ? new Date(hist[0].date + "T00:00:00Z").toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "";
+    const pct = (v) => (v >= 0 ? "+" : "\u2212") + Math.abs(v).toFixed(2) + "%";
+    const verdict = Math.abs(gap) < 0.05 ? "Level with " + name
+      : (gap > 0 ? "Ahead of " : "Behind ") + name + " by " + Math.abs(gap).toFixed(2) + " points";
+    el.innerHTML =
+      '<div><div class="v-label">Bot return</div><div class="v-big ' + (botPct >= 0 ? "pos" : "neg") + '">' + pct(botPct) + '</div><div class="v-sub">since ' + since + '</div></div>' +
+      '<div><div class="v-label">' + name.replace(/^the /, "").replace(/^./, (c) => c.toUpperCase()) + '</div><div class="v-mid">' + pct(benchPct) + '</div><div class="v-sub">same money, held the whole time</div></div>' +
+      '<div><div class="v-label">Result</div><div class="v-verdict ' + (gap >= 0 ? "pos" : "neg") + '">' + verdict + '</div><div class="v-sub">after all fees and slippage</div></div>';
+  }
+
   function bucketFor(ticker, position) {
     if (position && position.bucket) return position.bucket;
     const originTrade = trades
@@ -851,7 +930,7 @@
     if (unknownValue > 0.01) segs.push({ cls: "cash", label: "Unclassified", val: unknownValue });
 
     bar.innerHTML = segs.map((s) => '<div class="alloc-seg ' + s.cls + '" style="width:' + seg(s.val) + '%"></div>').join("");
-    legend.innerHTML = segs.map((s) =>
+    legend.innerHTML = segs.filter((s) => s.val > 0.005 || s.cls === "cash").map((s) =>
       '<span class="item"><i class="dot ' + s.cls + '"></i>' + s.label + ' <span class="pct">' + seg(s.val).toFixed(0) + '%</span></span>'
     ).join("");
   }
@@ -1288,7 +1367,7 @@
   function renderFund() {
     document.getElementById("footer-rules").innerHTML = "<strong>Rules:</strong> one A$40,000 paper fund in four fixed A$10,000 slices (US stocks, ASX stocks, crypto, VC Scout) · slices run independently and never share cash, so the markets can be compared fairly · US$ slices are converted to A$ at the live AUD/USD rate";
     document.getElementById("page-title").textContent = (fundCfg && fundCfg.name) || "Claude's Fund";
-    document.getElementById("page-eyebrow").textContent = "One A$40,000 paper fund · four A$10,000 slices · fake money only";
+    document.getElementById("page-eyebrow").textContent = "One A$40,000 paper fund in four A$10,000 slices. Fake money only.";
     const rows = sliceRows();
     const total = rows.reduce((s, r) => s + (r.navAud || 0), 0);
     const base = (fundCfg && fundCfg.total) || 40000;
@@ -1322,7 +1401,7 @@
   function renderVC() {
     document.getElementById("footer-rules").innerHTML = "<strong>Rules:</strong> A$10,000 slice of the A$40,000 paper fund · up to 5 cheques a week within a paced weekly budget (about A$154), minimum A$20 · 20% held back for follow-ons, which are only allowed after a verified raise and capped at 2x the first cheque · holdings marked at cost until there is evidence of a new round, acquisition or shutdown";
     document.getElementById("page-title").textContent = "VC Scout";
-    document.getElementById("page-eyebrow").textContent = "Paper venture fund · A$10,000 slice · backs early-stage startups weekly";
+    document.getElementById("page-eyebrow").textContent = "A$10,000 paper venture fund that backs early-stage startups each week.";
     const view = document.getElementById("special-view");
     if (!vcData) { view.innerHTML = '<div class="status-banner show">VC Scout data not loaded yet.</div>'; return; }
     const s = vcData.state;
@@ -1433,7 +1512,7 @@
         if (d.state && d.state.anchor) {
           const a = d.state.anchor;
           const lp = stores[key].liveAt && stores[key].liveBench != null ? stores[key].liveBench : a.lastPrice;
-          d.state.positions["⚓ " + a.ticker] = { shares: a.shares, avgCost: a.avgCost, lastPrice: lp, bucket: "anchor", isAnchor: true };
+          d.state.positions[a.ticker + " (index)"] = { shares: a.shares, avgCost: a.avgCost, lastPrice: lp, bucket: "anchor", isAnchor: true };
         }
         stores[key].navHistory = d.nav_history || [];
         stores[key].journal = d.journal || [];
