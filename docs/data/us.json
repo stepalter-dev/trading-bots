@@ -3,13 +3,13 @@
   "cash": 2130.637618731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh catalyst on TSLA: today's AGM ballot excludes a SpaceX merger vote (a new voluntary voting program only takes effect for the NEXT meeting), so the existing plan (target 480/stop 380/45%) stands unchanged, well inside its 14-day hold. AMD's rally has a real catalyst (a new Waymo chip partnership), but 30 insider sales worth $40.6M with zero buying matches the exact pattern behind two prior losing AMD round-trips, so passing. Everything else with a notable move today (CRM, INTC, GOOGL, NVDA, AVGO, ADBE, NFLX, ORCL, QQQ, XLK) is blocked by the downtrend filter; AMZN/META weakness looks like a broad tech pullback with no stock-specific catalyst found. Holding with no new trades; active sleeve stays 100% growth (TSLA only) since no genuine core catalyst surfaced either.",
-  "lastUpdated": "2026-12-03T20:12:39Z",
+  "lastRunNotes": "Broad AI/semiconductor rout hit NVDA/AMD/AVGO/INTC/ORCL today, but it reads as a continuation of the late-Nov AI-funding-fear selloff rather than a fresh name-specific catalyst, and every notable mover is trend-DOWN so new buys are blocked anyway. AMD's insider selling continues (30 sales, $40.6M, zero buys) matching the pattern behind two prior losing round-trips, so passing again despite the momentum rank. CRM's Wikipedia spike and INTC's insider buy (actually from early Nov, not new) don't change anything since both are trend-DOWN. TSLA's merger-vote catalyst hasn't resolved; holding with the existing plan (target 480/stop 380/45%), well inside the 14-day minimum hold. Growth/core balance: only TSLA active at 6.2% of NAV, within band. Holding, no trades.",
+  "lastUpdated": "2026-12-04T15:12:16Z",
   "positions": {
    "TSLA": {
     "shares": 1,
     "avgCost": 414.4076005,
-    "lastPrice": 424.555,
+    "lastPrice": 410.44,
     "bucket": "growth",
     "openedDate": "2026-11-30",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 738.46
+   "lastPrice": 730.657
   },
   "cashFreed": "2026-10-05"
  },
@@ -602,6 +602,17 @@
    "benchmarkNav": 6818.08,
    "benchmarkClose": 738.46,
    "growthValue": 424.56,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "nav": 6645.74,
+   "cash": 2130.64,
+   "positionsValue": 4515.1,
+   "benchmarkNav": 6746.04,
+   "benchmarkClose": 730.657,
+   "growthValue": 410.44,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
