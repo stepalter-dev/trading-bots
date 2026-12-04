@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked today's biggest movers for a fresh catalyst: QBE/IAG/SUN all up but the only QBE-specific news (27-Nov Q3 update, leadership changes) is stale and already priced in; no dated December news found for IAG, Suncorp, Woolworths or Macquarie. Today's sector gains look like broad market beta (ASX200 +0.66%) rather than stock-specific catalysts, so no new buy clears the bar. Both held positions (WTC growth 12.9% NAV, STO core 7.5% NAV) already have plans and are within their minimum hold windows with no stop/target hit. Growth/core split within swing book is ~63/37, inside the 35-65% band. Holding, no trades this session.",
-  "lastUpdated": "2026-12-04T03:11:33Z",
+  "lastRunNotes": "Checked today's movers (WOW, QBE, TCL, WDS) and both held positions (WTC, STO) for fresh Dec 1-4 catalysts; found none - today's gains look like sector beta or already-priced-in late-November news, so no new buy clears the bar. WTC (growth, 12.9% NAV) is still within its 14-day minimum hold with no stop/target hit; STO (core, 7.5% NAV) was opened today and already has a plan. Growth/core split and cash buffer remain within policy, so holding with no trades this session.",
+  "lastUpdated": "2026-12-04T04:11:56Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 61.71,
+    "lastPrice": 61.53,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.61,
+    "lastPrice": 9.55,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.36
+   "lastPrice": 82.19
   },
   "cashFreed": "2026-10-05"
  },
@@ -615,13 +615,13 @@
   },
   {
    "date": "2026-12-04",
-   "nav": 10510.37,
+   "nav": 10488.67,
    "cash": 2153.56,
-   "positionsValue": 8356.81,
-   "benchmarkNav": 10435.89,
-   "benchmarkClose": 82.36,
-   "growthValue": 1357.62,
-   "coreValue": 788.02,
+   "positionsValue": 8335.11,
+   "benchmarkNav": 10414.35,
+   "benchmarkClose": 82.19,
+   "growthValue": 1353.66,
+   "coreValue": 783.1,
    "daytradeValue": 0.0
   }
  ],
