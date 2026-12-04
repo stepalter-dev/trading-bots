@@ -3,13 +3,13 @@
   "cash": 3532.45228590918,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad macro-driven risk-off day: BTC -10.19% and every other watchlist name down 2-6% on vol_x 1.4-4.1x, tied to ETF outflows, leverage unwinds and positioning ahead of the Dec 4 jobs report and Dec 8-9 FOMC meeting, not an asset-specific catalyst (standing lesson #5). NEAR is the lone exception, up +6.77% today and still the only UP-trend name, but I found no fresh December catalyst beyond the already-priced issuance-cut/momentum story, so this looks like continued momentum rather than new news. NEAR is 2 days short of its 14-day minimum hold with no target or stop hit, and every other name is DOWN-trend and ineligible, so holding with no new trades and no rebalancing.",
-  "lastUpdated": "2026-12-03T20:12:17Z",
+  "lastRunNotes": "Broad macro-driven risk-off day (BTC -10.99%, nearly every watchlist name down 2-11% on elevated volume) consistent with standing lesson #5 - this is market-wide beta around the Dec 4 jobs report / Dec 8-9 FOMC, not an asset-specific catalyst, so no new trades are warranted. NEAR remains the only UP-trend name and is still up nicely, but it's 1 day short of its 14-day minimum hold with neither target ($3.85) nor stop ($2.45) hit, so it cannot and should not be touched; web search found no fresh NEAR-specific December news beyond the already-priced issuance-cut/momentum story. All other names are DOWN-trend so new swing buys are barred by the trend filter regardless. Holding with no trades; growth/core balance unchanged (NEAR is the only active-sleeve position).",
+  "lastUpdated": "2026-12-04T02:11:25Z",
   "positions": {
    "NEAR-USD": {
     "shares": 136.934459,
     "avgCost": 2.921085756812793,
-    "lastPrice": 3.3228,
+    "lastPrice": 3.4681,
     "bucket": "growth",
     "openedDate": "2026-11-21",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "BTC-USD",
    "shares": 0.02649852,
    "avgCost": 84447.72255577098,
-   "lastPrice": 52426.08
+   "lastPrice": 52401.25
   },
   "cashFreed": "2026-10-03"
  },
@@ -782,6 +782,17 @@
    "benchmarkNav": 4362.96,
    "benchmarkClose": 52426.08,
    "growthValue": 455.01,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "nav": 5395.91,
+   "cash": 3532.45,
+   "positionsValue": 1863.46,
+   "benchmarkNav": 4360.89,
+   "benchmarkClose": 52401.25,
+   "growthValue": 474.9,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -1788,6 +1799,10 @@
   {
    "date": "2026-12-03",
    "rank": 49
+  },
+  {
+   "date": "2026-12-04",
+   "rank": 51
   }
  ]
 }
