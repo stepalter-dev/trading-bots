@@ -3,13 +3,13 @@
   "cash": 2130.637618731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad market/AI selloff continued today (SPY -1%, semis hit hard) with no name-specific catalyst found for any watchlist trend-UP growth name: Tesla's Dec 3 AGM had no merger vote and no deal confirmed yet (horizon unresolved, so holding), AMD's momentum is undercut by continued heavy insider selling matching two prior losing round-trips, and AMZN/META show no fresh catalyst beyond stale AI-capex/earnings commentary. Holding the TSLA position (day 4 of 14, no stop/target hit) and making no new trades; growth/core balance unaffected since only TSLA is active (100% growth, but position is tiny at 6.2% NAV, well within band once more positions open).",
-  "lastUpdated": "2026-12-04T17:12:08Z",
+  "lastRunNotes": "Broad AI/semiconductor selloff (SPY -1.3%, NVDA -7.6%, AVGO -7.7%, ORCL -9.4%, AMD -7.7%) with no name-specific catalyst confirmed for today across the watchlist; most trend-UP growth names (AMZN, META, AMD) and the Tesla/SpaceX merger remain in a 'talks advancing, nothing signed' state unchanged from recent days, and INTC's insider buy plus CRM's Wikipedia spike don't matter since both are trend-DOWN (no new buys allowed). Holding TSLA (day 4 of 14, no stop/target hit, horizon unresolved pending an actual signed deal) and making no new trades; growth/core balance unaffected (100% growth but a tiny 6.2% of NAV).",
+  "lastUpdated": "2026-12-04T19:11:50Z",
   "positions": {
    "TSLA": {
     "shares": 1,
     "avgCost": 414.4076005,
-    "lastPrice": 413.53,
+    "lastPrice": 413.278,
     "bucket": "growth",
     "openedDate": "2026-11-30",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 731.74
+   "lastPrice": 729.359
   },
   "cashFreed": "2026-10-05"
  },
@@ -607,12 +607,12 @@
   },
   {
    "date": "2026-12-04",
-   "nav": 6654.91,
+   "nav": 6641.28,
    "cash": 2130.64,
-   "positionsValue": 4524.27,
-   "benchmarkNav": 6756.04,
-   "benchmarkClose": 731.74,
-   "growthValue": 413.53,
+   "positionsValue": 4510.64,
+   "benchmarkNav": 6734.06,
+   "benchmarkClose": 729.359,
+   "growthValue": 413.28,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
