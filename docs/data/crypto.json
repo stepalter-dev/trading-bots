@@ -1,15 +1,15 @@
 {
  "state": {
-  "cash": 3532.45228590918,
+  "cash": 3236.52322535542,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad market-wide risk-off again today (BTC -1.29%, every watchlist name DOWN-trend except NEAR), consistent with standing lesson #5 rather than any asset-specific catalyst. Web search found no new NEAR-specific news for early December; the only relevant recent item (ETF outflows outweighing NEAR Intents buybacks, ~34% November drawdown) is already reflected in the existing thesis and price. NEAR is 13 days into its 14-day minimum hold with neither target ($3.85) nor stop ($2.45) hit, so it stays untouched; all other names remain DOWN-trend and ineligible for new buys. No trades this session; active sleeve stays 100% growth (NEAR) vs 0% core, which is outside the 35-65% band, but no genuine catalyst justifies forcing a core buy just to rebalance.",
-  "lastUpdated": "2026-12-04T14:11:42Z",
+  "lastRunNotes": "Broad market-wide crypto crash today (BTC -8.67%, every watchlist name DOWN-trend except NEAR) - classic risk-off beta move per standing lesson #5, not an asset-specific catalyst; web search found no December-specific NEAR news or a distinct cause for today's drop beyond general market panic. NEAR is 13 days into its 14-day minimum hold (1 day short) with neither its $3.85 target nor $2.45 stop hit despite today's -9.31% move, so it stays untouched and already has a plan on file. No other name is eligible for new buys (all DOWN-trend) and day-trading remains paused. No trades this session.",
+  "lastUpdated": "2026-12-04T20:11:27Z",
   "positions": {
    "NEAR-USD": {
     "shares": 136.934459,
     "avgCost": 2.921085756812793,
-    "lastPrice": 3.3503,
+    "lastPrice": 3.1766,
     "bucket": "growth",
     "openedDate": "2026-11-21",
     "plan": {
@@ -30,9 +30,9 @@
   },
   "anchor": {
    "ticker": "BTC-USD",
-   "shares": 0.02649852,
-   "avgCost": 84447.72255577098,
-   "lastPrice": 52018.69
+   "shares": 0.03261452,
+   "avgCost": 77685.29862319937,
+   "lastPrice": 48212.36
   },
   "cashFreed": "2026-10-03"
  },
@@ -787,12 +787,12 @@
   },
   {
    "date": "2026-12-04",
-   "nav": 5369.64,
-   "cash": 3532.45,
-   "positionsValue": 1837.19,
-   "benchmarkNav": 4329.05,
-   "benchmarkClose": 52018.69,
-   "growthValue": 458.77,
+   "nav": 5243.93,
+   "cash": 3236.52,
+   "positionsValue": 2007.41,
+   "benchmarkNav": 4012.28,
+   "benchmarkClose": 48212.36,
+   "growthValue": 434.99,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
@@ -1335,6 +1335,19 @@
     "entryRef": 2.9106
    },
    "sentimentSummary": "Mixed: bullish supply-cut and institutional-adoption narrative vs. bearish ETF outflow and broad crypto risk-off headlines"
+  },
+  {
+   "id": "2026-12-04-BTC-USD-96avy1",
+   "ticker": "BTC-USD",
+   "action": "buy",
+   "shares": 0.006116,
+   "price": 48260.57236,
+   "refPrice": 48212.36,
+   "fee": 0.7674,
+   "date": "2026-12-04T20:11:27Z",
+   "bucket": "anchor",
+   "rationale": "Rebalance: topped the index anchor up to 30% of NAV (core-satellite rule) (reduced: BTC-USD is below its 200-day average).",
+   "horizon": "Permanent core holding"
   }
  ],
  "lessons": [
@@ -1802,7 +1815,7 @@
   },
   {
    "date": "2026-12-04",
-   "rank": 48
+   "rank": 47
   }
  ]
 }
