@@ -1,15 +1,15 @@
 {
  "state": {
-  "cash": 2947.802540532757,
+  "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked the held WTC position (no news since the 27-Nov AGM update; plan and horizon unchanged) and the week's biggest movers with UP trend - WDS, QBE, MQG, CPU - but all recent coverage (results, leadership changes, dividend dates) is already weeks old and priced in, with no fresh dated catalyst. No watchlist name shows unusual volume (all vol_x well under 1.5x) and no Wikipedia attention spikes. Holding with no trades this session; active sleeve stays 100% growth (WTC) / 0% core, outside the 35-65% band, pending a genuine core catalyst.",
-  "lastUpdated": "2026-12-04T00:11:35Z",
+  "lastRunNotes": "Researched WTC (no fresh news since the 27-Nov AGM update; the AFP/ASIC resolutions are older and already priced in) and QBE/WOW, which only had stale, already-priced news. Found a genuine catalyst: oil jumped ~5% on 1 Dec 2026 after fresh Iranian mine strikes hit tankers near the Strait of Hormuz, and UBS expects oil/gas prices to stay 'higher for longer', lifting dividend expectations for energy names. STO.AX also shows UP trend, strong momentum (mom12_1 +36.5%, rank 3/31) and the flagged Wikipedia attention spike. Opened a modest STO core swing to start correcting the 100% growth / 0% core imbalance, sized conservatively since it has already run +10% in 5 days and the mine-clearing situation is contested. Held WTC unchanged, still 7 days from its 14-day minimum hold, plan and horizon intact.",
+  "lastUpdated": "2026-12-04T01:12:51Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 61.3,
+    "lastPrice": 61.66,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -19,6 +19,21 @@
      "rr": 2.56,
      "evPct": 6.67,
      "entryRef": 54.02
+    }
+   },
+   "STO.AX": {
+    "shares": 82,
+    "avgCost": 9.685854731707318,
+    "lastPrice": 9.605,
+    "bucket": "core",
+    "openedDate": "2026-12-04",
+    "plan": {
+     "target": 11.6,
+     "stop": 8.65,
+     "prob": 0.42,
+     "rr": 2.09,
+     "evPct": 1.3,
+     "entryRef": 9.605
     }
    }
   },
@@ -32,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.08
+   "lastPrice": 82.34
   },
   "cashFreed": "2026-10-05"
  },
@@ -600,13 +615,13 @@
   },
   {
    "date": "2026-12-04",
-   "nav": 10486.46,
-   "cash": 2947.8,
-   "positionsValue": 7538.65,
-   "benchmarkNav": 10400.42,
-   "benchmarkClose": 82.08,
-   "growthValue": 1348.6,
-   "coreValue": 0.0,
+   "nav": 10507.35,
+   "cash": 2153.56,
+   "positionsValue": 8353.79,
+   "benchmarkNav": 10433.36,
+   "benchmarkClose": 82.34,
+   "growthValue": 1356.52,
+   "coreValue": 787.61,
    "daytradeValue": 0.0
   }
  ],
@@ -849,6 +864,28 @@
    "rationale": "Post-result rally (Nov 12 beat) has fully reversed - price is now below average cost (-11%), down 3.6% today and 2.7% over 5 days with trend flipped to DOWN, and no new news explains the move. The position's own horizon explicitly called for reassessment if the rally stalled or gave back gains without new news; it has given back more than that, so exiting rather than waiting for the stop.",
    "realizedPnL": -132.64,
    "realizedPnLPct": -11.66
+  },
+  {
+   "id": "2026-12-04-STO.AX-m1jh0p",
+   "ticker": "STO.AX",
+   "action": "buy",
+   "shares": 82,
+   "price": 9.612684,
+   "refPrice": 9.605,
+   "fee": 6.0,
+   "date": "2026-12-04T01:12:51Z",
+   "bucket": "core",
+   "rationale": "Oil jumped ~5% on 1 Dec 2026 after fresh Iranian mine strikes damaged tankers near the Strait of Hormuz, extending the Middle East risk premium; UBS expects oil/gas prices to stay higher for longer, lifting STO/WDS dividend expectations. STO shows UP trend, strong momentum (mom12_1 +36.5%, rank 3/31) and a Wikipedia attention spike (1.5x) consistent with fresh investor interest. The mine-clearing situation is contested (CENTCOM claims the strait was cleared days before the new strikes), so sizing is conservative and the stop is fairly tight relative to the rally already seen.",
+   "horizon": "Reassess in 2-3 weeks, or sooner if Hormuz tensions de-escalate and the oil risk premium unwinds, or if price hits target/stop.",
+   "plan": {
+    "target": 11.6,
+    "stop": 8.65,
+    "prob": 0.42,
+    "rr": 2.09,
+    "evPct": 1.3,
+    "entryRef": 9.605
+   },
+   "sentimentSummary": "Energy headlines are bullish on the risk premium but STO is down slightly today (-0.16%), reflecting two-sided uncertainty over whether the strait is actually clear."
   }
  ],
  "lessons": [],
