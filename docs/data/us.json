@@ -3,13 +3,13 @@
   "cash": 2130.637618731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad AI/semiconductor rout hit NVDA/AMD/AVGO/INTC/ORCL today, but it reads as a continuation of the late-Nov AI-funding-fear selloff rather than a fresh name-specific catalyst, and every notable mover is trend-DOWN so new buys are blocked anyway. AMD's insider selling continues (30 sales, $40.6M, zero buys) matching the pattern behind two prior losing round-trips, so passing again despite the momentum rank. CRM's Wikipedia spike and INTC's insider buy (actually from early Nov, not new) don't change anything since both are trend-DOWN. TSLA's merger-vote catalyst hasn't resolved; holding with the existing plan (target 480/stop 380/45%), well inside the 14-day minimum hold. Growth/core balance: only TSLA active at 6.2% of NAV, within band. Holding, no trades.",
-  "lastUpdated": "2026-12-04T15:12:16Z",
+  "lastRunNotes": "Broad market/AI selloff continued today (SPY -1%, semis hit hard) with no name-specific catalyst found for any watchlist trend-UP growth name: Tesla's Dec 3 AGM had no merger vote and no deal confirmed yet (horizon unresolved, so holding), AMD's momentum is undercut by continued heavy insider selling matching two prior losing round-trips, and AMZN/META show no fresh catalyst beyond stale AI-capex/earnings commentary. Holding the TSLA position (day 4 of 14, no stop/target hit) and making no new trades; growth/core balance unaffected since only TSLA is active (100% growth, but position is tiny at 6.2% NAV, well within band once more positions open).",
+  "lastUpdated": "2026-12-04T17:12:08Z",
   "positions": {
    "TSLA": {
     "shares": 1,
     "avgCost": 414.4076005,
-    "lastPrice": 410.44,
+    "lastPrice": 413.53,
     "bucket": "growth",
     "openedDate": "2026-11-30",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 730.657
+   "lastPrice": 731.74
   },
   "cashFreed": "2026-10-05"
  },
@@ -607,12 +607,12 @@
   },
   {
    "date": "2026-12-04",
-   "nav": 6645.74,
+   "nav": 6654.91,
    "cash": 2130.64,
-   "positionsValue": 4515.1,
-   "benchmarkNav": 6746.04,
-   "benchmarkClose": 730.657,
-   "growthValue": 410.44,
+   "positionsValue": 4524.27,
+   "benchmarkNav": 6756.04,
+   "benchmarkClose": 731.74,
+   "growthValue": 413.53,
    "coreValue": 0.0,
    "daytradeValue": 0.0
   }
