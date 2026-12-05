@@ -1,27 +1,11 @@
 {
  "state": {
-  "cash": 3236.52322535542,
+  "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad market-wide crypto crash today (BTC -8.67%, every watchlist name DOWN-trend except NEAR) - classic risk-off beta move per standing lesson #5, not an asset-specific catalyst; web search found no December-specific NEAR news or a distinct cause for today's drop beyond general market panic. NEAR is 13 days into its 14-day minimum hold (1 day short) with neither its $3.85 target nor $2.45 stop hit despite today's -9.31% move, so it stays untouched and already has a plan on file. No other name is eligible for new buys (all DOWN-trend) and day-trading remains paused. No trades this session.",
-  "lastUpdated": "2026-12-04T20:11:27Z",
-  "positions": {
-   "NEAR-USD": {
-    "shares": 136.934459,
-    "avgCost": 2.921085756812793,
-    "lastPrice": 3.1766,
-    "bucket": "growth",
-    "openedDate": "2026-11-21",
-    "plan": {
-     "target": 3.85,
-     "stop": 2.45,
-     "prob": 0.38,
-     "rr": 2.04,
-     "evPct": 1.73,
-     "entryRef": 2.9106
-    }
-   }
-  },
+  "lastRunNotes": "Broad crypto-wide crash continues today (BTC -16.64% day, -26.65% over 5 days; every watchlist name DOWN-trend with vol_x 2-3.5x). Searches point to macro risk-off (Fed December rate-decision jitters, a weak Nasdaq week) rather than any NEAR-specific news - no distinct NEAR catalyst found. NEAR's own 200-day trend has now flipped DOWN on the watchlist, which was the exact 'reassess immediately' trigger set in its original horizon, so I'm selling the full 14-day-old position now (-6.5%) instead of waiting through more volatility for the wider 10.3% stop. No new buys are possible this session (every name DOWN-trend, day-trading paused), so the active sleeve moves to cash.",
+  "lastUpdated": "2026-12-05T02:11:50Z",
+  "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
    "factor": 0.15495258,
@@ -32,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 48212.36
+   "lastPrice": 44360.05
   },
   "cashFreed": "2026-10-03"
  },
@@ -795,6 +779,17 @@
    "growthValue": 434.99,
    "coreValue": 0.0,
    "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "nav": 5059.31,
+   "cash": 3612.53,
+   "positionsValue": 1446.78,
+   "benchmarkNav": 3691.69,
+   "benchmarkClose": 44360.05,
+   "growthValue": 0.0,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
   }
  ],
  "trades": [
@@ -1348,6 +1343,20 @@
    "bucket": "anchor",
    "rationale": "Rebalance: topped the index anchor up to 30% of NAV (core-satellite rule) (reduced: BTC-USD is below its 200-day average).",
    "horizon": "Permanent core holding"
+  },
+  {
+   "id": "2026-12-05-NEAR-USD-aifs1d",
+   "ticker": "NEAR-USD",
+   "action": "sell",
+   "shares": 136.934459,
+   "price": 2.753044,
+   "refPrice": 2.7558,
+   "fee": 0.9802,
+   "date": "2026-12-05T02:11:50Z",
+   "bucket": "growth",
+   "rationale": "The horizon's explicit reassessment trigger (200-day trend flipping DOWN) has fired, and the broad market-wide risk-off move (not an asset-specific event) undercuts the original momentum/issuance-cut thesis. Selling now locks in a smaller loss than risking the full stop distance in a fast, high-volume, broad decline.",
+   "realizedPnL": -23.99,
+   "realizedPnLPct": -6.0
   }
  ],
  "lessons": [
@@ -1546,6 +1555,24 @@
     "verdict": "unlucky",
     "lesson": "Entry had a genuine, volume-confirmed catalyst (NYSE/Avalanche deal) and a reasonably sized stop, but a broad market-wide risk-off hit within days and triggered the stop before the thesis could play out - consistent with"
    }
+  },
+  {
+   "id": "2026-12-05-NEAR-USD-aifs1d",
+   "date": "2026-12-05T02:11:50Z",
+   "ticker": "NEAR-USD",
+   "bucket": "growth",
+   "entryPrice": 2.9288,
+   "exitPrice": 2.753044,
+   "pnl": -23.99,
+   "pnlPct": -6.0,
+   "daysHeld": 14,
+   "whyBought": "Only UP-trend name on the watchlist with by far the strongest 12-1 month momentum; issuance cut finalized Nov 16 reduces structural sell pressure and institutional adoption (Talos, Intents volume) is a genuine fundamental catalyst, but ETF outflows and market-wide downtrend keep the probability mode",
+   "horizon": "Reassess in ~6 weeks, or immediately if NEAR closes back below its 200-day average (trend flips DOWN) or ETF outflows accelerate materially",
+   "whySold": "The horizon's explicit reassessment trigger (200-day trend flipping DOWN) has fired, and the broad market-wide risk-off move (not an asset-specific event) undercuts the original momentum/issuance-cut thesis. Selling now locks in a smaller loss than risking the full stop distance in a fast, high-volu",
+   "prob": 0.38,
+   "rr": 2.04,
+   "exitReason": null,
+   "review": null
   }
  ],
  "coinbaseRank": [
@@ -1816,6 +1843,10 @@
   {
    "date": "2026-12-04",
    "rank": 47
+  },
+  {
+   "date": "2026-12-05",
+   "rank": 48
   }
  ]
 }
