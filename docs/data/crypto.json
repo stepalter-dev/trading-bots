@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad crypto-wide crash continues today (BTC -16.64% day, -26.65% over 5 days; every watchlist name DOWN-trend with vol_x 2-3.5x). Searches point to macro risk-off (Fed December rate-decision jitters, a weak Nasdaq week) rather than any NEAR-specific news - no distinct NEAR catalyst found. NEAR's own 200-day trend has now flipped DOWN on the watchlist, which was the exact 'reassess immediately' trigger set in its original horizon, so I'm selling the full 14-day-old position now (-6.5%) instead of waiting through more volatility for the wider 10.3% stop. No new buys are possible this session (every name DOWN-trend, day-trading paused), so the active sleeve moves to cash.",
-  "lastUpdated": "2026-12-05T02:11:50Z",
+  "lastRunNotes": "Searched for Fed/macro news and NEAR Protocol-specific news; found no new December catalyst for NEAR or any watchlist name, only confirmation that NEAR is already having its worst monthly drawdown in 3 years on ETF outflows and that broad crypto risk-off (Fed rate jitters) continues. Everything except NEAR is DOWN-trend (no new buys allowed) and NEAR itself was just sold hours ago on its own reassessment trigger, so re-buying it now with no fresh catalyst would be pure churn. Holding 100% cash/anchor this session; growth and core sleeves are both empty, well within the 35-65% band by default.",
+  "lastUpdated": "2026-12-05T08:11:49Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 44360.05
+   "lastPrice": 44814.5
   },
   "cashFreed": "2026-10-03"
  },
@@ -782,11 +782,11 @@
   },
   {
    "date": "2026-12-05",
-   "nav": 5059.31,
+   "nav": 5074.13,
    "cash": 3612.53,
-   "positionsValue": 1446.78,
-   "benchmarkNav": 3691.69,
-   "benchmarkClose": 44360.05,
+   "positionsValue": 1461.6,
+   "benchmarkNav": 3729.51,
+   "benchmarkClose": 44814.5,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1572,7 +1572,10 @@
    "prob": 0.38,
    "rr": 2.04,
    "exitReason": null,
-   "review": null
+   "review": {
+    "verdict": "unlucky",
+    "lesson": "The buy had a genuine, specific catalyst (issuance cut, strongest momentum/UP trend on the watchlist) and the sell followed the pre-set horizon trigger exactly; the loss came from a sudden broad crypto-wide risk-off, not"
+   }
   }
  ],
  "coinbaseRank": [
@@ -1846,7 +1849,7 @@
   },
   {
    "date": "2026-12-05",
-   "rank": 48
+   "rank": 44
   }
  ]
 }
