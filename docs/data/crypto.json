@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Searched for Fed/macro news and NEAR Protocol-specific news; found no new December catalyst for NEAR or any watchlist name, only confirmation that NEAR is already having its worst monthly drawdown in 3 years on ETF outflows and that broad crypto risk-off (Fed rate jitters) continues. Everything except NEAR is DOWN-trend (no new buys allowed) and NEAR itself was just sold hours ago on its own reassessment trigger, so re-buying it now with no fresh catalyst would be pure churn. Holding 100% cash/anchor this session; growth and core sleeves are both empty, well within the 35-65% band by default.",
-  "lastUpdated": "2026-12-05T08:11:49Z",
+  "lastRunNotes": "Every watchlist name is in a DOWN trend versus its 200-day average, so no new swing buys are permitted regardless of catalyst, and there are zero active positions to sell or plan for (fully in cash/anchor). Web searches for fresh Fed/macro and crypto-specific catalysts turned up nothing dated to this session beyond the same broad risk-off backdrop already noted (BTC -4.87% today, every name down 12-26% over 5 days on elevated but not extreme volume, consistent with market-wide beta rather than an asset-specific trigger). Holding 100% cash/anchor again this session; growth and core sleeves remain empty, trivially within the 35-65% band.",
+  "lastUpdated": "2026-12-05T14:11:22Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 44814.5
+   "lastPrice": 43023.86
   },
   "cashFreed": "2026-10-03"
  },
@@ -782,11 +782,11 @@
   },
   {
    "date": "2026-12-05",
-   "nav": 5074.13,
+   "nav": 5015.73,
    "cash": 3612.53,
-   "positionsValue": 1461.6,
-   "benchmarkNav": 3729.51,
-   "benchmarkClose": 44814.5,
+   "positionsValue": 1403.2,
+   "benchmarkNav": 3580.49,
+   "benchmarkClose": 43023.86,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1849,7 +1849,7 @@
   },
   {
    "date": "2026-12-05",
-   "rank": 44
+   "rank": 43
   }
  ]
 }
