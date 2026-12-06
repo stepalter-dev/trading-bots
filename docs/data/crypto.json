@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Every watchlist name is still in a DOWN trend vs its 200-day average, so the trend filter blocks all new swing buys regardless of catalyst, and there are zero active positions to sell or re-plan (fully in cash/anchor). Web searches found a broad market-wide crypto risk-off (liquidations, macro/dollar strength) consistent with BTC -3.76% today and double-digit 5-day declines across the board, but no asset-specific catalyst for any single name. Holding 100% cash/anchor again this session; growth and core sleeves remain empty.",
-  "lastUpdated": "2026-12-06T02:11:18Z",
+  "lastRunNotes": "Every watchlist name remains in a DOWN trend vs its 200-day average, so the trend filter blocks all new swing buys regardless of catalyst, and there are zero active positions to sell or re-plan (fully in cash/anchor, 72% of NAV in cash). Today's +1.97% BTC move looks like a broad relief bounce off oversold levels (vol_x near 1-1.7x across the board, no single name standing out) rather than an asset-specific catalyst; web searches found no December-2026-specific news, only generic context that prior crypto bounces after deep drawdowns were often short-covering rallies rather than confirmed trend reversals. Holding 100% cash/anchor again this session; growth and core sleeves remain empty.",
+  "lastUpdated": "2026-12-06T08:11:17Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 43672.13
+   "lastPrice": 43860.99
   },
   "cashFreed": "2026-10-03"
  },
@@ -793,11 +793,11 @@
   },
   {
    "date": "2026-12-06",
-   "nav": 5036.88,
+   "nav": 5043.03,
    "cash": 3612.53,
-   "positionsValue": 1424.35,
-   "benchmarkNav": 3634.44,
-   "benchmarkClose": 43672.13,
+   "positionsValue": 1430.51,
+   "benchmarkNav": 3650.16,
+   "benchmarkClose": 43860.99,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1864,7 +1864,7 @@
   },
   {
    "date": "2026-12-06",
-   "rank": 43
+   "rank": 39
   }
  ]
 }
