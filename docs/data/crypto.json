@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Every watchlist name remains in a DOWN trend vs its 200-day average, so the trend filter blocks all new swing buys regardless of catalyst, and there are zero active positions to sell or re-plan (fully in cash/anchor, 72% of NAV in cash). Today's +1.97% BTC move looks like a broad relief bounce off oversold levels (vol_x near 1-1.7x across the board, no single name standing out) rather than an asset-specific catalyst; web searches found no December-2026-specific news, only generic context that prior crypto bounces after deep drawdowns were often short-covering rallies rather than confirmed trend reversals. Holding 100% cash/anchor again this session; growth and core sleeves remain empty.",
-  "lastUpdated": "2026-12-06T08:11:17Z",
+  "lastRunNotes": "Every watchlist name is in a DOWN 200-day trend except NEAR-USD (UP), but NEAR's catalyst already played out: the Dec 2 NSA call for quantum-resistant crypto and NEAR's post-quantum roadmap drove a spike to ~$3.31-3.50 on Dec 3-4 that has since faded (5d% -5.41% to $2.98 now). Today's +5.87% in NEAR is part of a broad market-wide relief bounce (BTC +8.66%, nearly every watchlist name up together, vol_x mostly near 1.0) rather than a fresh asset-specific catalyst, matching the 'broad beta day' pattern from standing lessons. No held positions exist to sell or re-plan (fully in cash/anchor). Holding with no new trades: stale catalyst, Fed decision looming Dec 9, and no genuine edge found.",
+  "lastUpdated": "2026-12-06T20:11:36Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 43860.99
+   "lastPrice": 46797.55
   },
   "cashFreed": "2026-10-03"
  },
@@ -793,11 +793,11 @@
   },
   {
    "date": "2026-12-06",
-   "nav": 5043.03,
+   "nav": 5138.81,
    "cash": 3612.53,
-   "positionsValue": 1430.51,
-   "benchmarkNav": 3650.16,
-   "benchmarkClose": 43860.99,
+   "positionsValue": 1526.28,
+   "benchmarkNav": 3894.54,
+   "benchmarkClose": 46797.55,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
