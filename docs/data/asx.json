@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked WTC and STO (both held) plus today's movers BHP, RIO, WOW, and QBE for fresh Dec 5-7 catalysts. Found none bullish: WTC's rally is still the already-priced Nov 27 AGM update; STO's Hormuz oil-risk thesis is unchanged with no new escalation/de-escalation news; BHP/RIO gains look like generic commodity beta; WOW's only fresh catalyst (a Dec 4 data breach plus a lost ACCC court case) is bearish despite its #1 momentum rank, so it's not a buy; QBE has no new news beyond already-priced late-Nov guidance. WTC remains within its 14-day min hold (4 days left) and STO within its hold with both plans intact, so holding with no trades this session. Growth/core split and cash buffer remain within policy.",
-  "lastUpdated": "2026-12-07T00:12:08Z",
+  "lastRunNotes": "Re-checked held positions (WTC, STO) and today's modest movers (BHP, RIO, TNE, XRO) for fresh Dec 6-7 catalysts; found none. WTC's rally remains the already-priced Nov 27 AGM update with no new news, and it's still inside its 14-day min hold (4 days left). STO's Hormuz oil-risk thesis is unchanged with no fresh escalation/de-escalation headlines, also within its min hold. TNE's +2.35% and BHP/RIO's moves look like generic beta/already-priced results (TNE FY26 results were Nov 17), not new triggers, and BHP/RIO are in DOWN trend anyway. Holding everything; growth/core balance within held positions is unchanged (WTC growth 12.9% NAV, STO core 7.4% NAV).",
+  "lastUpdated": "2026-12-07T01:11:36Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 62.095,
+    "lastPrice": 61.6,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.405,
+    "lastPrice": 9.435,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.41
+   "lastPrice": 82.26
   },
   "cashFreed": "2026-10-05"
  },
@@ -626,13 +626,13 @@
   },
   {
    "date": "2026-12-07",
-   "nav": 10505.8,
+   "nav": 10486.06,
    "cash": 2153.56,
-   "positionsValue": 8352.24,
-   "benchmarkNav": 10442.23,
-   "benchmarkClose": 82.41,
-   "growthValue": 1366.09,
-   "coreValue": 771.21,
+   "positionsValue": 8332.5,
+   "benchmarkNav": 10423.22,
+   "benchmarkClose": 82.26,
+   "growthValue": 1355.2,
+   "coreValue": 773.67,
    "daytradeValue": 0.0
   }
  ],
