@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Every watchlist ticker remains in a DOWN 200-day trend, so no new swing buys are permitted regardless of catalyst, and there are no held active positions to sell or plan for - the active sleeve is 100% cash. Web search confirms this is a broad market-wide risk-off (crypto Fear & Greed near extreme fear, total market cap down sharply from October highs) tied to macro/Fed worries ahead of the Dec 9 FOMC decision, not an asset-specific catalyst, consistent with last session's read. Holding with no trades this session.",
-  "lastUpdated": "2026-12-07T14:12:07Z",
+  "lastRunNotes": "Checked NEAR-USD, the only UP-trend/high-momentum name on the watchlist, but found no fresh catalyst: its 12-month momentum is residual from a September rally that NEAR has been unwinding all November (worst month in 3 years), and the current 5-day -8.81% move continues that unwind rather than reflecting new news; volume is also unremarkable (0.78x). BCH has a real catalyst (a quantum-resistant signature proposal deadline) but is in a DOWN trend and not buyable. Broader market strength today (+2.63% BTC) looks like pre-FOMC (Dec 8-9) positioning, not asset-specific. Holding 100% cash in the active sleeve with no trades this session.",
+  "lastUpdated": "2026-12-07T20:11:50Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 46697.61
+   "lastPrice": 47625.38
   },
   "cashFreed": "2026-10-03"
  },
@@ -804,11 +804,11 @@
   },
   {
    "date": "2026-12-07",
-   "nav": 5135.55,
+   "nav": 5165.81,
    "cash": 3612.53,
-   "positionsValue": 1523.02,
-   "benchmarkNav": 3886.23,
-   "benchmarkClose": 46697.61,
+   "positionsValue": 1553.28,
+   "benchmarkNav": 3963.44,
+   "benchmarkClose": 47625.38,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1879,7 +1879,7 @@
   },
   {
    "date": "2026-12-07",
-   "rank": 37
+   "rank": 40
   }
  ]
 }
