@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Every watchlist ticker remains in a DOWN 200-day trend (including NEAR-USD, whose prior quantum-catalyst bounce has fully faded), so the trend filter blocks all new swing buys regardless of today's move. Today's broad +4-16% pop across nearly every name alongside BTC +9% with vol_x mostly near 1x is a market-wide relief bounce off oversold levels, not an asset-specific catalyst - matching the standing 'broad beta day' lesson. Web search found no fresh December 2026 news confirming a specific trigger for BCH (largest mover, also has a Wikipedia attention spike) or any other name. No positions are held, so there is nothing to sell or re-plan. Holding, fully in cash/anchor.",
-  "lastUpdated": "2026-12-07T02:11:23Z",
+  "lastRunNotes": "All growth/core tickers are in a DOWN 200-day trend except NEAR-USD, the only name technically eligible for a new swing buy. Web search found no fresh NEAR catalyst - coverage instead describes NEAR's worst monthly loss in three years on ETF outflows, and today it was flat (-0.36% day, vol_x 0.82, no volume spike), so its old quantum-catalyst bounce has fully faded as noted before. Today's broad +0.5-4.5% move across nearly every watchlist name alongside BTC +3.66% with vol_x near 1x reads as another market-wide relief bounce off oversold levels, not an asset-specific catalyst - no name showed confirmed news plus unusual volume. No active positions are held (fully in cash besides the anchor), so there is nothing to rebalance or add a plan for. Holding with zero trades this session.",
+  "lastUpdated": "2026-12-07T08:12:07Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 46914.77
+   "lastPrice": 48087.7
   },
   "cashFreed": "2026-10-03"
  },
@@ -804,11 +804,11 @@
   },
   {
    "date": "2026-12-07",
-   "nav": 5142.63,
+   "nav": 5180.89,
    "cash": 3612.53,
-   "positionsValue": 1530.1,
-   "benchmarkNav": 3904.3,
-   "benchmarkClose": 46914.77,
+   "positionsValue": 1568.36,
+   "benchmarkNav": 4001.91,
+   "benchmarkClose": 48087.7,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1879,7 +1879,7 @@
   },
   {
    "date": "2026-12-07",
-   "rank": 39
+   "rank": 40
   }
  ]
 }
