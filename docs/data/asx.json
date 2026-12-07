@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked today's movers (WOW, QBE, TCL, WDS) and both held positions (WTC, STO) for fresh Dec 1-4 catalysts; found none - today's gains look like sector beta or already-priced-in late-November news, so no new buy clears the bar. WTC (growth, 12.9% NAV) is still within its 14-day minimum hold with no stop/target hit; STO (core, 7.5% NAV) was opened today and already has a plan. Growth/core split and cash buffer remain within policy, so holding with no trades this session.",
-  "lastUpdated": "2026-12-04T04:11:56Z",
+  "lastRunNotes": "Checked WTC and STO (both held) plus today's movers BHP, RIO, WOW, and QBE for fresh Dec 5-7 catalysts. Found none bullish: WTC's rally is still the already-priced Nov 27 AGM update; STO's Hormuz oil-risk thesis is unchanged with no new escalation/de-escalation news; BHP/RIO gains look like generic commodity beta; WOW's only fresh catalyst (a Dec 4 data breach plus a lost ACCC court case) is bearish despite its #1 momentum rank, so it's not a buy; QBE has no new news beyond already-priced late-Nov guidance. WTC remains within its 14-day min hold (4 days left) and STO within its hold with both plans intact, so holding with no trades this session. Growth/core split and cash buffer remain within policy.",
+  "lastUpdated": "2026-12-07T00:12:08Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 61.53,
+    "lastPrice": 62.095,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.55,
+    "lastPrice": 9.405,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.19
+   "lastPrice": 82.41
   },
   "cashFreed": "2026-10-05"
  },
@@ -622,6 +622,17 @@
    "benchmarkClose": 82.19,
    "growthValue": 1353.66,
    "coreValue": 783.1,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-07",
+   "nav": 10505.8,
+   "cash": 2153.56,
+   "positionsValue": 8352.24,
+   "benchmarkNav": 10442.23,
+   "benchmarkClose": 82.41,
+   "growthValue": 1366.09,
+   "coreValue": 771.21,
    "daytradeValue": 0.0
   }
  ],
