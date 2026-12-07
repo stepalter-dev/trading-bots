@@ -1,6 +1,6 @@
 {
  "state": {
-  "cash": 8498.0,
+  "cash": 8353.0,
   "startingCash": 10000.0,
   "holdings": {
    "yc-lyon": {
@@ -526,7 +526,7 @@
     "thesis": "AI-native ERP/autonomous accounting platform for LatAm SMBs with an AI assistant (Erwin) for financial Q&A; founders report 10 paying clients across Chile, Mexico, Brazil and the US, which is unusually concrete traction for this stage.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.8,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-quivly-ai": {
     "id": "yc-quivly-ai",
@@ -551,7 +551,7 @@
     "thesis": "Post-sales AI agents handling onboarding, usage-drop detection and renewal prep for usage-based B2B companies; launched Oct 8 2026 with working Slack/web/MCP integrations and a differentiated 'Radar' expansion-detection feature. Crowded post-sales-AI category is the main risk.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-blinka": {
     "id": "yc-blinka",
@@ -576,7 +576,7 @@
     "thesis": "US-dollar banking infrastructure for Latin American companies with complex cross-border entity structures; founders report $10M+ processed in the first two months with a closed pilot group of 25 companies, which is unusually strong traction pre-Demo-Day. Fintech-for-LatAm-SMBs is a proven wedge (cf. Clara, Pomelo) and the brothers already have real-world banking/ops experience.",
     "pRaise12m": 0.45,
     "pAlive12m": 0.8,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-pomerado": {
     "id": "yc-pomerado",
@@ -601,7 +601,7 @@
     "thesis": "Open-source (MIT) tool that turns any website, including login/2FA-gated ones, into a deterministic MCP integration for AI agents; has a working GitHub repo, docs site, and a hosted Cloud tier. Rides the fast-growing agent-tooling/MCP ecosystem where distribution via open source is a credible wedge, though monetization of the open-core is still unproven.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.65,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-shepherd-robotics": {
     "id": "yc-shepherd-robotics",
@@ -626,7 +626,7 @@
     "thesis": "General-purpose robots aimed at AI-infrastructure labor (data center build/ops, cable and wire harness assembly, kitting/packaging) with demonstrated wire-insertion and PCB-kitting capability. Timely 'robots to build the AI buildout' thesis that YC and other investors have been chasing hard this cycle; capital-intensive hardware raises risk but also means strong follow-on potential if milestones land.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.7,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-graypass": {
     "id": "yc-graypass",
@@ -651,7 +651,7 @@
     "thesis": "Continuous, passwordless identity verification (cognitive/behavioral biometrics) that reconfirms the expected human is still in control before a sensitive action completes. As AI agents increasingly take real-world actions on people's behalf, verifying a human (not a hijacked agent/session) is in the loop becomes a real security primitive; small team and unproven enterprise sales motion are the main risks.",
     "pRaise12m": 0.25,
     "pAlive12m": 0.6,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-praxis": {
     "id": "yc-praxis",
@@ -676,7 +676,7 @@
     "thesis": "AI agents automating law-firm operations (intake, onboarding, billing) rather than legal research/drafting, which differentiates it from well-capitalized legal-research players like Harvey and Legora. Smallest cheque of the week given the crowded legal-AI field and a two-person team; a toe-hold bet on the ops-automation angle rather than the core legal-research battleground.",
     "pRaise12m": 0.2,
     "pAlive12m": 0.5,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-telamont": {
     "id": "yc-telamont",
@@ -701,7 +701,7 @@
     "thesis": "AI that reads construction contracts, specs and drawings to flag conflicts and risks before disputes or rework, with integrations into Procore/Autodesk and visible construction-firm client logos already on the site. Team of 6 and a clear enterprise wedge (notice drafting, RFIs) in a space where a direct comparable (Primepoint) just closed a $10M seed, suggesting real investor appetite for this niche.",
     "pRaise12m": 0.45,
     "pAlive12m": 0.88,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-organizely": {
     "id": "yc-organizely",
@@ -726,7 +726,7 @@
     "thesis": "AI-native ERP for growing manufacturers (inventory, BOMs, planning, purchasing, maintenance) built by three co-founders who ran their own factory for six years -- strong founder-market fit. Already has a named customer (Kinetic Labs) citing margin and time savings, which is more traction than most pre-demo-day YC companies show this early.",
     "pRaise12m": 0.42,
     "pAlive12m": 0.85,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-cesara": {
     "id": "yc-cesara",
@@ -751,7 +751,7 @@
     "thesis": "Governed agentic AI for hospital revenue-cycle and managed-care teams: checks claims/remits against payer contracts to catch underpayments and draft appeals. Enterprise-grade positioning (SOC2 Type II, HIPAA BAA, Epic/Oracle Health/MEDITECH integrations) and endorsements from former health-system CIOs suggest a team that can actually sell into hospitals, a notoriously hard market to crack.",
     "pRaise12m": 0.4,
     "pAlive12m": 0.85,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-07"
    },
    "yc-simantic": {
     "id": "yc-simantic",
@@ -1102,6 +1102,131 @@
     "pRaise12m": 0.3,
     "pAlive12m": 0.75,
     "lastChecked": "2026-11-30"
+   },
+   "yc-byteask": {
+    "id": "yc-byteask",
+    "name": "ByteAsk",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/byteask",
+    "website": "https://byteask.ai/",
+    "oneLiner": "Software factory for high-performance C, C++ and CUDA",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/byteask.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-12-07",
+    "tranches": [
+     {
+      "amount": 30.0,
+      "valuation": 25000000.0,
+      "date": "2026-12-07"
+     }
+    ],
+    "entryValuation": 25000000.0,
+    "markValuation": 25000000.0,
+    "status": "active",
+    "thesis": "AI coding agent for C/C++ targeting defense, aerospace, HFT and embedded, a defensible niche most AI-coding startups ignore. Repeat founders (prior exit to Manupatra) and a $1M pre-seed led by YC itself give real signal despite the tiny team.",
+    "pRaise12m": 0.4,
+    "pAlive12m": 0.8,
+    "lastChecked": "2026-12-07"
+   },
+   "yc-superserve": {
+    "id": "yc-superserve",
+    "name": "Superserve",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/superserve",
+    "website": "https://superserve.ai",
+    "oneLiner": "Virtual machines for long-horizon agents",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/superserve.json",
+    "teamSizeAtEntry": 3,
+    "investedDate": "2026-12-07",
+    "tranches": [
+     {
+      "amount": 30.0,
+      "valuation": 25000000.0,
+      "date": "2026-12-07"
+     }
+    ],
+    "entryValuation": 25000000.0,
+    "markValuation": 25000000.0,
+    "status": "active",
+    "thesis": "Persistent, pausable VMs for long-running AI agents, reportedly already running 100k+ machines/week for customers including Lindy and Y Combinator itself. Agent infra is a crowded field but this is a real, differentiated wedge (snapshot/resume) with paying usage.",
+    "pRaise12m": 0.35,
+    "pAlive12m": 0.75,
+    "lastChecked": "2026-12-07"
+   },
+   "yc-evardi": {
+    "id": "yc-evardi",
+    "name": "Evardi",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/evardi",
+    "website": "https://evardi.ai/",
+    "oneLiner": "Automating outage engineering for the electric grid",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/evardi.json",
+    "teamSizeAtEntry": 4,
+    "investedDate": "2026-12-07",
+    "tranches": [
+     {
+      "amount": 30.0,
+      "valuation": 20000000.0,
+      "date": "2026-12-07"
+     }
+    ],
+    "entryValuation": 20000000.0,
+    "markValuation": 20000000.0,
+    "status": "active",
+    "thesis": "Builds a live network model of the electric distribution grid for utility operators to cut outage minutes. Founder has direct Kenya Power grid-ops experience plus Autodesk/Deloitte utility consulting background; large, under-digitized market with long sales cycles as the main risk.",
+    "pRaise12m": 0.3,
+    "pAlive12m": 0.7,
+    "lastChecked": "2026-12-07"
+   },
+   "yc-isoquant": {
+    "id": "yc-isoquant",
+    "name": "isoquant",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/isoquant",
+    "website": "https://isoquant.ai/",
+    "oneLiner": "Neolab serving the fastest inference for consumer AI",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/isoquant.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-12-07",
+    "tranches": [
+     {
+      "amount": 30.0,
+      "valuation": 22000000.0,
+      "date": "2026-12-07"
+     }
+    ],
+    "entryValuation": 22000000.0,
+    "markValuation": 22000000.0,
+    "status": "active",
+    "thesis": "Self-optimizing inference cloud for open models, claiming 1.5T+ tokens served and 3,200 MAU with 40% WoW growth. Inference-cost arbitrage is commoditizing fast, but the reported usage numbers (if even partially true) are ahead of most peers at this stage.",
+    "pRaise12m": 0.35,
+    "pAlive12m": 0.7,
+    "lastChecked": "2026-12-07"
+   },
+   "yc-oasive": {
+    "id": "yc-oasive",
+    "name": "Oasive",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/oasive",
+    "website": "https://www.oasive.ai",
+    "oneLiner": "Credit research for bond investors",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/oasive.json",
+    "teamSizeAtEntry": 1,
+    "investedDate": "2026-12-07",
+    "tranches": [
+     {
+      "amount": 25.0,
+      "valuation": 18000000.0,
+      "date": "2026-12-07"
+     }
+    ],
+    "entryValuation": 18000000.0,
+    "markValuation": 18000000.0,
+    "status": "active",
+    "thesis": "Credit research for municipal bond analysts (and MBS/rates products) with real list pricing ($200/mo, $12k/yr tiers) already live. Solo founder is a key-person risk, but domain fit (ex-Wells Fargo MBS) and a genuinely underserved analyst workflow support a small cheque.",
+    "pRaise12m": 0.25,
+    "pAlive12m": 0.65,
+    "lastChecked": "2026-12-07"
    }
   },
   "seen": [
@@ -1111,10 +1236,13 @@
    "gh-ccch1mneyyy/dsh-go",
    "gh-ebony-vinyl/dsh-our-free-model",
    "gh-erkamyaman/rust-anything",
+   "gh-ersinkoc/phonebox",
    "gh-gathin23/cleanyourtv",
    "gh-google-research/harness2",
+   "gh-havenicec/google-qr-sms-helper",
    "gh-heydamir/unslop",
    "gh-horizon-rust/horizon",
+   "gh-huami1314/gestaltx",
    "gh-itsnotrexed/leonida",
    "gh-jakeschincariol/day-trader-skill",
    "gh-jakeschincariol/replica-skill",
@@ -1126,10 +1254,12 @@
    "gh-lee-xeo/claude-cage",
    "gh-libracoder/kiri",
    "gh-marvisak/victory",
+   "gh-mdiri-ai/soduwork",
    "gh-minireel/hghub",
    "gh-niko1221/strata",
    "gh-patch-gg/pixelfx",
    "gh-pengchujin/aerial-tv",
+   "gh-rddmwmddr/android-ad-cleaner",
    "gh-routinemiku/apkstart",
    "gh-seedds/nxnative",
    "gh-storytold/craft-anything",
@@ -1139,8 +1269,11 @@
    "gh-storytold/photocraft",
    "gh-storytold/wordcraft",
    "gh-tangency-labs/solidcraft",
+   "gh-unclebob/ub-mode",
+   "gh-valentderah/totk-pc-recomp",
    "gh-wangzan101/mika",
    "gh-wheresryan22/anatomy",
+   "gh-wrong-nebula/forma",
    "gh-xiaoyang111222/cn-math-taxonomy",
    "gh-yetone/magpie",
    "gh-zagitta/gpu-unlock",
@@ -1225,6 +1358,14 @@
    "hn-50669673",
    "hn-50677091",
    "hn-50681616",
+   "hn-50704595",
+   "hn-50706368",
+   "hn-50713581",
+   "hn-50730306",
+   "hn-50734761",
+   "hn-50735795",
+   "hn-50742379",
+   "hn-50762625",
    "ph-1203994",
    "ph-1238671",
    "ph-1249438",
@@ -1295,17 +1436,26 @@
    "ph-1316260",
    "ph-1317808",
    "ph-1318840",
+   "ph-1321414",
    "ph-1321761",
    "ph-1322636",
    "ph-1322851",
    "ph-1323133",
    "ph-1325736",
+   "ph-1327578",
    "ph-1328322",
    "ph-1329055",
+   "ph-1329293",
+   "ph-1329417",
    "ph-1330034",
    "ph-1332717",
+   "ph-1332839",
    "ph-1334942",
+   "ph-1335268",
+   "ph-1341627",
+   "ph-1343135",
    "yc-0security",
+   "yc-acyclic",
    "yc-adalat-ai",
    "yc-agent-relay",
    "yc-altair-health",
@@ -1322,11 +1472,13 @@
    "yc-blinka",
    "yc-boat",
    "yc-boxesdev",
+   "yc-byteask",
    "yc-caladh",
    "yc-canos",
    "yc-capveon",
    "yc-cesara",
    "yc-constor",
+   "yc-contourholdings",
    "yc-conus",
    "yc-covera",
    "yc-cyclon",
@@ -1335,6 +1487,7 @@
    "yc-deploy",
    "yc-dydema",
    "yc-elimentary",
+   "yc-evardi",
    "yc-everyapp",
    "yc-fire-wallet",
    "yc-frontrunner",
@@ -1344,11 +1497,13 @@
    "yc-halmos-labs",
    "yc-herdr",
    "yc-hillstar",
+   "yc-hiro-industries",
    "yc-hopper",
    "yc-hue",
    "yc-hundred",
    "yc-ignition-benefits",
    "yc-inflection-space-systems",
+   "yc-isoquant",
    "yc-kanopy",
    "yc-keres",
    "yc-lantern-ai",
@@ -1364,6 +1519,8 @@
    "yc-neomatter",
    "yc-nodus-compute",
    "yc-nuum-robotics",
+   "yc-nxtcure-labs",
+   "yc-oasive",
    "yc-open-actuation",
    "yc-openhack",
    "yc-openlake-technologies",
@@ -1390,6 +1547,7 @@
    "yc-rivereditor",
    "yc-rook-space",
    "yc-rote",
+   "yc-routerplus",
    "yc-rystic",
    "yc-saccade",
    "yc-sentient-os",
@@ -1403,12 +1561,14 @@
    "yc-streamline-systems",
    "yc-super-powers-mobility-spm",
    "yc-superradiant",
+   "yc-superserve",
    "yc-taanai",
    "yc-talos-us",
    "yc-telamont",
    "yc-tesser",
    "yc-the-agentic-data-co",
    "yc-the-company-company",
+   "yc-the-subvocal-company",
    "yc-theo",
    "yc-tilion",
    "yc-tilo",
@@ -1419,6 +1579,7 @@
    "yc-twentyfour26",
    "yc-ufoai",
    "yc-useforward",
+   "yc-uxduck",
    "yc-veltha",
    "yc-vexo",
    "yc-vouchwealth",
@@ -1426,8 +1587,8 @@
    "yc-vyra",
    "yc-xulux"
   ],
-  "lastUpdated": "2026-11-30T00:12:36Z",
-  "lastRunNotes": "Checked all 10 holdings due this cycle (Tire Swing, UFO.ai, Keres, Grep AI, Orca Aerospace, Archangel Health, Deploy, Boat, Sona8, OpenSEO) via web search; found no verified raises, acquisitions, or shutdowns beyond their original ~US$125K YC deals already reflected in cost basis, so no marks changed. Backed four YC Fall 2026 B2B picks with real early traction in underserved enterprise niches: Risklytics (frontier-tech insurance brokerage, already launched with carrier relationships), Elimentary (AI back-office agents for private credit, has a live multiyear customer per press coverage), Armorer Labs (continuous AI-agent security verification with a notable security-industry adviser), and Definite (read-only finance data layer built by Waterloo/BitGo/Meta alumni). No own-research pick this week; stayed within the candidates list."
+  "lastUpdated": "2026-12-07T00:12:18Z",
+  "lastRunNotes": "Checked the 10 holdings due for review (Sintropix, Quivly AI, Blinka, Pomerado, Shepherd Robotics, GrayPass, Praxis, Telamont, Organizely, Cesara); all funding/news chatter found was unverified aggregator template data or name-collisions with other companies, so no marks were taken. Backed five YC Fall 2026 infra/vertical plays with real signal: ByteAsk (confirmed $1M pre-seed led by YC, repeat founders), Superserve (reportedly running YC's and Lindy's agent workloads), Evardi (founder with direct utility-grid ops experience), Isoquant (large reported inference-serving traction), and Oasive (already has paying muni-bond research tiers, though solo-founder risk)."
  },
  "nav_history": [
   {
@@ -1499,6 +1660,13 @@
    "cash": 8498.0,
    "holdingsValue": 1502.0,
    "deployed": 1502.0
+  },
+  {
+   "date": "2026-12-07",
+   "nav": 10000.0,
+   "cash": 8353.0,
+   "holdingsValue": 1647.0,
+   "deployed": 1647.0
   }
  ],
  "deals": [
@@ -2073,6 +2241,71 @@
    "pAlive12m": 0.75,
    "thesis": "Read-only data layer that normalizes finance-system records so teams can build back-office/reporting agents on top, with an initial regulatory-reporting push for banks. Founders are Waterloo grads with BitGo/Meta backgrounds, a stronger-than-average pedigree for this stage.",
    "url": "https://www.ycombinator.com/companies/definite"
+  },
+  {
+   "type": "invest",
+   "id": "yc-byteask",
+   "name": "ByteAsk",
+   "source": "YC Fall 2026",
+   "date": "2026-12-07T00:12:18Z",
+   "amount": 30.0,
+   "valuation": 25000000.0,
+   "pRaise12m": 0.4,
+   "pAlive12m": 0.8,
+   "thesis": "AI coding agent for C/C++ targeting defense, aerospace, HFT and embedded, a defensible niche most AI-coding startups ignore. Repeat founders (prior exit to Manupatra) and a $1M pre-seed led by YC itself give real signal despite the tiny team.",
+   "url": "https://www.ycombinator.com/companies/byteask"
+  },
+  {
+   "type": "invest",
+   "id": "yc-superserve",
+   "name": "Superserve",
+   "source": "YC Fall 2026",
+   "date": "2026-12-07T00:12:18Z",
+   "amount": 30.0,
+   "valuation": 25000000.0,
+   "pRaise12m": 0.35,
+   "pAlive12m": 0.75,
+   "thesis": "Persistent, pausable VMs for long-running AI agents, reportedly already running 100k+ machines/week for customers including Lindy and Y Combinator itself. Agent infra is a crowded field but this is a real, differentiated wedge (snapshot/resume) with paying usage.",
+   "url": "https://www.ycombinator.com/companies/superserve"
+  },
+  {
+   "type": "invest",
+   "id": "yc-evardi",
+   "name": "Evardi",
+   "source": "YC Fall 2026",
+   "date": "2026-12-07T00:12:18Z",
+   "amount": 30.0,
+   "valuation": 20000000.0,
+   "pRaise12m": 0.3,
+   "pAlive12m": 0.7,
+   "thesis": "Builds a live network model of the electric distribution grid for utility operators to cut outage minutes. Founder has direct Kenya Power grid-ops experience plus Autodesk/Deloitte utility consulting background; large, under-digitized market with long sales cycles as the main risk.",
+   "url": "https://www.ycombinator.com/companies/evardi"
+  },
+  {
+   "type": "invest",
+   "id": "yc-isoquant",
+   "name": "isoquant",
+   "source": "YC Fall 2026",
+   "date": "2026-12-07T00:12:18Z",
+   "amount": 30.0,
+   "valuation": 22000000.0,
+   "pRaise12m": 0.35,
+   "pAlive12m": 0.7,
+   "thesis": "Self-optimizing inference cloud for open models, claiming 1.5T+ tokens served and 3,200 MAU with 40% WoW growth. Inference-cost arbitrage is commoditizing fast, but the reported usage numbers (if even partially true) are ahead of most peers at this stage.",
+   "url": "https://www.ycombinator.com/companies/isoquant"
+  },
+  {
+   "type": "invest",
+   "id": "yc-oasive",
+   "name": "Oasive",
+   "source": "YC Fall 2026",
+   "date": "2026-12-07T00:12:18Z",
+   "amount": 25.0,
+   "valuation": 18000000.0,
+   "pRaise12m": 0.25,
+   "pAlive12m": 0.65,
+   "thesis": "Credit research for municipal bond analysts (and MBS/rates products) with real list pricing ($200/mo, $12k/yr tiers) already live. Solo founder is a key-person risk, but domain fit (ex-Wells Fargo MBS) and a genuinely underserved analyst workflow support a small cheque.",
+   "url": "https://www.ycombinator.com/companies/oasive"
   }
  ],
  "forecasts": [
@@ -2778,6 +3011,86 @@
    "prob": 0.75,
    "made": "2026-11-30",
    "due": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "id": "yc-byteask",
+   "event": "raise_12m",
+   "prob": 0.4,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-byteask",
+   "event": "alive_12m",
+   "prob": 0.8,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-superserve",
+   "event": "raise_12m",
+   "prob": 0.35,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-superserve",
+   "event": "alive_12m",
+   "prob": 0.75,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-evardi",
+   "event": "raise_12m",
+   "prob": 0.3,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-evardi",
+   "event": "alive_12m",
+   "prob": 0.7,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-isoquant",
+   "event": "raise_12m",
+   "prob": 0.35,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-isoquant",
+   "event": "alive_12m",
+   "prob": 0.7,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-oasive",
+   "event": "raise_12m",
+   "prob": 0.25,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-oasive",
+   "event": "alive_12m",
+   "prob": 0.65,
+   "made": "2026-12-07",
+   "due": "2027-12-07",
    "outcome": null
   }
  ]
