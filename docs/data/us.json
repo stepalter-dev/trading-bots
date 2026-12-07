@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "TSLA's Dec 3 shareholder meeting re-elected the board (Musk, Denholm, Straubel) but the chair explicitly said there is no SpaceX merger agreement and took no questions on it, so the hoped-for catalyst didn't land; TSLA is now trading below its $380 stop (363.15), so the binding stop rule should close it automatically rather than me forcing a sell. The rest of the tape is a continuing broad AI/semi/megacap pullback (SPY -0.50%, NVDA/AMD/AVGO/ORCL/INTC all red) with no name-specific news; AMZN's re:Invent chip/AI announcements got praised but shares still fell with the sector, and META's bounce has no confirmed same-day catalyst in search results. Insider activity in NVDA/AMD/META is routine open-market selling, not a buy signal. With no verified, specific catalyst on any trend-UP watchlist name, holding cash (now effectively higher once TSLA's stop clears) is the right call this session. Stop-loss exits: TSLA.",
-  "lastUpdated": "2026-12-07T15:13:03Z",
+  "lastRunNotes": "No active positions and no genuine, confirmed catalyst on any UP-trend watchlist name (AMZN, META, AAPL, MSFT, V, XOM, LLY, COST, HD, PG, KO, DIS, XLF, XLE) after checking recent news on several candidates; oil/XOM headlines are mixed and stale, META's catalysts are routine (dividend, unconfirmed chip-lease rumor), and COST's post-earnings pop is from last year. With a hawkish-leaning FOMC decision two days out (Dec 9) and the broader AI-led selloff still running, this is a bad setup to force a new growth or core swing buy. Holding 100% cash in the active sleeve this session; growth/core balance is moot with zero open swing positions.",
+  "lastUpdated": "2026-12-07T17:12:18Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 723.63
+   "lastPrice": 721.78
   },
   "cashFreed": "2026-10-05"
  },
@@ -602,11 +602,11 @@
   },
   {
    "date": "2026-12-07",
-   "nav": 6557.78,
+   "nav": 6547.39,
    "cash": 2492.6,
-   "positionsValue": 4065.18,
-   "benchmarkNav": 6681.16,
-   "benchmarkClose": 723.63,
+   "positionsValue": 4054.79,
+   "benchmarkNav": 6664.08,
+   "benchmarkClose": 721.78,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1007,7 +1007,12 @@
    "exitReason": "stop"
   }
  ],
- "lessons": [],
+ "lessons": [
+  "Do not buy on 'reportedly'/rumor-stage M&A or deal talk without an official confirmation; wait for the actual announcement.",
+  "Probabilities in the 40-55% band have so far had a 0% actual win rate (5 trades) - treat marginal-conviction setups as more likely losers than the stated probability implies, and prefer passing over forcing a borderline ",
+  "Growth-bucket swing trades have underperformed sharply versus core (17% win rate / -10.6% avg vs 50% win rate / -1.9% avg) - require a specific, confirmed catalyst (not just momentum rank or sector hype) before taking a ",
+  "7 of 9 closed trades were closed by the stop rather than a deliberate exit - keep stops wide enough to reflect genuine thesis invalidation, not just to pass the reward:risk check, and size smaller when conviction is rumo"
+ ],
  "journal": [
   {
    "id": "2026-09-17-AMD-f4n9wq",
@@ -1190,7 +1195,10 @@
    "prob": 0.45,
    "rr": 2.01,
    "exitReason": "stop",
-   "review": null
+   "review": {
+    "verdict": "flawed",
+    "lesson": "The thesis rested on an unconfirmed 'reportedly advancing' merger rumor; management explicitly denied a merger agreement at the very meeting cited as the catalyst, so the reasoning ignored how weak/unofficial the source "
+   }
   }
  ]
 }
