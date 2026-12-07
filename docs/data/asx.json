@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Re-checked held positions (WTC, STO) and today's modest movers (BHP, RIO, TNE, XRO) for fresh Dec 6-7 catalysts; found none. WTC's rally remains the already-priced Nov 27 AGM update with no new news, and it's still inside its 14-day min hold (4 days left). STO's Hormuz oil-risk thesis is unchanged with no fresh escalation/de-escalation headlines, also within its min hold. TNE's +2.35% and BHP/RIO's moves look like generic beta/already-priced results (TNE FY26 results were Nov 17), not new triggers, and BHP/RIO are in DOWN trend anyway. Holding everything; growth/core balance within held positions is unchanged (WTC growth 12.9% NAV, STO core 7.4% NAV).",
-  "lastUpdated": "2026-12-07T01:11:36Z",
+  "lastRunNotes": "Checked held positions (WTC, STO) and today's momentum leaders (WOW, QBE, TNE, CPU) for fresh catalysts; found none that clear the bar. WTC's rally remains the already-priced Nov 27 AGM update with no new news, and STO's Hormuz oil-risk thesis is unchanged with no fresh escalation or de-escalation. WOW's Dec 4 Federal Court loss on 'Prices Dropped' discounts is mixed (penalties still pending, won on price-rise claims) and the market barely reacted. No ticker shows unusual volume today. Holding everything; growth/core balance unchanged (WTC growth within band, STO core within band).",
+  "lastUpdated": "2026-12-07T03:11:41Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 61.6,
+    "lastPrice": 61.28,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.435,
+    "lastPrice": 9.495,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.26
+   "lastPrice": 82.06
   },
   "cashFreed": "2026-10-05"
  },
@@ -626,13 +626,13 @@
   },
   {
    "date": "2026-12-07",
-   "nav": 10486.06,
+   "nav": 10468.86,
    "cash": 2153.56,
-   "positionsValue": 8332.5,
-   "benchmarkNav": 10423.22,
-   "benchmarkClose": 82.26,
-   "growthValue": 1355.2,
-   "coreValue": 773.67,
+   "positionsValue": 8315.3,
+   "benchmarkNav": 10397.88,
+   "benchmarkClose": 82.06,
+   "growthValue": 1348.16,
+   "coreValue": 778.59,
    "daytradeValue": 0.0
   }
  ],
