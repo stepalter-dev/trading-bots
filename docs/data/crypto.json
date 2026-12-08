@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No open positions and no eligible new swing buys: every watchlist name is DOWN-trend except NEAR-USD, which is flat today (day% -0.02) and 5d% -15.87 with no fresh catalyst beyond the already-priced-in Dec 2 NEAR Intents news and the May privacy/AI upgrade rally - searched today's coverage and found nothing dated Dec 8. AAVE is up 10% today but is DOWN-trend so no new buy is allowed regardless of the move. Holding in cash; no growth/core rebalancing needed since there are no open positions.",
-  "lastUpdated": "2026-12-08T14:11:24Z",
+  "lastRunNotes": "Every watchlist name is DOWN-trend except NEAR-USD (UP, mom12_1 +104.6%), but a web search for Dec 8 2026 NEAR news and general crypto market news turned up nothing dated today - most recent dated items are from mid-to-late November (NEAR Intents volume, a prior AI/privacy upgrade rally already priced in). No fresh, specific catalyst to justify a new swing buy, and the broad market remains in a multi-month downtrend (BTC continuing to fall, well below its 200-day average). Holding in cash; no open positions so no growth/core rebalancing or plans needed.",
+  "lastUpdated": "2026-12-08T20:11:23Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47621.58
+   "lastPrice": 47790.97
   },
   "cashFreed": "2026-10-03"
  },
@@ -815,11 +815,11 @@
   },
   {
    "date": "2026-12-08",
-   "nav": 5165.68,
+   "nav": 5171.21,
    "cash": 3612.53,
-   "positionsValue": 1553.15,
-   "benchmarkNav": 3963.13,
-   "benchmarkClose": 47621.58,
+   "positionsValue": 1558.68,
+   "benchmarkNav": 3977.23,
+   "benchmarkClose": 47790.97,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1894,7 +1894,7 @@
   },
   {
    "date": "2026-12-08",
-   "rank": 43
+   "rank": 44
   }
  ]
 }
