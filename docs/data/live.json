@@ -2,25 +2,24 @@
  "markets": {
   "us": {
    "prices": {
-    "TSLA": 410.65,
-    "SPY": 728.08
+    "SPY": 721.14
    },
    "benchmark": "SPY"
   },
   "asx": {
    "prices": {
-    "WTC.AX": 61.23,
-    "STO.AX": 10.1,
-    "STW.AX": 82.0
+    "WTC.AX": 55.19,
+    "STO.AX": 9.88,
+    "STW.AX": 82.03
    },
    "benchmark": "STW.AX"
   },
   "crypto": {
    "prices": {
-    "BTC-USD": 47494.89
+    "BTC-USD": 47011.21
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-12-07T11:54:23Z"
+ "updatedAt": "2026-12-08T01:17:21Z"
 }
