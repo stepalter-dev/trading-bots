@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "WTC continued sliding (-9.83% today on 4.19x volume) but no fresh Dec-8 news found beyond the already-known Macquarie share-financing/collar overhang from last session; FY27 guidance thesis still intact and price ($55.21) remains well clear of the $47 stop, so holding through the remaining min-hold window. STO's MidOcean Energy stake-building concluded at 13.05% with an explicit statement of no near-term takeover intent and no further buying for 180 days - this gives price support near $10.50 but is already known/priced in, not a fresh catalyst to add. Checked WOW (Federal Court ruled against its 'Prices Dropped' promos on Dec 4 - negative legal news, not a buy signal) and QBE (no new catalyst, just stale appointments) - neither warrants a position. Active sleeve growth/core split is ~60%/40% (WTC 1,214.62 vs STO 810.98), within the 35-65% band. Holding, no trades this session.",
-  "lastUpdated": "2026-12-08T01:11:51Z",
+  "lastRunNotes": "Checked WTC.AX's sharp -10.2% move on 4.28x volume and found no fresh Dec-8 news beyond the already-known Macquarie share-financing/collar overhang; FY27 guidance thesis intact, price well above the $47 stop, so holding through the remaining min-hold window. STO.AX's MidOcean stake-building news is also already priced in, not a fresh catalyst. Screened the watchlist for buy catalysts: no unusual volume anywhere (all vol_x well under 1), and the only notable news item (Woolworths' Dec 4 Federal Court loss on 'Prices Dropped' claims) is stale and negative, not a buy signal. QBE's recent updates (Pacific CEO appointment, reaffirmed combined ratio) are routine, not a catalyst, and most other DOWN-trend momentum names (FMG, GMG, MIN, PLS, WES, BHP, RIO, NAB, COL) are ineligible anyway. No genuine catalyst found this session, so holding with no new trades; active sleeve stays split growth $1210.00 / core $799.50.",
+  "lastUpdated": "2026-12-08T03:11:48Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 55.29,
+    "lastPrice": 54.97,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.88,
+    "lastPrice": 9.75,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.06
+   "lastPrice": 81.9
   },
   "cashFreed": "2026-10-05"
  },
@@ -637,13 +637,13 @@
   },
   {
    "date": "2026-12-08",
-   "nav": 10368.65,
+   "nav": 10338.88,
    "cash": 2153.56,
-   "positionsValue": 8215.09,
-   "benchmarkNav": 10397.88,
-   "benchmarkClose": 82.06,
-   "growthValue": 1216.38,
-   "coreValue": 810.16,
+   "positionsValue": 8185.32,
+   "benchmarkNav": 10377.61,
+   "benchmarkClose": 81.9,
+   "growthValue": 1209.34,
+   "coreValue": 799.5,
    "daytradeValue": 0.0
   }
  ],
