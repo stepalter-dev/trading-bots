@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked held positions (WTC, STO) and the day's top momentum/attention names (WOW, QBE, WDS, BHP) for fresh catalysts; found none that clear the bar. WTC has no new news since the Nov 27 AGM update - the AFP investigation into founder Richard White closed without action on 25 Nov, but that's over a week stale and already priced in. STO's Hormuz oil-risk thesis is unchanged with no new escalation or de-escalation found in December coverage. WOW's Dec 4 Federal Court ACCC ruling is a continuation of an already-known case with no confirmed market reaction, and QBE/WDS items (leadership appointments, a Senegal JV statement) are routine, not tradeable catalysts. No ticker shows unusual volume today (all vol_x well below the 1.5-2x threshold). Holding everything; growth/core balance unchanged (WTC growth at 12.8% of NAV, STO core at 7.7%, both within band and already have plans).",
-  "lastUpdated": "2026-12-07T04:11:48Z",
+  "lastRunNotes": "WTC dropped -8.74% on huge volume (6.67x) due to founder Richard White's $970M share-financing/collar deal with Macquarie, but commentary confirms FY27 guidance and operating fundamentals are untouched - this is an overhang/sentiment event, not a thesis break, and price (55.88) is still well above cost and stop ($47), so holding per the 14-day minimum. STO's Hormuz oil-risk thesis is unchanged with no new escalation/de-escalation found. Checked today's top momentum names (WOW, QBE) for fresh catalysts: WOW's Dec 4 ACCC 'Prices Dropped' ruling is already-known and stale, QBE has no new specific catalyst beyond a Nov 30 GWP growth report. Nothing clears the bar for a new buy; growth/core split within active sleeve (WTC vs STO) is ~60/40, within band. Holding both positions, no trades this session.",
+  "lastUpdated": "2026-12-08T00:12:10Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 61.33,
+    "lastPrice": 55.88,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 10.01,
+    "lastPrice": 9.95,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.13
+   "lastPrice": 82.17
   },
   "cashFreed": "2026-10-05"
  },
@@ -633,6 +633,17 @@
    "benchmarkClose": 82.13,
    "growthValue": 1349.26,
    "coreValue": 820.82,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "nav": 10395.66,
+   "cash": 2153.56,
+   "positionsValue": 8242.1,
+   "benchmarkNav": 10411.82,
+   "benchmarkClose": 82.17,
+   "growthValue": 1229.36,
+   "coreValue": 815.9,
    "daytradeValue": 0.0
   }
  ],
