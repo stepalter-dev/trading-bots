@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked WTC.AX's sharp -10.2% move on 4.28x volume and found no fresh Dec-8 news beyond the already-known Macquarie share-financing/collar overhang; FY27 guidance thesis intact, price well above the $47 stop, so holding through the remaining min-hold window. STO.AX's MidOcean stake-building news is also already priced in, not a fresh catalyst. Screened the watchlist for buy catalysts: no unusual volume anywhere (all vol_x well under 1), and the only notable news item (Woolworths' Dec 4 Federal Court loss on 'Prices Dropped' claims) is stale and negative, not a buy signal. QBE's recent updates (Pacific CEO appointment, reaffirmed combined ratio) are routine, not a catalyst, and most other DOWN-trend momentum names (FMG, GMG, MIN, PLS, WES, BHP, RIO, NAB, COL) are ineligible anyway. No genuine catalyst found this session, so holding with no new trades; active sleeve stays split growth $1210.00 / core $799.50.",
-  "lastUpdated": "2026-12-08T03:11:48Z",
+  "lastRunNotes": "No fresh catalysts found: web searches on WTC.AX and STO.AX turned up only the same already-priced-in news (WiseTech's Feb AI-driven job cuts/e2open integration, the ongoing Hormuz oil risk premium), and no watchlist name showed unusual volume or a new specific trigger. WTC.AX (3 more days to min hold) and STO.AX (10 more days) are both between their stops and targets with existing plans, so holding both. Growth/core split of the active sleeve is ~60%/40% (WTC growth, STO core), within the 35-65% band, so no rebalance needed.",
+  "lastUpdated": "2026-12-08T04:11:36Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 54.97,
+    "lastPrice": 55.11,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.75,
+    "lastPrice": 9.73,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.9
+   "lastPrice": 82.07
   },
   "cashFreed": "2026-10-05"
  },
@@ -637,13 +637,13 @@
   },
   {
    "date": "2026-12-08",
-   "nav": 10338.88,
+   "nav": 10353.14,
    "cash": 2153.56,
-   "positionsValue": 8185.32,
-   "benchmarkNav": 10377.61,
-   "benchmarkClose": 81.9,
-   "growthValue": 1209.34,
-   "coreValue": 799.5,
+   "positionsValue": 8199.58,
+   "benchmarkNav": 10399.15,
+   "benchmarkClose": 82.07,
+   "growthValue": 1212.42,
+   "coreValue": 797.86,
    "daytradeValue": 0.0
   }
  ],
