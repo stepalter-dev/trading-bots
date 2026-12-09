@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "NEAR-USD remains the only UP-trend name, but the only candidate catalyst (OpenBot/NEAR-Intents) is now a week old, single-source, and already reflected in price with no fresh confirmation dated Dec 7-9; broader market context for NEAR is bearish (worst monthly loss in 3 years, ETF outflows outweighing Intents buybacks). No Dec 8-9 news signals a BTC/crypto trend reversal - the multi-month downtrend remains the operative read. BCH's 3.1x Wikipedia attention spike has no matching dated news story and is moot anyway since BCH is DOWN-trend (buys blocked). No positions held, so no rebalancing or plan updates needed. Holding in cash.",
-  "lastUpdated": "2026-12-09T02:11:42Z",
+  "lastRunNotes": "Entire watchlist is in DOWN-trend (new buys blocked by the trend filter) and there are no open positions to review, sell, or plan for, so no trades are possible or warranted this session. Checked for a BTC/crypto trend reversal and fresh NEAR catalyst news: found none - crypto coverage describes only a weak, unconfirmed rebound, and the NEAR/OpenBot NEAR-Intents story is still the same early-December item already priced in, with ETF outflows still outweighing buybacks. Growth/core balance is moot at 0% invested in the active sleeve (fully in cash aside from the anchor).",
+  "lastUpdated": "2026-12-09T08:11:18Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47508.57
+   "lastPrice": 48126.78
   },
   "cashFreed": "2026-10-03"
  },
@@ -826,11 +826,11 @@
   },
   {
    "date": "2026-12-09",
-   "nav": 5162.0,
+   "nav": 5182.16,
    "cash": 3612.53,
-   "positionsValue": 1549.47,
-   "benchmarkNav": 3953.73,
-   "benchmarkClose": 47508.57,
+   "positionsValue": 1569.63,
+   "benchmarkNav": 4005.18,
+   "benchmarkClose": 48126.78,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1909,7 +1909,7 @@
   },
   {
    "date": "2026-12-09",
-   "rank": 46
+   "rank": 42
   }
  ]
 }
