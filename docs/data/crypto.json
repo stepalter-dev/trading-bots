@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Entire watchlist is in DOWN-trend (new buys blocked by the trend filter) and there are no open positions to review, sell, or plan for, so no trades are possible or warranted this session. Checked for a BTC/crypto trend reversal and fresh NEAR catalyst news: found none - crypto coverage describes only a weak, unconfirmed rebound, and the NEAR/OpenBot NEAR-Intents story is still the same early-December item already priced in, with ETF outflows still outweighing buybacks. Growth/core balance is moot at 0% invested in the active sleeve (fully in cash aside from the anchor).",
-  "lastUpdated": "2026-12-09T08:11:18Z",
+  "lastRunNotes": "Entire watchlist is DOWN-trend except NEAR-USD, but NEAR's only recent news (Dec 2 OpenBot/NEAR-Intents AI-agent payments) is the same stale catalyst already flagged as priced-in last session, NEAR is actually lagging today (-0.39% while the rest of the market is up 1-5%), and sentiment is mixed-to-bearish with no fresh volume confirmation (vol_x 0.75). Today's broad +1-5% move across nearly every name with vol_x well below 1.0x looks like a low-volume BTC-beta bounce, not an asset-specific signal (per standing lesson 5), and buying NEAR now would mostly be chasing the position we just stopped out of at a loss. No held positions to review or plan. Holding, fully in cash aside from the anchor.",
+  "lastUpdated": "2026-12-09T14:11:53Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 48126.78
+   "lastPrice": 49537.59
   },
   "cashFreed": "2026-10-03"
  },
@@ -826,11 +826,11 @@
   },
   {
    "date": "2026-12-09",
-   "nav": 5182.16,
+   "nav": 5228.17,
    "cash": 3612.53,
-   "positionsValue": 1569.63,
-   "benchmarkNav": 4005.18,
-   "benchmarkClose": 48126.78,
+   "positionsValue": 1615.64,
+   "benchmarkNav": 4122.59,
+   "benchmarkClose": 49537.59,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1909,7 +1909,7 @@
   },
   {
    "date": "2026-12-09",
-   "rank": 42
+   "rank": 41
   }
  ]
 }
