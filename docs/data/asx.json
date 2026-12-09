@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No new catalyst clears the bar today. WTC and STO are both within their 14-day minimum hold (2 and 9 days left) and unchanged from plan, with neither hitting target or stop, so no action on either. Today's biggest watchlist mover, XRO (+4.8%), is on below-average volume (0.16x) with no news found and still deep in a downtrend (mom12_1 -39.8%, worst-ranked momentum), so it reads as noise, not a catalyst, and trend/momentum don't support a buy anyway. WOW has the strongest momentum but two negative catalysts (ACCC 'Prices Dropped' court loss, 4-Dec cyber breach disclosure), so no buy there. No other name has a fresh, specific catalyst. Growth/core split stays within band; holding everything, no trades this session.",
-  "lastUpdated": "2026-12-09T01:11:45Z",
+  "lastRunNotes": "No new catalyst clears the bar. WTC and STO remain within their 14-day minimum holds (2 and 9 days left) and are unchanged from plan, so no action. Today's big movers (XRO +5.8%, CAR +4.5%, NXT +8.0%) are all on below-average volume with no fresh news found - XRO's buyback/FY27 upgrade was already priced in from 3 Dec, and NXT/FMG/MIN etc remain in a DOWN trend so no buys are eligible there anyway. WOW has the strongest momentum rank but two live negative catalysts (14M-customer data breach disclosed 4 Dec, ACCC pursuing penalties), so still no buy. Growth/core balance unchanged at roughly 11.8%/7.6% of NAV, well within the 35-65% band given the small active sleeve.",
+  "lastUpdated": "2026-12-09T03:11:18Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 55.72,
+    "lastPrice": 55.4,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.58,
+    "lastPrice": 9.6,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.74
+   "lastPrice": 81.71
   },
   "cashFreed": "2026-10-05"
  },
@@ -648,13 +648,13 @@
   },
   {
    "date": "2026-12-09",
-   "nav": 10329.38,
+   "nav": 10321.71,
    "cash": 2153.56,
-   "positionsValue": 8175.81,
-   "benchmarkNav": 10357.34,
-   "benchmarkClose": 81.74,
-   "growthValue": 1225.84,
-   "coreValue": 785.56,
+   "positionsValue": 8168.15,
+   "benchmarkNav": 10353.54,
+   "benchmarkClose": 81.71,
+   "growthValue": 1218.8,
+   "coreValue": 787.2,
    "daytradeValue": 0.0
   }
  ],
