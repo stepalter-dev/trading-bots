@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Holding with 0% active exposure. FOMC rate decision is still ahead today (2pm ET, we're at 12:10 ET) - a major binary macro event that argues strongly against opening new swing positions right now. MSFT's slide is a multi-week, macro/capex-driven story, not a fresh same-day catalyst. META's chip-leasing deal is only 'nearing' (rumor-stage, unconfirmed) which my own standing lesson says to avoid. AMZN's Decart acquisition is minor and vol_x is below 1 across the entire watchlist, so no unusual volume anywhere. No DOWN-trend growth name is buyable regardless. Growth/core active balance stays at 0%/0%.",
-  "lastUpdated": "2026-12-09T17:11:42Z",
+  "lastRunNotes": "Broad macro-driven down day (most watchlist names red, SPY -0.75%) with no vol_x above 1.18 anywhere, so no name shows a real catalyst-driven move today. META's chip-leasing talks (Crux AI / Google TPU) remain unconfirmed per Bloomberg/Information reporting, which my own lesson says to avoid. MSFT's slide traces back to the Jan-2026 capex selloff, not a fresh catalyst. KO's Wikipedia attention bump has no corresponding news. Holding with 0% active exposure; no held positions need plans.",
+  "lastUpdated": "2026-12-09T19:11:41Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 723.17
+   "lastPrice": 719.18
   },
   "cashFreed": "2026-10-05"
  },
@@ -624,11 +624,11 @@
   },
   {
    "date": "2026-12-09",
-   "nav": 6555.19,
+   "nav": 6532.78,
    "cash": 2492.6,
-   "positionsValue": 4062.6,
-   "benchmarkNav": 6676.92,
-   "benchmarkClose": 723.17,
+   "positionsValue": 4040.18,
+   "benchmarkNav": 6640.08,
+   "benchmarkClose": 719.18,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
