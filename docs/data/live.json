@@ -8,18 +8,18 @@
   },
   "asx": {
    "prices": {
-    "WTC.AX": 55.91,
-    "STO.AX": 9.68,
-    "STW.AX": 81.69
+    "WTC.AX": 55.06,
+    "STO.AX": 9.53,
+    "STW.AX": 81.5
    },
    "benchmark": "STW.AX"
   },
   "crypto": {
    "prices": {
-    "BTC-USD": 47436.53
+    "BTC-USD": 48271.02
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-12-08T23:31:52Z"
+ "updatedAt": "2026-12-09T07:57:14Z"
 }
