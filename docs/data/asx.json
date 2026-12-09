@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh catalysts found: web searches on WTC.AX and STO.AX turned up only the same already-priced-in news (WiseTech's Feb AI-driven job cuts/e2open integration, the ongoing Hormuz oil risk premium), and no watchlist name showed unusual volume or a new specific trigger. WTC.AX (3 more days to min hold) and STO.AX (10 more days) are both between their stops and targets with existing plans, so holding both. Growth/core split of the active sleeve is ~60%/40% (WTC growth, STO core), within the 35-65% band, so no rebalance needed.",
-  "lastUpdated": "2026-12-08T04:11:36Z",
+  "lastRunNotes": "No new catalyst clears the bar. WTC (AFP probe closed 25 Nov, no action; AGM update already priced in) and STO (MidOcean's 4.99% stake buy + Taroom Trough asset sale, both constructive but not thesis-changing) have no fresh news beyond what's already reflected in their existing plans, and both are still within min-hold (2 and 9 days left respectively). WOW's heavy volume and -4%/-8% slide traces to a Federal Court loss on the ACCC 'Prices Dropped' case plus a disclosed cyber security incident on 4 Dec - a real but negative catalyst, so no buy there despite top momentum rank. No other watchlist name showed unusual volume or a specific trigger. Holding; growth/core split unchanged at ~60/40, within band.",
+  "lastUpdated": "2026-12-09T00:11:25Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 55.11,
+    "lastPrice": 55.36,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.73,
+    "lastPrice": 9.63,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 82.07
+   "lastPrice": 81.63
   },
   "cashFreed": "2026-10-05"
  },
@@ -644,6 +644,17 @@
    "benchmarkClose": 82.07,
    "growthValue": 1212.42,
    "coreValue": 797.86,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-09",
+   "nav": 10317.26,
+   "cash": 2153.56,
+   "positionsValue": 8163.7,
+   "benchmarkNav": 10343.4,
+   "benchmarkClose": 81.63,
+   "growthValue": 1217.92,
+   "coreValue": 789.66,
    "daytradeValue": 0.0
   }
  ],
