@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Entire watchlist remains in DOWN trend (0/18 eligible), so the trend filter blocks every swing buy regardless of catalyst strength, and there are no held positions to sell or plan for. Today's -4.01% BTC move looks like continuation of the broader December risk-off/macro downtrend (crypto cap under $2T, institutional outflows) rather than a fresh asset-specific catalyst - no exchange, regulatory, or single-name event found in news search. Holding 100% cash (ex-anchor) is the only compliant action this session.",
-  "lastUpdated": "2026-12-10T08:11:46Z",
+  "lastRunNotes": "Entire watchlist is still in DOWN trend (0/18 eligible), so the trend filter blocks every swing buy regardless of catalyst strength, and there are no held positions to sell or plan for. BTC -4.38% today continues the broader risk-off slide (BTC now ~$48.2k vs ~$63k three weeks ago); web search found no single-name exchange/regulatory event, just generic market-wide weakness (hawkish Fed commentary, leveraged-position unwinds cited in general crypto coverage) hitting nearly every asset together. Holding 100% cash (ex-anchor) is the only compliant action this session.",
+  "lastUpdated": "2026-12-10T14:11:29Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 48286.83
+   "lastPrice": 48215.55
   },
   "cashFreed": "2026-10-03"
  },
@@ -837,11 +837,11 @@
   },
   {
    "date": "2026-12-10",
-   "nav": 5187.38,
+   "nav": 5185.06,
    "cash": 3612.53,
-   "positionsValue": 1574.85,
-   "benchmarkNav": 4018.5,
-   "benchmarkClose": 48286.83,
+   "positionsValue": 1572.53,
+   "benchmarkNav": 4012.57,
+   "benchmarkClose": 48215.55,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1418,7 +1418,7 @@
   "All closed trades so far have exited via stop-loss, none hit target - before buying, check that the stop is wide enough to survive normal crypto volatility over the stated horizon, not just tight enough to pass the refer",
   "Core-bucket (defensive) positions have a 0% win rate across 3 closed trades - a 'defensive' label doesn't mean the position is less volatile; size and stop it like any other crypto swing.",
   "A specific, volume-confirmed catalyst can still lose if a broad market risk-off follows shortly after entry - weigh the prevailing market direction (BTC trend) alongside any single-asset catalyst, not just the catalyst i",
-  "Sample is still small (6 closed trades) - keep recording observations but don't overcorrect; these are early signals, not proven rules yet.",
+  "Sample is still small (10 closed trades) - keep recording observations but don't overcorrect; these are early signals, not proven rules yet.",
   "A broad day where nearly every watchlist name moves 1-4% in the same direction with vol_x near 1.0x is market-wide beta (tracking BTC), not an asset-specific catalyst - don't mistake it for one."
  ],
  "journal": [
@@ -1924,7 +1924,7 @@
   },
   {
    "date": "2026-12-10",
-   "rank": 44
+   "rank": 42
   }
  ]
 }
