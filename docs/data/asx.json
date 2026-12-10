@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh, specific catalyst found for any watchlist name today. WTC's only recent item (AFP/ASIC investigation conclusion, 25 Nov) is stale and already reflected; it remains in its 14-day minimum hold with its existing plan unchanged. STO's Hormuz oil risk premium has no new escalation and is already priced in; still within minimum hold. WBC shows a Wikipedia attention spike (1.8x) but no corresponding news beyond a routine upcoming AGM, so it's not a real catalyst. NXT's large move remains on a blocked DOWN trend and unexplained by news, so not actionable regardless. Holding; growth/core split stays roughly 61%/39%.",
-  "lastUpdated": "2026-12-10T01:11:16Z",
+  "lastRunNotes": "No genuine fresh catalyst for a new swing buy today. WOW.AX's mom12_1 is top-ranked but the only new news is negative (4 Dec Federal Court ruling that all 12 tested 'Prices Dropped' promos misled shoppers, penalties still to be set) - a legal overhang, not a buy signal, so skipped despite the pullback. NXT.AX's huge move is on a blocked DOWN trend regardless and no Dec-10-specific catalyst was found, so not actionable. WTC.AX (held, 1 day left in min hold) and STO.AX (held, 8 days left) have no new news beyond what's already priced in and are nowhere near their stop/target, so both plans stand unchanged. Holding; growth/core split stays at ~60/40 of the active sleeve, within the 35-65% band.",
+  "lastUpdated": "2026-12-10T03:11:41Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 53.97,
+    "lastPrice": 54.13,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.615,
+    "lastPrice": 9.585,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.74
+   "lastPrice": 81.76
   },
   "cashFreed": "2026-10-05"
  },
@@ -659,13 +659,13 @@
   },
   {
    "date": "2026-12-10",
-   "nav": 10293.75,
+   "nav": 10296.31,
    "cash": 2153.56,
-   "positionsValue": 8140.18,
-   "benchmarkNav": 10357.34,
-   "benchmarkClose": 81.74,
-   "growthValue": 1187.34,
-   "coreValue": 788.43,
+   "positionsValue": 8142.75,
+   "benchmarkNav": 10359.87,
+   "benchmarkClose": 81.76,
+   "growthValue": 1190.86,
+   "coreValue": 785.97,
    "daytradeValue": 0.0
   }
  ],
