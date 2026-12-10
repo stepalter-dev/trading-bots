@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad macro down day (SPY -1.04%) driven by the ongoing AI-spending-worry narrative (OpenAI revenue-stall concerns) that already hit NVDA, AMD, INTC, AVGO, TSLA - all DOWN-trend and ineligible for new buys regardless. No eligible UP-trend name (AMZN, META, AAPL, MSFT, V, XOM, LLY, COST, HD, PG, KO, DIS, XLF, XLE) shows unusual volume (all vol_x well under 1.5x) or a fresh, confirmed catalyst; the Meta/Google TPU deal remains unconfirmed per standing lesson #1, and oil majors outperforming crude's slide is not a buy trigger on its own. Holding with 0% active exposure (fully in cash on the active sleeve); no held positions to plan.",
-  "lastUpdated": "2026-12-10T15:11:55Z",
+  "lastRunNotes": "Broad macro selloff (SPY -2.02%) driven by the ongoing AI-spending-worry narrative plus Jensen Huang's classified House Intelligence Committee hearing today - a market-wide risk-off move, not stock-specific news. No UP-trend watchlist name (AMZN, META, AAPL, V, XOM, LLY, COST, HD, PG, KO, DIS, XLF, XLE) shows unusual volume (all vol_x well under 1.0x) or a fresh, confirmed catalyst; META's only recent news was the Dec 7-8 Scotiabank-upgrade bounce, already stale, and AMZN has nothing new. Holding with 0% active exposure (fully in cash on the active sleeve); growth/core balance is not applicable with no open positions.",
+  "lastUpdated": "2026-12-10T17:11:37Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 717.88
+   "lastPrice": 710.5
   },
   "cashFreed": "2026-10-05"
  },
@@ -635,11 +635,11 @@
   },
   {
    "date": "2026-12-10",
-   "nav": 6525.48,
+   "nav": 6484.02,
    "cash": 2492.6,
-   "positionsValue": 4032.88,
-   "benchmarkNav": 6628.07,
-   "benchmarkClose": 717.88,
+   "positionsValue": 3991.42,
+   "benchmarkNav": 6559.93,
+   "benchmarkClose": 710.5,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
