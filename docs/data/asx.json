@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh, specific catalyst found for any watchlist name today: WOW's cyber incident and ACCC 'Prices Dropped' court ruling are already known negatives, Santos/oil Hormuz risk is already priced into the held STO position, WiseTech's AGM update is from 27-Nov (already the basis for the held WTC position), and CAR Group's only recent news is an old Brazil regulatory filing. Today's biggest movers (XRO +6.3%, NXT +9.2%) are on below-average or only modestly elevated volume with no new news located. WTC (2 days left) and STO (9 days left) remain within their 14-day minimum holds with unchanged plans, so no action; growth/core balance stays roughly 11/8 (%NAV), well within the 35-65% band given the small active sleeve size.",
-  "lastUpdated": "2026-12-09T04:11:41Z",
+  "lastRunNotes": "No fresh, specific catalyst for any watchlist name this session. WTC's only new item is a routine collar/financing filing by an insider holding vehicle (RealWise), not an operational catalyst, and it remains within its 14-day minimum hold (1 day left) with its existing plan unchanged. STO's oil/Hormuz risk premium is already priced into the held position with no new escalation found; still within its minimum hold (8 days left). NXT's large move is on a DOWN trend (new buys blocked) and no news explains the volume spike, so it's not actionable anyway. Growth/core split stays at roughly 61%/39% of active sleeve, within the 35-65% band. Holding both positions, no new trades.",
+  "lastUpdated": "2026-12-10T00:11:29Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 55.62,
+    "lastPrice": 54.62,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.61,
+    "lastPrice": 9.565,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.64
+   "lastPrice": 81.93
   },
   "cashFreed": "2026-10-05"
  },
@@ -655,6 +655,17 @@
    "benchmarkClose": 81.64,
    "growthValue": 1223.64,
    "coreValue": 788.02,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "nav": 10318.27,
+   "cash": 2153.56,
+   "positionsValue": 8164.71,
+   "benchmarkNav": 10381.42,
+   "benchmarkClose": 81.93,
+   "growthValue": 1201.64,
+   "coreValue": 784.33,
    "daytradeValue": 0.0
   }
  ],
