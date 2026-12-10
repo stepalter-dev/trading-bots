@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad macro selloff (SPY -2.02%) driven by the ongoing AI-spending-worry narrative plus Jensen Huang's classified House Intelligence Committee hearing today - a market-wide risk-off move, not stock-specific news. No UP-trend watchlist name (AMZN, META, AAPL, V, XOM, LLY, COST, HD, PG, KO, DIS, XLF, XLE) shows unusual volume (all vol_x well under 1.0x) or a fresh, confirmed catalyst; META's only recent news was the Dec 7-8 Scotiabank-upgrade bounce, already stale, and AMZN has nothing new. Holding with 0% active exposure (fully in cash on the active sleeve); growth/core balance is not applicable with no open positions.",
-  "lastUpdated": "2026-12-10T17:11:37Z",
+  "lastRunNotes": "Broad macro/AI-spending risk-off continues (SPY -2.60%, nearly every watchlist name red); this is market-wide, not stock-specific. All growth names except AMZN and META are in DOWN trend (no new buys allowed), and the two UP growth names show no unusual volume (vol_x 0.43-0.59) or fresh catalyst. On the core/UP side (AAPL, V, XOM, LLY, COST, HD, PG, KO, DIS, XLF, XLE) nothing shows vol_x above 1.0 or a new confirmed catalyst - CRM's Wikipedia attention spike traces back to the already-stale Dec 3 guidance miss, and ADBE's high volume is its Dec 9 earnings reaction, but both are DOWN trend. Holding with 0% active exposure again; growth/core balance not applicable with no open positions.",
+  "lastUpdated": "2026-12-10T19:12:15Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 710.5
+   "lastPrice": 705.67
   },
   "cashFreed": "2026-10-05"
  },
@@ -635,11 +635,11 @@
   },
   {
    "date": "2026-12-10",
-   "nav": 6484.02,
+   "nav": 6456.88,
    "cash": 2492.6,
-   "positionsValue": 3991.42,
-   "benchmarkNav": 6559.93,
-   "benchmarkClose": 710.5,
+   "positionsValue": 3964.29,
+   "benchmarkNav": 6515.34,
+   "benchmarkClose": 705.67,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
