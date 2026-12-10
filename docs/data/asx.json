@@ -3,13 +3,13 @@
   "cash": 2153.562452532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh, specific catalyst for any watchlist name this session. WTC's only new item is a routine collar/financing filing by an insider holding vehicle (RealWise), not an operational catalyst, and it remains within its 14-day minimum hold (1 day left) with its existing plan unchanged. STO's oil/Hormuz risk premium is already priced into the held position with no new escalation found; still within its minimum hold (8 days left). NXT's large move is on a DOWN trend (new buys blocked) and no news explains the volume spike, so it's not actionable anyway. Growth/core split stays at roughly 61%/39% of active sleeve, within the 35-65% band. Holding both positions, no new trades.",
-  "lastUpdated": "2026-12-10T00:11:29Z",
+  "lastRunNotes": "No fresh, specific catalyst found for any watchlist name today. WTC's only recent item (AFP/ASIC investigation conclusion, 25 Nov) is stale and already reflected; it remains in its 14-day minimum hold with its existing plan unchanged. STO's Hormuz oil risk premium has no new escalation and is already priced in; still within minimum hold. WBC shows a Wikipedia attention spike (1.8x) but no corresponding news beyond a routine upcoming AGM, so it's not a real catalyst. NXT's large move remains on a blocked DOWN trend and unexplained by news, so not actionable regardless. Holding; growth/core split stays roughly 61%/39%.",
+  "lastUpdated": "2026-12-10T01:11:16Z",
   "positions": {
    "WTC.AX": {
     "shares": 22,
     "avgCost": 54.33594327272727,
-    "lastPrice": 54.62,
+    "lastPrice": 53.97,
     "bucket": "growth",
     "openedDate": "2026-11-27",
     "plan": {
@@ -24,7 +24,7 @@
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.565,
+    "lastPrice": 9.615,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.93
+   "lastPrice": 81.74
   },
   "cashFreed": "2026-10-05"
  },
@@ -659,13 +659,13 @@
   },
   {
    "date": "2026-12-10",
-   "nav": 10318.27,
+   "nav": 10293.75,
    "cash": 2153.56,
-   "positionsValue": 8164.71,
-   "benchmarkNav": 10381.42,
-   "benchmarkClose": 81.93,
-   "growthValue": 1201.64,
-   "coreValue": 784.33,
+   "positionsValue": 8140.18,
+   "benchmarkNav": 10357.34,
+   "benchmarkClose": 81.74,
+   "growthValue": 1187.34,
+   "coreValue": 788.43,
    "daytradeValue": 0.0
   }
  ],
