@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked the UP-trend tradeable names (AMZN, META, AAPL, V, LLY, COST, HD, PG, KO, DIS, XLF) for a dated catalyst behind today's moves. META's standout +5.4%/+9.4% 5d move has no confirming news dated to today and volume isn't unusual (vol_x 0.72); AMZN's recent strength traces to generic 2026-outlook pieces, not a fresh trigger. AVGO's real Dec 9 earnings beat and AMD's extreme momentum are both still DOWN-trend and un-buyable. No positions held, fully in cash (62% anchor), so holding with no trades and no plans needed.",
-  "lastUpdated": "2026-12-11T17:11:35Z",
+  "lastRunNotes": "Checked the day's biggest movers: AVGO's +9% is a real Dec 9 earnings beat (chip revenue +254% YoY) but AVGO is still DOWN-trend and unbuyable; META's +5%/+8.92% 5d move still has no fresh dated catalyst, just routine pre-scheduled (10b5-1) insider sales; XOM's -4.3% traces to falling oil prices and it's DOWN-trend and not held. No UP-trend watchlist name (AMZN, META, AAPL, V, LLY, COST, HD, PG, KO, DIS, XLF) showed a specific, dated catalyst worth a swing buy today. Staying fully in cash (61% anchor), no trades.",
+  "lastUpdated": "2026-12-11T19:11:59Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 710.2
+   "lastPrice": 708.23
   },
   "cashFreed": "2026-10-05"
  },
@@ -646,11 +646,11 @@
   },
   {
    "date": "2026-12-11",
-   "nav": 6482.33,
+   "nav": 6471.27,
    "cash": 2492.6,
-   "positionsValue": 3989.74,
-   "benchmarkNav": 6557.16,
-   "benchmarkClose": 710.2,
+   "positionsValue": 3978.67,
+   "benchmarkNav": 6538.97,
+   "benchmarkClose": 708.23,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
