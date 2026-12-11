@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad ASX selloff today (-1.64%) hit tech hardest; WTC specifically plunged ~10% on 7 Dec on founder Richard White's financing arrangement, adding to a recurring pattern of governance controversy (2026 chair resignation over short-seller concerns, AFP probe only closed 25 Nov) that undercuts the 27-Nov AGM bull thesis - 5d return -12.8%, momentum rank 30/31. Selling the now-SELLABLE WTC position to cut losses rather than risk the -12% stop. STO held per the Hormuz-risk thesis, no fresh catalyst and still in its minimum hold, so holding with its existing plan. No new buys: nothing on the watchlist has a fresh, specific, confirmed catalyst strong enough to clear the reward:risk bar on a broad risk-off day (WOW's two negatives already ruled it out; QBE/STO momentum leaders show no new trigger). Active sleeve ends up core-heavy after the WTC sale, but not forcing a rebalance buy without a real catalyst.",
-  "lastUpdated": "2026-12-11T00:12:19Z",
+  "lastRunNotes": "Broad ASX selloff today (-1.85%) looks macro/risk-off rather than stock-specific, so no trades. STO held per existing Hormuz-risk plan (still mid-hold, no target/stop hit, no clear de-escalation found). WOW tops momentum but carries an active cyber-security incident (disclosed 4 and 8 Dec) and an adverse Federal Court ACCC ruling - a negative catalyst, not a buy signal. FMG's Wikipedia attention spike is moot since it's DOWN-trend (no new buys allowed). QBE fundamentals are solid (reaffirmed guidance, buyback) but no fresh trigger today. Holding everything; growth/core split unaffected (only STO active).",
+  "lastUpdated": "2026-12-11T01:12:09Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.46,
+    "lastPrice": 9.475,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.21
+   "lastPrice": 80.07
   },
   "cashFreed": "2026-10-05"
  },
@@ -655,13 +655,13 @@
   },
   {
    "date": "2026-12-11",
-   "nav": 10148.81,
+   "nav": 10139.48,
    "cash": 3324.06,
-   "positionsValue": 6824.75,
-   "benchmarkNav": 10163.47,
-   "benchmarkClose": 80.21,
+   "positionsValue": 6815.42,
+   "benchmarkNav": 10145.73,
+   "benchmarkClose": 80.07,
    "growthValue": 0.0,
-   "coreValue": 775.72,
+   "coreValue": 776.95,
    "daytradeValue": 0.0
   }
  ],
@@ -1044,7 +1044,10 @@
    "prob": 0.45,
    "rr": 2.56,
    "exitReason": null,
-   "review": null
+   "review": {
+    "verdict": "unlucky",
+    "lesson": "The AGM catalyst was genuine and the prior governance probe had already closed before the buy; a fresh, unforeseeable founder financing scandal on 7 Dec caused the loss, and selling promptly limited it to -2% instead of "
+   }
   }
  ]
 }
