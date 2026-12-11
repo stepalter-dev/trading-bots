@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad macro risk-off selloff (STW -2.28%) tied to global AI-stock jitters and Fed-decision nerves, not a stock-specific move - nearly every watchlist name is down together. No fresh catalysts found: Hormuz tensions show no new de-escalation (STO plan unchanged, still mid-hold with 7 days left), WOW's cyber incident remains an unresolved negative (not a buy signal despite top momentum rank), QBE and CPU have no new triggers since last review. Holding everything; growth/core split unaffected since only STO (core) is held.",
-  "lastUpdated": "2026-12-11T03:11:34Z",
+  "lastRunNotes": "Broad macro risk-off continues (STW -2.25%, tied to global AI-stock jitters/Fed nerves) with no ASX-specific driver found. STO's Hormuz thesis is unchanged (Iran expanded sanctions/tanker risk-rating Dec 3, no de-escalation; still mid-hold, 7 days left, well off both target and stop) so holding as planned. WOW's cyber incident has actually worsened (second intrusion Dec 8 forced shutdown of all online shopping/BIG W/Milkrun) - a negative, not a buy signal despite top momentum rank. FMG/WBC/RIO Wikipedia attention spikes trace to routine IR calendar items or unclear causes, not confirmed trading catalysts. No new swing buys meet the catalyst+trend+asymmetric-odds bar today; holding everything. Growth/core split unaffected (only STO, core, is held).",
+  "lastUpdated": "2026-12-11T04:11:56Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.45,
+    "lastPrice": 9.465,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.68
+   "lastPrice": 79.72
   },
   "cashFreed": "2026-10-05"
  },
@@ -655,13 +655,13 @@
   },
   {
    "date": "2026-12-11",
-   "nav": 10108.02,
+   "nav": 10112.27,
    "cash": 3324.06,
-   "positionsValue": 6783.96,
-   "benchmarkNav": 10096.31,
-   "benchmarkClose": 79.68,
+   "positionsValue": 6788.21,
+   "benchmarkNav": 10101.38,
+   "benchmarkClose": 79.72,
    "growthValue": 0.0,
-   "coreValue": 774.9,
+   "coreValue": 776.13,
    "daytradeValue": 0.0
   }
  ],
