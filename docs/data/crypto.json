@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend (0/18 eligible), so the trend filter blocks every swing buy regardless of catalyst strength, and there are no held positions to sell or plan for. BTC continues the broad risk-off slide (~$47.5k, -5.64% today), consistent with market-wide weakness rather than any single-name event found in news search. Holding 100% cash (ex-anchor) is the only compliant action this session.",
-  "lastUpdated": "2026-12-10T20:11:16Z",
+  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend (0/18 eligible for new swing buys) amid a broad crypto risk-off day (BTC -7.04%, essentially every name down 2-7% with vol_x near 0.5-0.8x, i.e. not volume-confirmed single-name activity). Web search found no name-specific catalyst for any ticker; the move looks like market-wide beta consistent with standing lesson #5, not an asset-specific event. No held positions to sell or plan for, so holding 100% cash (ex-anchor) is the only compliant and sensible action this session.",
+  "lastUpdated": "2026-12-11T02:11:06Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47540.04
+   "lastPrice": 46892.68
   },
   "cashFreed": "2026-10-03"
  },
@@ -842,6 +842,17 @@
    "positionsValue": 1550.5,
    "benchmarkNav": 3956.35,
    "benchmarkClose": 47540.04,
+   "growthValue": 0.0,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "nav": 5141.91,
+   "cash": 3612.53,
+   "positionsValue": 1529.38,
+   "benchmarkNav": 3902.48,
+   "benchmarkClose": 46892.68,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1925,6 +1936,10 @@
   {
    "date": "2026-12-10",
    "rank": 47
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 51
   }
  ]
 }
