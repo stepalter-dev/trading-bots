@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad ASX selloff today (-1.85%) looks macro/risk-off rather than stock-specific, so no trades. STO held per existing Hormuz-risk plan (still mid-hold, no target/stop hit, no clear de-escalation found). WOW tops momentum but carries an active cyber-security incident (disclosed 4 and 8 Dec) and an adverse Federal Court ACCC ruling - a negative catalyst, not a buy signal. FMG's Wikipedia attention spike is moot since it's DOWN-trend (no new buys allowed). QBE fundamentals are solid (reaffirmed guidance, buyback) but no fresh trigger today. Holding everything; growth/core split unaffected (only STO active).",
-  "lastUpdated": "2026-12-11T01:12:09Z",
+  "lastRunNotes": "Broad macro risk-off selloff (STW -2.28%) tied to global AI-stock jitters and Fed-decision nerves, not a stock-specific move - nearly every watchlist name is down together. No fresh catalysts found: Hormuz tensions show no new de-escalation (STO plan unchanged, still mid-hold with 7 days left), WOW's cyber incident remains an unresolved negative (not a buy signal despite top momentum rank), QBE and CPU have no new triggers since last review. Holding everything; growth/core split unaffected since only STO (core) is held.",
+  "lastUpdated": "2026-12-11T03:11:34Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.475,
+    "lastPrice": 9.45,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.07
+   "lastPrice": 79.68
   },
   "cashFreed": "2026-10-05"
  },
@@ -655,13 +655,13 @@
   },
   {
    "date": "2026-12-11",
-   "nav": 10139.48,
+   "nav": 10108.02,
    "cash": 3324.06,
-   "positionsValue": 6815.42,
-   "benchmarkNav": 10145.73,
-   "benchmarkClose": 80.07,
+   "positionsValue": 6783.96,
+   "benchmarkNav": 10096.31,
+   "benchmarkClose": 79.68,
    "growthValue": 0.0,
-   "coreValue": 776.95,
+   "coreValue": 774.9,
    "daytradeValue": 0.0
   }
  ],
