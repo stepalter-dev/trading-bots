@@ -1,30 +1,15 @@
 {
  "state": {
-  "cash": 2153.562452532757,
+  "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh, actionable catalyst for a new swing buy: WOW.AX (top momentum rank) has two new negative items (4 Dec cyber security incident + Federal Court ruling against its 'Prices Dropped' promos, penalties pending), NXT.AX's big move sits on a blocked DOWN trend, and Santos' MidOcean 13% stake (explicitly no takeover intent, 180-day standstill) plus its Taroom Trough asset sale are a few days old and haven't moved the price (STO flat today, -0.94% 5d) - already priced in, not a fresh trigger. Held WTC.AX (growth, 11.6% NAV, 1 day left in min hold) and STO.AX (core, 7.6% NAV, 8 days left) have no new news beyond what's described above, both plans stand and neither is near target or stop, so holding both unchanged. Growth/core split within the active sleeve remains inside the 35-65% band.",
-  "lastUpdated": "2026-12-10T04:12:02Z",
+  "lastRunNotes": "Broad ASX selloff today (-1.64%) hit tech hardest; WTC specifically plunged ~10% on 7 Dec on founder Richard White's financing arrangement, adding to a recurring pattern of governance controversy (2026 chair resignation over short-seller concerns, AFP probe only closed 25 Nov) that undercuts the 27-Nov AGM bull thesis - 5d return -12.8%, momentum rank 30/31. Selling the now-SELLABLE WTC position to cut losses rather than risk the -12% stop. STO held per the Hormuz-risk thesis, no fresh catalyst and still in its minimum hold, so holding with its existing plan. No new buys: nothing on the watchlist has a fresh, specific, confirmed catalyst strong enough to clear the reward:risk bar on a broad risk-off day (WOW's two negatives already ruled it out; QBE/STO momentum leaders show no new trigger). Active sleeve ends up core-heavy after the WTC sale, but not forcing a rebalance buy without a real catalyst.",
+  "lastUpdated": "2026-12-11T00:12:19Z",
   "positions": {
-   "WTC.AX": {
-    "shares": 22,
-    "avgCost": 54.33594327272727,
-    "lastPrice": 54.055,
-    "bucket": "growth",
-    "openedDate": "2026-11-27",
-    "plan": {
-     "target": 72.0,
-     "stop": 47.0,
-     "prob": 0.45,
-     "rr": 2.56,
-     "evPct": 6.67,
-     "entryRef": 54.02
-    }
-   },
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.53,
+    "lastPrice": 9.46,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -47,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 81.63
+   "lastPrice": 80.21
   },
   "cashFreed": "2026-10-05"
  },
@@ -667,6 +652,17 @@
    "growthValue": 1189.21,
    "coreValue": 781.46,
    "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "nav": 10148.81,
+   "cash": 3324.06,
+   "positionsValue": 6824.75,
+   "benchmarkNav": 10163.47,
+   "benchmarkClose": 80.21,
+   "growthValue": 0.0,
+   "coreValue": 775.72,
+   "daytradeValue": 0.0
   }
  ],
  "trades": [
@@ -930,6 +926,20 @@
     "entryRef": 9.605
    },
    "sentimentSummary": "Energy headlines are bullish on the risk premium but STO is down slightly today (-0.16%), reflecting two-sided uncertainty over whether the strait is actually clear."
+  },
+  {
+   "id": "2026-12-11-WTC.AX-d9mfzf",
+   "ticker": "WTC.AX",
+   "action": "sell",
+   "shares": 22,
+   "price": 53.477184,
+   "refPrice": 53.52,
+   "fee": 6.0,
+   "date": "2026-12-11T00:12:19Z",
+   "bucket": "growth",
+   "rationale": "7 Dec news of founder Richard White's financing arrangement drove a ~10% one-day plunge, compounding a long pattern of governance controversy (2026 chair resignation over short-seller concerns, AFP investigation just closed 25 Nov) that undercuts the 27-Nov AGM guidance thesis; stock now -12.8% over 5 days with momentum rank 30/31. Past minimum hold (SELLABLE), cutting now rather than risking the stop at $47.",
+   "realizedPnL": -24.89,
+   "realizedPnLPct": -2.08
   }
  ],
  "lessons": [],
@@ -1017,6 +1027,24 @@
     "verdict": "flawed",
     "lesson": "Entry came 4 days after the HY27 beat, after the stock had already rallied ~14.5% over 5 days and 5% that day - buying into a move that largely already happened left little room before the thesis unwound, even though the"
    }
+  },
+  {
+   "id": "2026-12-11-WTC.AX-d9mfzf",
+   "date": "2026-12-11T00:12:19Z",
+   "ticker": "WTC.AX",
+   "bucket": "growth",
+   "entryPrice": 54.6131,
+   "exitPrice": 53.477184,
+   "pnl": -24.89,
+   "pnlPct": -2.08,
+   "daysHeld": 14,
+   "whyBought": "27-Nov AGM update reaffirmed FY27 guidance with CargoWise revenue +11% and e2open synergies ahead of plan; genuine fresh operational catalyst (not the stale October ASIC closure) with trend UP, so sizing a swing position for further re-rating while the stop sits below the pre-news close where the th",
+   "horizon": "Reassess within 2-3 weeks or at the next CargoWise volume/pricing update; take profit if it reaches target, cut if it gives back the rally and breaks the stop.",
+   "whySold": "7 Dec news of founder Richard White's financing arrangement drove a ~10% one-day plunge, compounding a long pattern of governance controversy (2026 chair resignation over short-seller concerns, AFP investigation just closed 25 Nov) that undercuts the 27-Nov AGM guidance thesis; stock now -12.8% over",
+   "prob": 0.45,
+   "rr": 2.56,
+   "exitReason": null,
+   "review": null
   }
  ]
 }
