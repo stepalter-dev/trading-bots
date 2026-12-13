@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend vs their 200-day average, so no compliant new swing buy exists regardless of catalyst, and there are no held positions to sell or plan for. Web search found no fresh December 2026 market-moving news distinct from the ongoing broad de-risking; BCH's Wikipedia attention spike traces to its already-priced-in quantum-resistant-signature CHIP debate (settled mid-November), not a new catalyst, and BCH is DOWN trend anyway so it's not tradeable. Holding 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
-  "lastUpdated": "2026-12-13T02:11:04Z",
+  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search confirms the broad de-risking continues: a Dec 2 NSA/post-quantum cryptography security advisory plus leveraged liquidations and Fed rate jitters drove BTC from the mid-$60Ks toward the $40K-$52K range before a partial bounce to the current ~$48.5K; this is market-wide beta, not an asset-specific catalyst for any single watchlist name. Holding 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
+  "lastUpdated": "2026-12-13T08:11:29Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47855.07
+   "lastPrice": 48507.04
   },
   "cashFreed": "2026-10-03"
  },
@@ -870,11 +870,11 @@
   },
   {
    "date": "2026-12-13",
-   "nav": 5173.3,
+   "nav": 5194.56,
    "cash": 3612.53,
-   "positionsValue": 1560.77,
-   "benchmarkNav": 3982.57,
-   "benchmarkClose": 47855.07,
+   "positionsValue": 1582.03,
+   "benchmarkNav": 4036.83,
+   "benchmarkClose": 48507.04,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1970,7 +1970,7 @@
   },
   {
    "date": "2026-12-13",
-   "rank": 54
+   "rank": 52
   }
  ]
 }
