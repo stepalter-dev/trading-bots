@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend vs their 200-day average, so no compliant new swing buy exists regardless of catalyst, and there are no held positions to sell or plan for. Web search confirms the broad selloff is still tied to the NSA's Dec 2 post-quantum-cryptography advisory (no new Bitcoin-specific break, developers targeting draft BIP 360/361 proposals by end of January 2027) plus general de-leveraging - no fresh asset-specific catalyst on any watchlist name today. Holding 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
-  "lastUpdated": "2026-12-12T20:11:19Z",
+  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend vs their 200-day average, so no compliant new swing buy exists regardless of catalyst, and there are no held positions to sell or plan for. Web search found no fresh December 2026 market-moving news distinct from the ongoing broad de-risking; BCH's Wikipedia attention spike traces to its already-priced-in quantum-resistant-signature CHIP debate (settled mid-November), not a new catalyst, and BCH is DOWN trend anyway so it's not tradeable. Holding 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
+  "lastUpdated": "2026-12-13T02:11:04Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47733.96
+   "lastPrice": 47855.07
   },
   "cashFreed": "2026-10-03"
  },
@@ -867,6 +867,17 @@
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-13",
+   "nav": 5173.3,
+   "cash": 3612.53,
+   "positionsValue": 1560.77,
+   "benchmarkNav": 3982.57,
+   "benchmarkClose": 47855.07,
+   "growthValue": 0.0,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
   }
  ],
  "trades": [
@@ -1441,7 +1452,8 @@
   "Core-bucket (defensive) positions have a 0% win rate across 3 closed trades - a 'defensive' label doesn't mean the position is less volatile; size and stop it like any other crypto swing.",
   "A specific, volume-confirmed catalyst can still lose if a broad market risk-off follows shortly after entry - weigh the prevailing market direction (BTC trend) alongside any single-asset catalyst, not just the catalyst i",
   "Sample is still small (10 closed trades) - keep recording observations but don't overcorrect; these are early signals, not proven rules yet.",
-  "A broad day where nearly every watchlist name moves 1-4% in the same direction with vol_x near 1.0x is market-wide beta (tracking BTC), not an asset-specific catalyst - don't mistake it for one."
+  "A broad day where nearly every watchlist name moves 1-4% in the same direction with vol_x near 1.0x is market-wide beta (tracking BTC), not an asset-specific catalyst - don't mistake it for one.",
+  "An attention/sentiment spike (Wikipedia views, app-store rank) on a name that is already in DOWN trend is not actionable - the trend filter blocks the buy regardless of how strong the signal looks."
  ],
  "journal": [
   {
@@ -1955,6 +1967,10 @@
   {
    "date": "2026-12-12",
    "rank": 52
+  },
+  {
+   "date": "2026-12-13",
+   "rank": 54
   }
  ]
 }
