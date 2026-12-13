@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search found no fresh asset-specific catalyst: broad crypto news is thin for mid-December, NEAR's December items (validator upgrade vote, AI-agent payment integration, 1Click EARN launch) are incremental and already priced in, not a breakout trigger, and NEAR/LTC's recent moves look like market-wide beta rather than a specific edge. Staying 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
-  "lastUpdated": "2026-12-13T14:11:27Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search found no Dec-13-specific crypto catalyst - only continuing broad bear-market context (BTC well off prior highs) and no reliable current retail-interest data. Staying 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
+  "lastUpdated": "2026-12-13T20:11:11Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47908.12
+   "lastPrice": 47875.1
   },
   "cashFreed": "2026-10-03"
  },
@@ -870,11 +870,11 @@
   },
   {
    "date": "2026-12-13",
-   "nav": 5175.03,
+   "nav": 5173.95,
    "cash": 3612.53,
-   "positionsValue": 1562.5,
-   "benchmarkNav": 3986.99,
-   "benchmarkClose": 47908.12,
+   "positionsValue": 1561.42,
+   "benchmarkNav": 3984.24,
+   "benchmarkClose": 47875.1,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1970,7 +1970,7 @@
   },
   {
    "date": "2026-12-13",
-   "rank": 45
+   "rank": 51
   }
  ]
 }
