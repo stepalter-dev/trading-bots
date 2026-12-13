@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist tickers remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search confirms the broad de-risking continues: a Dec 2 NSA/post-quantum cryptography security advisory plus leveraged liquidations and Fed rate jitters drove BTC from the mid-$60Ks toward the $40K-$52K range before a partial bounce to the current ~$48.5K; this is market-wide beta, not an asset-specific catalyst for any single watchlist name. Holding 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
-  "lastUpdated": "2026-12-13T08:11:29Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search found no fresh asset-specific catalyst: broad crypto news is thin for mid-December, NEAR's December items (validator upgrade vote, AI-agent payment integration, 1Click EARN launch) are incremental and already priced in, not a breakout trigger, and NEAR/LTC's recent moves look like market-wide beta rather than a specific edge. Staying 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
+  "lastUpdated": "2026-12-13T14:11:27Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 48507.04
+   "lastPrice": 47908.12
   },
   "cashFreed": "2026-10-03"
  },
@@ -870,11 +870,11 @@
   },
   {
    "date": "2026-12-13",
-   "nav": 5194.56,
+   "nav": 5175.03,
    "cash": 3612.53,
-   "positionsValue": 1582.03,
-   "benchmarkNav": 4036.83,
-   "benchmarkClose": 48507.04,
+   "positionsValue": 1562.5,
+   "benchmarkNav": 3986.99,
+   "benchmarkClose": 47908.12,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1970,7 +1970,7 @@
   },
   {
    "date": "2026-12-13",
-   "rank": 52
+   "rank": 45
   }
  ]
 }
