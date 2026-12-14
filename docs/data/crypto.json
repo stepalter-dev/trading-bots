@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search found no Dec-13-specific crypto catalyst - only continuing broad bear-market context (BTC well off prior highs) and no reliable current retail-interest data. Staying 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
-  "lastUpdated": "2026-12-13T20:11:11Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and there are no held positions to sell or plan for. Web search found no dated Dec-14-2026 crypto catalyst - only generic/conflicting commentary and an undated BCH attention blip (1.8x Wikipedia views) that doesn't rise to a confirmed news event. Staying 100% cash in the active sleeve (ex-anchor); growth/core balance is moot with zero open positions.",
+  "lastUpdated": "2026-12-14T02:11:27Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47875.1
+   "lastPrice": 47228.99
   },
   "cashFreed": "2026-10-03"
  },
@@ -875,6 +875,17 @@
    "positionsValue": 1561.42,
    "benchmarkNav": 3984.24,
    "benchmarkClose": 47875.1,
+   "growthValue": 0.0,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "nav": 5152.88,
+   "cash": 3612.53,
+   "positionsValue": 1540.35,
+   "benchmarkNav": 3930.47,
+   "benchmarkClose": 47228.99,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1970,6 +1981,10 @@
   },
   {
    "date": "2026-12-13",
+   "rank": 51
+  },
+  {
+   "date": "2026-12-14",
    "rank": 51
   }
  ]
