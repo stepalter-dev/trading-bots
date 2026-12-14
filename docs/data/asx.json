@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No trades today. STO.AX (held, core) thesis is intact and arguably strengthened: beyond the Hormuz oil-risk premium, Santos disclosed MidOcean (EIG-backed) has built a ~13% combined stake and is weighing a joint takeover bid with Abu Dhabi's XRG, though today's -3.9% session move and -10.1% over 5 days reflects Brent giving back some of its Hormuz spike on supply-recovery headlines. Position is not at stop (8.65) or target (11.6) and hasn't cleared the 14-day minimum hold (10/14 days), so it stays as planned with no change. Checked the other notable movers: WOW.AX's cyber crisis has escalated to a second breach and 14M-record data leak (bearish, but trend is DOWN so no new buy is allowed anyway), WTC.AX fell on a Macquarie block-trade/founder collar-financing overhang (dilution/overhang risk, not a buy), and FMG.AX's Wikipedia spike traces to a routine panda-bond pricing and an EV haul-truck debut (no real catalyst, also trend DOWN). CPU.AX and TNE.AX had only routine/stale news. Every ticker on the watchlist shows vol_x well below 1.0 today (no unusual-volume confirmation anywhere), reinforcing that this isn't a day to force a trade. Growth bucket stays at 0% and core at 7.4% of NAV.",
-  "lastUpdated": "2026-12-14T01:12:03Z",
+  "lastRunNotes": "Checked STO.AX (held): MidOcean explicitly denied any change-of-control intention and pledged not to raise its stake for 180 days, while oil has given back its Hormuz-driven spike -- the takeover premium is weaker than when the position was opened, not stronger. It's not at stop or target and hasn't cleared the 14-day minimum hold (10/14), so holding as planned, no change. Also checked WOW.AX (second cyber breach, ~14M records exposed, online shopping still suspended -- explains the slide) but trend is DOWN so no buy is possible, and CPU.AX (strong momentum, rank 4/31) which had only routine corporate notices (board appointment, AustralianSuper trimming its stake) -- no real catalyst to justify a swing buy. Broader market weakness today looks sector-wide (banks, insurers, miners, energy all down more than the -0.20% benchmark) rather than stock-specific news. No genuine catalyst found for a new position, so holding with zero trades this session. Growth/core mix stays 0%/100% (STO only); outside the 35-65% band but not forcing a trade just to fix that.",
+  "lastUpdated": "2026-12-14T03:11:57Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.085,
+    "lastPrice": 9.105,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.47
+   "lastPrice": 79.46
   },
   "cashFreed": "2026-10-05"
  },
@@ -666,13 +666,13 @@
   },
   {
    "date": "2026-12-14",
-   "nav": 10062.25,
+   "nav": 10063.14,
    "cash": 3324.06,
-   "positionsValue": 6738.19,
-   "benchmarkNav": 10069.7,
-   "benchmarkClose": 79.47,
+   "positionsValue": 6739.08,
+   "benchmarkNav": 10068.43,
+   "benchmarkClose": 79.46,
    "growthValue": 0.0,
-   "coreValue": 744.97,
+   "coreValue": 746.61,
    "daytradeValue": 0.0
   }
  ],
