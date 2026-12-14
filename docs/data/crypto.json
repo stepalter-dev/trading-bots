@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of catalyst - confirmed extreme fear has extended further (Fear & Greed index in the 4-6 range, 22nd+ consecutive day of extreme fear per CoinMarketCap/Alternative.me), consistent with continued market-wide risk-off beta rather than any asset-specific catalyst. No active positions are held, so there is nothing to review or re-plan. Holding 100% cash in the active sleeve again this session.",
-  "lastUpdated": "2026-12-14T14:11:16Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of catalyst. Web search confirms crypto sentiment is still in extreme fear (Fear & Greed index near record lows, ~29 consecutive extreme-fear days per some trackers), consistent with broad market-wide risk-off beta (BTC -2.03% today) rather than any asset-specific catalyst. No active positions are held, so there is nothing to review or re-plan. Holding 100% cash in the active sleeve again this session.",
+  "lastUpdated": "2026-12-14T20:11:11Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 46895.55
+   "lastPrice": 46580.4
   },
   "cashFreed": "2026-10-03"
  },
@@ -881,11 +881,11 @@
   },
   {
    "date": "2026-12-14",
-   "nav": 5142.01,
+   "nav": 5131.73,
    "cash": 3612.53,
-   "positionsValue": 1529.48,
-   "benchmarkNav": 3902.72,
-   "benchmarkClose": 46895.55,
+   "positionsValue": 1519.2,
+   "benchmarkNav": 3876.49,
+   "benchmarkClose": 46580.4,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1985,7 +1985,7 @@
   },
   {
    "date": "2026-12-14",
-   "rank": 48
+   "rank": 50
   }
  ]
 }
