@@ -1,6 +1,6 @@
 {
  "state": {
-  "cash": 8353.0,
+  "cash": 8218.0,
   "startingCash": 10000.0,
   "holdings": {
    "yc-lyon": {
@@ -26,7 +26,7 @@
     "thesis": "Trains proprietary foundation models directly on a customer's own transaction/event data (28B transactions for one fintech, plus a major insurer pilot), beating rules-based baselines 4x on premium-card conversion. Small team but real enterprise traction is a strong early signal in a crowded vertical-AI space.",
     "pRaise12m": 0.55,
     "pAlive12m": 0.85,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-14"
    },
    "yc-herdr": {
     "id": "yc-herdr",
@@ -51,7 +51,7 @@
     "thesis": "Open agent runtime with genuine bottom-up adoption (25k GitHub stars, 340k downloads, 500+ community plugins) and already closed a $6M seed led by Bessemer with a strong angel syndicate. Infra bet on agent fleets becoming standard dev workflow; main risk is monetizing an OSS-first project against well-funded competitors.",
     "pRaise12m": 0.45,
     "pAlive12m": 0.88,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-14"
    },
    "yc-useforward": {
     "id": "yc-useforward",
@@ -76,7 +76,7 @@
     "thesis": "Agentic matching between borrowers and private-credit funds, built by founders with direct deal-diligence experience ($1B+) and a 5-person team already shipping. Real workflow pain point in an underdigitized market, but conservative buyers and long enterprise sales cycles are a risk.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-14"
    },
    "hn-49833867": {
     "id": "hn-49833867",
@@ -101,7 +101,7 @@
     "thesis": "Open-source IDE (YC W26) that lets coding agents draw architecture/sequence diagrams of their own changes for review - a timely wedge as teams struggle to review AI-generated code. Strong Show HN reception (415 points) and built on VS Code/CodeOSS for fast distribution, though it competes for attention in a busy devtools category.",
     "pRaise12m": 0.4,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-14"
    },
    "yc-agent-relay": {
     "id": "yc-agent-relay",
@@ -776,7 +776,7 @@
     "thesis": "Runs real firmware on virtual microcontrollers for CI/CD and AI coding agents, plus an AI code reviewer that tests firmware PRs in the simulator. Rides the coding-agent infrastructure wave, but the embedded/firmware niche is smaller than the other picks, so sized as the smallest cheque.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.8,
-    "lastChecked": "2026-11-09"
+    "lastChecked": "2026-12-14"
    },
    "yc-covera": {
     "id": "yc-covera",
@@ -801,7 +801,7 @@
     "thesis": "AI-native ops layer for independent P&C insurance agencies (quoting, carrier comparison, claims, collections) with human-in-the-loop review. Small team (2) but a clear, unsexy workflow wedge with real distribution precedent in insurtech.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.78,
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-12-14"
    },
    "yc-reconero": {
     "id": "yc-reconero",
@@ -826,7 +826,7 @@
     "thesis": "Links AI-written police reports back to the underlying bodycam/video footage so officers can verify each line, addressing a known failure mode of pure report-generation tools. Public-safety sales cycles are slow but sticky once deployed; comparable to Axon/Code Four demand.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.72,
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-12-14"
    },
    "yc-constor": {
     "id": "yc-constor",
@@ -851,7 +851,7 @@
     "thesis": "Automates quantity take-offs for construction bids, a high-friction manual process gating how many tenders a contractor can respond to. Construction tech is underserved by software and this is a narrow, well-scoped wedge rather than a vague 'AI OS' claim.",
     "pRaise12m": 0.32,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-12-14"
    },
    "yc-canos": {
     "id": "yc-canos",
@@ -876,7 +876,7 @@
     "thesis": "Blood-based molecular monitoring for cancer relapse/treatment tracking in dogs, from an Oxford-spinout founder. Veterinary diagnostics has recent comps raising pre-seed (Wonderdog, SpotItEarly) but Canos carries more regulatory/assay-validation risk than pure software.",
     "pRaise12m": 0.25,
     "pAlive12m": 0.65,
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-12-14"
    },
    "yc-altair-health": {
     "id": "yc-altair-health",
@@ -901,7 +901,7 @@
     "thesis": "AI medical billing/revenue-cycle automation for provider practices, pitched as 'Stripe for medical billing.' Hot sub-sector right now (Candid Health, Quill Bills, Taiga are active comps) which helps fundraising odds but also means crowded competition for this small cheque.",
     "pRaise12m": 0.28,
     "pAlive12m": 0.68,
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-12-14"
    },
    "yc-caladh": {
     "id": "yc-caladh",
@@ -1227,9 +1227,110 @@
     "pRaise12m": 0.25,
     "pAlive12m": 0.65,
     "lastChecked": "2026-12-07"
+   },
+   "yc-sutrix": {
+    "id": "yc-sutrix",
+    "name": "Sutrix",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/sutrix",
+    "website": "https://www.sutrix.ai/",
+    "oneLiner": "AI agents that clean clinical data for hospital research teams",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/sutrix.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-12-14",
+    "tranches": [
+     {
+      "amount": 40.0,
+      "valuation": 22000000.0,
+      "date": "2026-12-14"
+     }
+    ],
+    "entryValuation": 22000000.0,
+    "markValuation": 22000000.0,
+    "status": "active",
+    "thesis": "AI agents that clean and trace messy clinical data for hospital biostatistics teams; already at ~$276k ARR per its YC profile, a rare revenue signal this early. Founders have relevant AI-agent and prior-startup experience; healthcare data ops is a real, underserved budget line.",
+    "pRaise12m": 0.45,
+    "pAlive12m": 0.85,
+    "lastChecked": "2026-12-14"
+   },
+   "yc-papaya": {
+    "id": "yc-papaya",
+    "name": "Papaya",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/papaya",
+    "website": "https://papaya.fyi/",
+    "oneLiner": "Continuously improve the quality of your AI agents.",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/papaya.json",
+    "teamSizeAtEntry": 3,
+    "investedDate": "2026-12-14",
+    "tranches": [
+     {
+      "amount": 35.0,
+      "valuation": 18000000.0,
+      "date": "2026-12-14"
+     }
+    ],
+    "entryValuation": 18000000.0,
+    "markValuation": 18000000.0,
+    "status": "active",
+    "thesis": "SDK-based continuous optimizer for production AI agents (prompts, caching, tool calls), shipping regular releases (MCP 1.2, Claude agent trace support in Nov 2026). Agent-ops/evals is a crowded but genuinely growing category; team of three with a shipping product is a reasonable early bet.",
+    "pRaise12m": 0.35,
+    "pAlive12m": 0.75,
+    "lastChecked": "2026-12-14"
+   },
+   "ph-1356393": {
+    "id": "ph-1356393",
+    "name": "Aucert",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/aucert",
+    "website": null,
+    "oneLiner": "Expert AI agents that verify every mobile release",
+    "ycApi": null,
+    "teamSizeAtEntry": null,
+    "investedDate": "2026-12-14",
+    "tranches": [
+     {
+      "amount": 30.0,
+      "valuation": 16000000.0,
+      "date": "2026-12-14"
+     }
+    ],
+    "entryValuation": 16000000.0,
+    "markValuation": 16000000.0,
+    "status": "active",
+    "thesis": "YC-backed AI agents that gate mobile app releases across engineering, security, design, accessibility and store policy, for Android/iOS/KMP/React Native. Currently in private beta; useful niche but competes with several similar mobile-QA agent startups (QualGent, QA.tech), so sizing the cheque modestly.",
+    "pRaise12m": 0.3,
+    "pAlive12m": 0.7,
+    "lastChecked": "2026-12-14"
+   },
+   "yc-gradon": {
+    "id": "yc-gradon",
+    "name": "Gradon",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/gradon",
+    "website": "https://heygradon.com/",
+    "oneLiner": "Legora for AEC (Architecture, Engineering, & Construction) firms",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/gradon.json",
+    "teamSizeAtEntry": 3,
+    "investedDate": "2026-12-14",
+    "tranches": [
+     {
+      "amount": 30.0,
+      "valuation": 18000000.0,
+      "date": "2026-12-14"
+     }
+    ],
+    "entryValuation": 18000000.0,
+    "markValuation": 18000000.0,
+    "status": "active",
+    "thesis": "AI for architecture/engineering/construction firms that plugs directly into incumbent tools (Civil 3D, Revit, ETABS, Bluebeam) rather than replacing them — a lower-friction wedge into a notoriously slow-moving vertical. Early stage with a 3-person team, but the integration-first approach is a sensible go-to-market.",
+    "pRaise12m": 0.3,
+    "pAlive12m": 0.75,
+    "lastChecked": "2026-12-14"
    }
   },
   "seen": [
+   "gh-4lwayz/portwatch-vi",
    "gh-amosblomqvist/learnharness",
    "gh-anefzaoui/misterdownloadmanager",
    "gh-anhao/ai-pose-gallery-zh",
@@ -1237,7 +1338,9 @@
    "gh-ebony-vinyl/dsh-our-free-model",
    "gh-erkamyaman/rust-anything",
    "gh-ersinkoc/phonebox",
+   "gh-eynnzerr/telemetrycleaner",
    "gh-gathin23/cleanyourtv",
+   "gh-gelenmedya/rustyfiles",
    "gh-google-research/harness2",
    "gh-havenicec/google-qr-sms-helper",
    "gh-heydamir/unslop",
@@ -1250,13 +1353,16 @@
    "gh-juneyaooo/rea-video",
    "gh-kingcharleslzy-ai/dsh-purge",
    "gh-knifelemon/filee",
+   "gh-koimsurai/arke",
    "gh-l0ng-ai/openidea",
+   "gh-larpcity/larp",
    "gh-lee-xeo/claude-cage",
    "gh-libracoder/kiri",
    "gh-marvisak/victory",
    "gh-mdiri-ai/soduwork",
    "gh-minireel/hghub",
    "gh-niko1221/strata",
+   "gh-nvdriver/nvdriver",
    "gh-patch-gg/pixelfx",
    "gh-pengchujin/aerial-tv",
    "gh-rddmwmddr/android-ad-cleaner",
@@ -1269,11 +1375,13 @@
    "gh-storytold/photocraft",
    "gh-storytold/wordcraft",
    "gh-tangency-labs/solidcraft",
+   "gh-tiann/idroid",
    "gh-unclebob/ub-mode",
    "gh-valentderah/totk-pc-recomp",
    "gh-wangzan101/mika",
    "gh-wheresryan22/anatomy",
    "gh-wrong-nebula/forma",
+   "gh-wrong-nebula/sculta",
    "gh-xiaoyang111222/cn-math-taxonomy",
    "gh-yetone/magpie",
    "gh-zagitta/gpu-unlock",
@@ -1366,6 +1474,14 @@
    "hn-50735795",
    "hn-50742379",
    "hn-50762625",
+   "hn-50792969",
+   "hn-50798894",
+   "hn-50799160",
+   "hn-50807506",
+   "hn-50838363",
+   "hn-50864434",
+   "hn-50865101",
+   "hn-50868134",
    "ph-1203994",
    "ph-1238671",
    "ph-1249438",
@@ -1374,6 +1490,7 @@
    "ph-1256758",
    "ph-1257863",
    "ph-1258630",
+   "ph-1261658",
    "ph-1262155",
    "ph-1263814",
    "ph-1264825",
@@ -1431,6 +1548,7 @@
    "ph-1310082",
    "ph-1312026",
    "ph-1313926",
+   "ph-1314204",
    "ph-1314362",
    "ph-1314673",
    "ph-1316260",
@@ -1453,7 +1571,13 @@
    "ph-1334942",
    "ph-1335268",
    "ph-1341627",
+   "ph-1342214",
    "ph-1343135",
+   "ph-1343290",
+   "ph-1346980",
+   "ph-1348986",
+   "ph-1354535",
+   "ph-1356393",
    "yc-0security",
    "yc-acyclic",
    "yc-adalat-ai",
@@ -1468,6 +1592,7 @@
    "yc-ascenix",
    "yc-aviern",
    "yc-axiomat",
+   "yc-axonnic",
    "yc-biomes",
    "yc-blinka",
    "yc-boat",
@@ -1477,11 +1602,14 @@
    "yc-canos",
    "yc-capveon",
    "yc-cesara",
+   "yc-collar",
    "yc-constor",
    "yc-contourholdings",
    "yc-conus",
    "yc-covera",
    "yc-cyclon",
+   "yc-databuddy",
+   "yc-decent-com",
    "yc-deepmark",
    "yc-definite",
    "yc-deploy",
@@ -1491,6 +1619,7 @@
    "yc-everyapp",
    "yc-fire-wallet",
    "yc-frontrunner",
+   "yc-gradon",
    "yc-graypass",
    "yc-grep-ai",
    "yc-habu",
@@ -1527,11 +1656,14 @@
    "yc-openseo",
    "yc-orca-aerospace",
    "yc-organizely",
+   "yc-oro-ai",
+   "yc-papaya",
    "yc-particularity",
    "yc-pendulum-robotics",
    "yc-petrichor",
    "yc-petrichor-bio",
    "yc-ploid",
+   "yc-polemos-industries",
    "yc-pomerado",
    "yc-praxis",
    "yc-proto",
@@ -1562,6 +1694,7 @@
    "yc-super-powers-mobility-spm",
    "yc-superradiant",
    "yc-superserve",
+   "yc-sutrix",
    "yc-taanai",
    "yc-talos-us",
    "yc-telamont",
@@ -1573,6 +1706,7 @@
    "yc-tilion",
    "yc-tilo",
    "yc-tire-swing",
+   "yc-topos",
    "yc-trepo",
    "yc-truemile",
    "yc-trylatent",
@@ -1582,13 +1716,15 @@
    "yc-uxduck",
    "yc-veltha",
    "yc-vexo",
+   "yc-vibe-robotics",
+   "yc-vorelios",
    "yc-vouchwealth",
    "yc-voyager",
    "yc-vyra",
    "yc-xulux"
   ],
-  "lastUpdated": "2026-12-07T00:12:18Z",
-  "lastRunNotes": "Checked the 10 holdings due for review (Sintropix, Quivly AI, Blinka, Pomerado, Shepherd Robotics, GrayPass, Praxis, Telamont, Organizely, Cesara); all funding/news chatter found was unverified aggregator template data or name-collisions with other companies, so no marks were taken. Backed five YC Fall 2026 infra/vertical plays with real signal: ByteAsk (confirmed $1M pre-seed led by YC, repeat founders), Superserve (reportedly running YC's and Lindy's agent workloads), Evardi (founder with direct utility-grid ops experience), Isoquant (large reported inference-serving traction), and Oasive (already has paying muni-bond research tiers, though solo-founder risk)."
+  "lastUpdated": "2026-12-14T00:13:07Z",
+  "lastRunNotes": "Checked the 10 holdings due for a news check (Simantic, Covera, Reconero, Constor, Canos, Altair Health, Lyon, herdr, Forward, Whiteboard) via web search; found only stale/pre-investment funding chatter and some name collisions with unrelated companies (e.g. Corvera vs Covera, Altira vs Altair Health), nothing meeting the bar for a verified raise/shutdown/acquisition in the last 60 days, so no updates this week. From the 36 new candidates, backed four with the clearest traction signals: Sutrix (real ARR in a healthcare-data niche), Papaya and Aucert (two YC agent-infra/agent-QA plays with shipping products in hot categories), and Gradon (AEC vertical AI with concrete tool integrations). Skipped the fast-growing GitHub repos (sculta, idroid, larp, etc.) despite high star counts — days-old repos with 8k–23k stars read as possible inorganic growth and lack any visible company/funding structure to price a cheque against."
  },
  "nav_history": [
   {
@@ -1667,6 +1803,13 @@
    "cash": 8353.0,
    "holdingsValue": 1647.0,
    "deployed": 1647.0
+  },
+  {
+   "date": "2026-12-14",
+   "nav": 10000.0,
+   "cash": 8218.0,
+   "holdingsValue": 1782.0,
+   "deployed": 1782.0
   }
  ],
  "deals": [
@@ -2306,6 +2449,58 @@
    "pAlive12m": 0.65,
    "thesis": "Credit research for municipal bond analysts (and MBS/rates products) with real list pricing ($200/mo, $12k/yr tiers) already live. Solo founder is a key-person risk, but domain fit (ex-Wells Fargo MBS) and a genuinely underserved analyst workflow support a small cheque.",
    "url": "https://www.ycombinator.com/companies/oasive"
+  },
+  {
+   "type": "invest",
+   "id": "yc-sutrix",
+   "name": "Sutrix",
+   "source": "YC Fall 2026",
+   "date": "2026-12-14T00:13:07Z",
+   "amount": 40.0,
+   "valuation": 22000000.0,
+   "pRaise12m": 0.45,
+   "pAlive12m": 0.85,
+   "thesis": "AI agents that clean and trace messy clinical data for hospital biostatistics teams; already at ~$276k ARR per its YC profile, a rare revenue signal this early. Founders have relevant AI-agent and prior-startup experience; healthcare data ops is a real, underserved budget line.",
+   "url": "https://www.ycombinator.com/companies/sutrix"
+  },
+  {
+   "type": "invest",
+   "id": "yc-papaya",
+   "name": "Papaya",
+   "source": "YC Fall 2026",
+   "date": "2026-12-14T00:13:07Z",
+   "amount": 35.0,
+   "valuation": 18000000.0,
+   "pRaise12m": 0.35,
+   "pAlive12m": 0.75,
+   "thesis": "SDK-based continuous optimizer for production AI agents (prompts, caching, tool calls), shipping regular releases (MCP 1.2, Claude agent trace support in Nov 2026). Agent-ops/evals is a crowded but genuinely growing category; team of three with a shipping product is a reasonable early bet.",
+   "url": "https://www.ycombinator.com/companies/papaya"
+  },
+  {
+   "type": "invest",
+   "id": "ph-1356393",
+   "name": "Aucert",
+   "source": "Product Hunt",
+   "date": "2026-12-14T00:13:07Z",
+   "amount": 30.0,
+   "valuation": 16000000.0,
+   "pRaise12m": 0.3,
+   "pAlive12m": 0.7,
+   "thesis": "YC-backed AI agents that gate mobile app releases across engineering, security, design, accessibility and store policy, for Android/iOS/KMP/React Native. Currently in private beta; useful niche but competes with several similar mobile-QA agent startups (QualGent, QA.tech), so sizing the cheque modestly.",
+   "url": "https://www.producthunt.com/products/aucert"
+  },
+  {
+   "type": "invest",
+   "id": "yc-gradon",
+   "name": "Gradon",
+   "source": "YC Fall 2026",
+   "date": "2026-12-14T00:13:07Z",
+   "amount": 30.0,
+   "valuation": 18000000.0,
+   "pRaise12m": 0.3,
+   "pAlive12m": 0.75,
+   "thesis": "AI for architecture/engineering/construction firms that plugs directly into incumbent tools (Civil 3D, Revit, ETABS, Bluebeam) rather than replacing them — a lower-friction wedge into a notoriously slow-moving vertical. Early stage with a 3-person team, but the integration-first approach is a sensible go-to-market.",
+   "url": "https://www.ycombinator.com/companies/gradon"
   }
  ],
  "forecasts": [
@@ -3091,6 +3286,70 @@
    "prob": 0.65,
    "made": "2026-12-07",
    "due": "2027-12-07",
+   "outcome": null
+  },
+  {
+   "id": "yc-sutrix",
+   "event": "raise_12m",
+   "prob": 0.45,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "yc-sutrix",
+   "event": "alive_12m",
+   "prob": 0.85,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "yc-papaya",
+   "event": "raise_12m",
+   "prob": 0.35,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "yc-papaya",
+   "event": "alive_12m",
+   "prob": 0.75,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "ph-1356393",
+   "event": "raise_12m",
+   "prob": 0.3,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "ph-1356393",
+   "event": "alive_12m",
+   "prob": 0.7,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "yc-gradon",
+   "event": "raise_12m",
+   "prob": 0.3,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "yc-gradon",
+   "event": "alive_12m",
+   "prob": 0.75,
+   "made": "2026-12-14",
+   "due": "2027-12-14",
    "outcome": null
   }
  ]
