@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Holding 100% cash in the active sleeve: all 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of catalyst. Broad market is in extreme fear (Fear & Greed ~5-6, 22nd+ consecutive day), consistent with BTC's -6.21% 5-day move and -0.62% today - this is market-wide risk-off beta, not an asset-specific event. NEAR has a real, dated catalyst today (protocol v89 validator vote, NEAR Intents/OpenBot integrations) matching its standout +89.7% momentum, but it is still DOWN-trend so no buy is possible - worth revisiting if/when its trend flips UP. No held positions, so no plans or reviews needed this session.",
-  "lastUpdated": "2026-12-14T08:11:36Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of catalyst - confirmed extreme fear has extended further (Fear & Greed index in the 4-6 range, 22nd+ consecutive day of extreme fear per CoinMarketCap/Alternative.me), consistent with continued market-wide risk-off beta rather than any asset-specific catalyst. No active positions are held, so there is nothing to review or re-plan. Holding 100% cash in the active sleeve again this session.",
+  "lastUpdated": "2026-12-14T14:11:16Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47284.53
+   "lastPrice": 46895.55
   },
   "cashFreed": "2026-10-03"
  },
@@ -881,11 +881,11 @@
   },
   {
    "date": "2026-12-14",
-   "nav": 5154.69,
+   "nav": 5142.01,
    "cash": 3612.53,
-   "positionsValue": 1542.16,
-   "benchmarkNav": 3935.09,
-   "benchmarkClose": 47284.53,
+   "positionsValue": 1529.48,
+   "benchmarkNav": 3902.72,
+   "benchmarkClose": 46895.55,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -1985,7 +1985,7 @@
   },
   {
    "date": "2026-12-14",
-   "rank": 47
+   "rank": 48
   }
  ]
 }
