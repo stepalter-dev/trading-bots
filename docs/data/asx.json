@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad macro risk-off continues (STW -2.25%, tied to global AI-stock jitters/Fed nerves) with no ASX-specific driver found. STO's Hormuz thesis is unchanged (Iran expanded sanctions/tanker risk-rating Dec 3, no de-escalation; still mid-hold, 7 days left, well off both target and stop) so holding as planned. WOW's cyber incident has actually worsened (second intrusion Dec 8 forced shutdown of all online shopping/BIG W/Milkrun) - a negative, not a buy signal despite top momentum rank. FMG/WBC/RIO Wikipedia attention spikes trace to routine IR calendar items or unclear causes, not confirmed trading catalysts. No new swing buys meet the catalyst+trend+asymmetric-odds bar today; holding everything. Growth/core split unaffected (only STO, core, is held).",
-  "lastUpdated": "2026-12-11T04:11:56Z",
+  "lastRunNotes": "No specific, actionable catalysts found today. STO.AX Hormuz/oil thesis is unchanged (Taroom Trough sale to Beach Energy and the Narrabri court ruling are routine, not thesis-moving) and remains mid-hold (10/14 days, well off target/stop) so held as planned. WOW's cyber crisis has worsened further but trend is DOWN (no new buys) and it's a negative, not a buy signal. COL, QBE, WDS and CPU all show only routine/stale news, nothing rising to the bar of a real catalyst. Holding with zero new trades; growth bucket stays at 0% and core at 7.4% of NAV pending a genuine catalyst.",
+  "lastUpdated": "2026-12-14T00:11:34Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.465,
+    "lastPrice": 9.075,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.72
+   "lastPrice": 79.6
   },
   "cashFreed": "2026-10-05"
  },
@@ -662,6 +662,17 @@
    "benchmarkClose": 79.72,
    "growthValue": 0.0,
    "coreValue": 776.13,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "nav": 10071.24,
+   "cash": 3324.06,
+   "positionsValue": 6747.18,
+   "benchmarkNav": 10086.17,
+   "benchmarkClose": 79.6,
+   "growthValue": 0.0,
+   "coreValue": 744.15,
    "daytradeValue": 0.0
   }
  ],
