@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No new swing buys: STO.AX takeover chatter (XRG/MidOcean) is now a few days old and already reflected in the 5-day move, with no fresh confirmation of an actual bid, so the existing core plan stands unchanged. TNE.AX, ORG.AX and SUN.AX news (dividend payment, thin production/storage updates, routine buyback) is stale or routine, not a fresh catalyst. FMG.AX's Wikipedia attention spike traces to a panda-bond pricing and an electric-truck PR piece, not a buyable event, and it's DOWN-trend blocked anyway. Holding across the board; growth/core balance unchanged with only STO.AX (core) open.",
-  "lastUpdated": "2026-12-15T00:11:23Z",
+  "lastRunNotes": "Held STO.AX (core) unchanged: oil-risk-premium thesis intact, price between stop and target, min-hold window has 3 days left anyway. New buy: NXT.AX (growth) on a fresh, real catalyst - Goodman Group/Digital Realty built a ~19.9% stake via an on-market raid at A$12.25 and the chairman publicly demanded a full control offer, an unresolved M&A situation with real near-term optionality. No other watchlist name had a fresh, un-priced catalyst (Santos consortium talk is stale, Woolworths' cyber incident is real but WOW is trend-blocked, Aristocrat/Computershare news was routine corporate housekeeping). Growth/core split after this trade is roughly 61%/39% of the active sleeve, within band. Referee adjusted/rejected: BUY NXT.AX: 30-day turnover cap reached (30% of NAV in new buys)",
+  "lastUpdated": "2026-12-15T01:12:12Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.045,
+    "lastPrice": 8.975,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.11
+   "lastPrice": 79.3
   },
   "cashFreed": "2026-10-05"
  },
@@ -677,13 +677,13 @@
   },
   {
    "date": "2026-12-15",
-   "nav": 10031.82,
+   "nav": 10040.41,
    "cash": 3324.06,
-   "positionsValue": 6707.76,
-   "benchmarkNav": 10024.09,
-   "benchmarkClose": 79.11,
+   "positionsValue": 6716.35,
+   "benchmarkNav": 10048.17,
+   "benchmarkClose": 79.3,
    "growthValue": 0.0,
-   "coreValue": 741.69,
+   "coreValue": 735.95,
    "daytradeValue": 0.0
   }
  ],
