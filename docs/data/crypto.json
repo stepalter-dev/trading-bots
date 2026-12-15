@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of catalyst strength. Web search confirms this is a broad, market-wide risk-off move: Fear & Greed index has been in extreme fear (readings of 4-6, some record lows) for over 20 consecutive days following a ~24% BTC drawdown in November. NEAR's only news is a routine validator protocol-version vote (v88->v89) and planned quantum-safety work, not a tradeable catalyst, and it's still DOWN trend anyway. No active positions are held, so there is nothing to review or re-plan. Holding 100% cash in the active sleeve again.",
-  "lastUpdated": "2026-12-15T08:11:34Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy. Web search confirms the broad risk-off continues: Fear & Greed index has been printing new record lows (4-6) through early December, BTC has kept sliding from ~$52-53k early December to $45,486 now, well past the ~24% November drawdown. No active positions are held (fully in cash, 71% of NAV), so there is nothing to sell, no plans to update, and no catalyst-driven trade to make. Holding.",
+  "lastUpdated": "2026-12-15T14:11:28Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 44021.22
+   "lastPrice": 45420.35
   },
   "cashFreed": "2026-10-03"
  },
@@ -892,11 +892,11 @@
   },
   {
    "date": "2026-12-15",
-   "nav": 5048.26,
+   "nav": 5093.89,
    "cash": 3612.53,
-   "positionsValue": 1435.73,
-   "benchmarkNav": 3663.51,
-   "benchmarkClose": 44021.22,
+   "positionsValue": 1481.36,
+   "benchmarkNav": 3779.95,
+   "benchmarkClose": 45420.35,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -2000,7 +2000,7 @@
   },
   {
    "date": "2026-12-15",
-   "rank": 51
+   "rank": 49
   }
  ]
 }
