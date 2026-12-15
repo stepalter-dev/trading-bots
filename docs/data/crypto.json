@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy. Web search confirms the broad risk-off continues: Fear & Greed index has been printing new record lows (4-6) through early December, BTC has kept sliding from ~$52-53k early December to $45,486 now, well past the ~24% November drawdown. No active positions are held (fully in cash, 71% of NAV), so there is nothing to sell, no plans to update, and no catalyst-driven trade to make. Holding.",
-  "lastUpdated": "2026-12-15T14:11:28Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy. Web search confirms the broad crypto risk-off/extreme-fear backdrop continues, consistent with BTC's slide to $45,348. No active positions are held (71% of NAV in cash), so there is nothing to sell and no plans to update. Holding.",
+  "lastUpdated": "2026-12-15T20:11:17Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 45420.35
+   "lastPrice": 45315.48
   },
   "cashFreed": "2026-10-03"
  },
@@ -892,11 +892,11 @@
   },
   {
    "date": "2026-12-15",
-   "nav": 5093.89,
+   "nav": 5090.47,
    "cash": 3612.53,
-   "positionsValue": 1481.36,
-   "benchmarkNav": 3779.95,
-   "benchmarkClose": 45420.35,
+   "positionsValue": 1477.94,
+   "benchmarkNav": 3771.22,
+   "benchmarkClose": 45315.48,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -2000,7 +2000,7 @@
   },
   {
    "date": "2026-12-15",
-   "rank": 49
+   "rank": 56
   }
  ]
 }
