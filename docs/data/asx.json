@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked CPU.AX (momentum strong but only a minor AustralianSuper stake trim, no fresh catalyst), QBE.AX (Q3 update from Nov 27 already priced in, only routine leadership news), COL.AX (its cyber incident dates from mid-Nov, nothing new) and WDS.AX (a Senegal Sangomar study statement, not price-moving) — none clears the bar for a new swing buy. WOW.AX and FMG.AX show attention spikes but are in DOWN trend so new buys are blocked regardless. STO.AX's takeover story has actually turned more bullish (XRG/MidOcean reportedly weighing a joint bid, vs. the denial noted last session) but the position isn't at stop/target and hasn't cleared its 14-day minimum hold (10/14), so holding unchanged. No trades this session; active sleeve stays as STO.AX only (core).",
-  "lastUpdated": "2026-12-14T04:11:42Z",
+  "lastRunNotes": "No new swing buys: STO.AX takeover chatter (XRG/MidOcean) is now a few days old and already reflected in the 5-day move, with no fresh confirmation of an actual bid, so the existing core plan stands unchanged. TNE.AX, ORG.AX and SUN.AX news (dividend payment, thin production/storage updates, routine buyback) is stale or routine, not a fresh catalyst. FMG.AX's Wikipedia attention spike traces to a panda-bond pricing and an electric-truck PR piece, not a buyable event, and it's DOWN-trend blocked anyway. Holding across the board; growth/core balance unchanged with only STO.AX (core) open.",
+  "lastUpdated": "2026-12-15T00:11:23Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.105,
+    "lastPrice": 9.045,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.58
+   "lastPrice": 79.11
   },
   "cashFreed": "2026-10-05"
  },
@@ -673,6 +673,17 @@
    "benchmarkClose": 79.58,
    "growthValue": 0.0,
    "coreValue": 746.61,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-15",
+   "nav": 10031.82,
+   "cash": 3324.06,
+   "positionsValue": 6707.76,
+   "benchmarkNav": 10024.09,
+   "benchmarkClose": 79.11,
+   "growthValue": 0.0,
+   "coreValue": 741.69,
    "daytradeValue": 0.0
   }
  ],
