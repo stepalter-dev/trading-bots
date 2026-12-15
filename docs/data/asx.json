@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Researched held STO.AX (Hormuz/MidOcean oil-risk thesis still unresolved - mixed reports on de-escalation, Narrabri court loss removes one upside lever, price 8.95 is between stop 8.65 and target 11.6, min-hold has 3 days left anyway) and the NXT.AX M&A situation flagged last session (Goodman/Digital Realty stake now at 19.9%, but no stated intent to bid and the stock already rallied ~31% over 5 days on low volume, so the news is priced in, not fresh). Checked CPU/ALL/TNE (UP-trend growth names with positive momentum) and the broad bank/iron-ore selloff (CBA/WBC/NAB/MQG/FMG/RIO) but found only routine or stale items and no specific, un-priced catalyst. No new trades this session; holding STO.AX unchanged. Active sleeve remains 100% core (STO) vs 0% growth, but with only one small position this is not a meaningful imbalance to force a trade over.",
-  "lastUpdated": "2026-12-15T03:12:11Z",
+  "lastRunNotes": "Held STO.AX stays put: Hormuz situation is genuinely mixed (talk of an Oman-Iran de-escalation deal alongside a fresh mine-strike/tanker incident in early Dec), price 8.945 sits between stop 8.65 and target 11.6, and the 14-day min-hold has 3 days left anyway. Checked the two attention-spike names: FMG's spike traces to a panda-bond pricing plus a soft-iron-ore sector selloff, and WOW's spike traces to a cyber-security breach disclosure and an adverse Federal Court 'Prices Dropped' ruling - both DOWN-trend and un-buyable regardless, and both spikes are explained by news already priced in, not a fresh edge. Scanned UP-trend growth/core momentum leaders (CPU, QBE, SUN, ANZ, TLS, ORG): QBE/SUN/ANZ are sliding with the broader bank/insurer sector on no company-specific news, and CPU's only recent news is a reiterated FY27 EPS guidance from two weeks ago, already stale. No fresh, specific catalyst clears the bar for a new swing buy today, so holding across the board. Growth/core balance unchanged: STO is the only active position (core, 7.3% of NAV).",
+  "lastUpdated": "2026-12-15T04:11:48Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 8.955,
+    "lastPrice": 8.945,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.32
+   "lastPrice": 79.33
   },
   "cashFreed": "2026-10-05"
  },
@@ -677,13 +677,13 @@
   },
   {
    "date": "2026-12-15",
-   "nav": 10040.28,
+   "nav": 10040.21,
    "cash": 3324.06,
-   "positionsValue": 6716.22,
-   "benchmarkNav": 10050.7,
-   "benchmarkClose": 79.32,
+   "positionsValue": 6716.15,
+   "benchmarkNav": 10051.97,
+   "benchmarkClose": 79.33,
    "growthValue": 0.0,
-   "coreValue": 734.31,
+   "coreValue": 733.49,
    "daytradeValue": 0.0
   }
  ],
