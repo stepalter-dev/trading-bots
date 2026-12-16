@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked the two real movers: NXT.AX's +20% 5-day surge is a genuine catalyst (Goodman/Digital Realty building a stake via the 'Ackland' vehicle at ~A$12.25, pushing for control; board demanding a formal all-shareholder offer), but the stock already ran to 12.46 with no confirmed bid yet, so the risk/reward of chasing it post-spike looks poor. CPU.AX's strong momentum has no fresh catalyst (FY26 results and a minor AustralianSuper stake trim are already priced in). STO.AX (core, 7.3% NAV) sits just above its stop with 2 days left on the minimum hold -- no voluntary action possible or needed; the automatic stop covers further downside. Holding across the board given broad market weakness (-1.3%) and no verified, mispriced catalysts on buyable UP-trend names; active sleeve stays at 7.3% core / 0% growth, well within cash minimums.",
-  "lastUpdated": "2026-12-16T00:12:02Z",
+  "lastRunNotes": "Risk-off day across ASX (benchmark -1.36%): banks (all DOWN trend, no new buys regardless) are selling off on Iran-war-related loan provisioning and housing tax changes. The two attention-spike names with real news, WOW.AX (14M-record data breach, disclosed 4-8 Dec) and FMG/RIO, are all DOWN-trend and ineligible for new buys. COL.AX is relatively strong today (+1.0% vs market -1.4%) with a speculative 'Coles could gain share from Woolworths' narrative, but that is opinion rather than confirmed sales data and momentum rank is mid-pack (18/31) - not a strong enough catalyst to clear the 2:1 reward:risk bar confidently. QBE.AX has strong momentum but its recent news (Q3 update, CEO appointment) is already priced in from early December. No growth name has a fresh catalyst: NXT already ran post-spike, CPU's catalyst is stale. Holding everything; STO.AX core position is 2 days from the end of its minimum hold with its existing plan (target 11.6, stop 8.65, prob 42%) unchanged.",
+  "lastUpdated": "2026-12-16T01:12:15Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 8.875,
+    "lastPrice": 8.845,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.25
+   "lastPrice": 78.2
   },
   "cashFreed": "2026-10-05"
  },
@@ -688,13 +688,13 @@
   },
   {
    "date": "2026-12-16",
-   "nav": 9953.03,
+   "nav": 9946.79,
    "cash": 3324.06,
-   "positionsValue": 6628.97,
-   "benchmarkNav": 9915.12,
-   "benchmarkClose": 78.25,
+   "positionsValue": 6622.73,
+   "benchmarkNav": 9908.78,
+   "benchmarkClose": 78.2,
    "growthValue": 0.0,
-   "coreValue": 727.75,
+   "coreValue": 725.29,
    "daytradeValue": 0.0
   }
  ],
