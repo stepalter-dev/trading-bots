@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Risk-off day across ASX (benchmark -1.36%): banks (all DOWN trend, no new buys regardless) are selling off on Iran-war-related loan provisioning and housing tax changes. The two attention-spike names with real news, WOW.AX (14M-record data breach, disclosed 4-8 Dec) and FMG/RIO, are all DOWN-trend and ineligible for new buys. COL.AX is relatively strong today (+1.0% vs market -1.4%) with a speculative 'Coles could gain share from Woolworths' narrative, but that is opinion rather than confirmed sales data and momentum rank is mid-pack (18/31) - not a strong enough catalyst to clear the 2:1 reward:risk bar confidently. QBE.AX has strong momentum but its recent news (Q3 update, CEO appointment) is already priced in from early December. No growth name has a fresh catalyst: NXT already ran post-spike, CPU's catalyst is stale. Holding everything; STO.AX core position is 2 days from the end of its minimum hold with its existing plan (target 11.6, stop 8.65, prob 42%) unchanged.",
-  "lastUpdated": "2026-12-16T01:12:15Z",
+  "lastRunNotes": "Risk-off tape continues (ASX -1.43%). Most of the watchlist is DOWN-trend and ineligible for new buys: all four majors plus MQG, WES, WOW, BHP, RIO, WDS, FMG, MIN, PLS, TNE, GMG, REA, NXT. Checked the FMG Wikipedia attention spike, the Coles/Woolworths breach follow-up, and Hormuz/oil developments relevant to held STO.AX, but found no dated catalyst for today specifically (most oil/Hormuz coverage is stale from Sep-Oct; Coles still reports no evidence of compromise). UP-trend growth names (XRO, WTC, PME, CPU, ALL, CAR) have no fresh news to justify an entry today. STO.AX is 2 days short of its 14-day minimum hold, trading above its stop and below target, so it stays per its existing plan. No catalyst, no trade.",
+  "lastUpdated": "2026-12-16T03:11:29Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 8.845,
+    "lastPrice": 8.895,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.2
+   "lastPrice": 78.16
   },
   "cashFreed": "2026-10-05"
  },
@@ -688,13 +688,13 @@
   },
   {
    "date": "2026-12-16",
-   "nav": 9946.79,
+   "nav": 9947.88,
    "cash": 3324.06,
-   "positionsValue": 6622.73,
-   "benchmarkNav": 9908.78,
-   "benchmarkClose": 78.2,
+   "positionsValue": 6623.82,
+   "benchmarkNav": 9903.71,
+   "benchmarkClose": 78.16,
    "growthValue": 0.0,
-   "coreValue": 725.29,
+   "coreValue": 729.39,
    "daytradeValue": 0.0
   }
  ],
