@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Held STO.AX stays put: Hormuz situation is genuinely mixed (talk of an Oman-Iran de-escalation deal alongside a fresh mine-strike/tanker incident in early Dec), price 8.945 sits between stop 8.65 and target 11.6, and the 14-day min-hold has 3 days left anyway. Checked the two attention-spike names: FMG's spike traces to a panda-bond pricing plus a soft-iron-ore sector selloff, and WOW's spike traces to a cyber-security breach disclosure and an adverse Federal Court 'Prices Dropped' ruling - both DOWN-trend and un-buyable regardless, and both spikes are explained by news already priced in, not a fresh edge. Scanned UP-trend growth/core momentum leaders (CPU, QBE, SUN, ANZ, TLS, ORG): QBE/SUN/ANZ are sliding with the broader bank/insurer sector on no company-specific news, and CPU's only recent news is a reiterated FY27 EPS guidance from two weeks ago, already stale. No fresh, specific catalyst clears the bar for a new swing buy today, so holding across the board. Growth/core balance unchanged: STO is the only active position (core, 7.3% of NAV).",
-  "lastUpdated": "2026-12-15T04:11:48Z",
+  "lastRunNotes": "Checked the two real movers: NXT.AX's +20% 5-day surge is a genuine catalyst (Goodman/Digital Realty building a stake via the 'Ackland' vehicle at ~A$12.25, pushing for control; board demanding a formal all-shareholder offer), but the stock already ran to 12.46 with no confirmed bid yet, so the risk/reward of chasing it post-spike looks poor. CPU.AX's strong momentum has no fresh catalyst (FY26 results and a minor AustralianSuper stake trim are already priced in). STO.AX (core, 7.3% NAV) sits just above its stop with 2 days left on the minimum hold -- no voluntary action possible or needed; the automatic stop covers further downside. Holding across the board given broad market weakness (-1.3%) and no verified, mispriced catalysts on buyable UP-trend names; active sleeve stays at 7.3% core / 0% growth, well within cash minimums.",
+  "lastUpdated": "2026-12-16T00:12:02Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 8.945,
+    "lastPrice": 8.875,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.33
+   "lastPrice": 78.25
   },
   "cashFreed": "2026-10-05"
  },
@@ -684,6 +684,17 @@
    "benchmarkClose": 79.33,
    "growthValue": 0.0,
    "coreValue": 733.49,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-16",
+   "nav": 9953.03,
+   "cash": 3324.06,
+   "positionsValue": 6628.97,
+   "benchmarkNav": 9915.12,
+   "benchmarkClose": 78.25,
+   "growthValue": 0.0,
+   "coreValue": 727.75,
    "daytradeValue": 0.0
   }
  ],
