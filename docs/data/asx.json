@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked today's biggest UP-trend movers (PME, TNE, QBE) and COL's Wikipedia attention spike (1.8x) for a fresh catalyst: PME's Sutter Health deal is 8 days old and already priced in with mixed reaction, COL's spike traces back to the 26 Nov investor day and Oct AI-assistant rollout (stale), TNE's move follows an already-paid 11 Dec dividend, and QBE's news is a minor Pacific CEO appointment. None qualify as a fresh, specific catalyst. Held STO.AX (core, Hormuz oil trade) sits between stop (8.65) and target (11.6) with no de-escalation news and 1 day left on its minimum hold anyway, so no action. Holding across the board; growth/core balance unchanged with STO as the only swing position.",
-  "lastUpdated": "2026-12-17T03:11:37Z",
+  "lastRunNotes": "Checked DOWN-trend names with real catalysts: WOW.AX (cyber incident, ~A$180m sales hit since 8 Dec, 3.0x Wikipedia spike) confirms its selloff but is DOWN-trend/no new buys and we don't short; RIO.AX (14 Dec: ~$12b capital release, Franco-Nevada silver stream, strong 2027 guidance, 2.7x attention spike) is a genuinely positive catalyst but also DOWN-trend so blocked. UP-trend candidates CPU.AX and ALL.AX only had stale board/dividend news, no fresh trigger. Held STO.AX (core, Hormuz oil thesis) has 1 day left on minimum hold, sits between stop/target with no de-escalation news found, so holding unchanged. No trades this session; growth sleeve remains at 0% (core-only, single position) pending a genuine growth catalyst.",
+  "lastUpdated": "2026-12-17T04:11:47Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.14,
+    "lastPrice": 9.205,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.3
+   "lastPrice": 78.31
   },
   "cashFreed": "2026-10-05"
  },
@@ -699,13 +699,13 @@
   },
   {
    "date": "2026-12-17",
-   "nav": 9978.53,
+   "nav": 9984.61,
    "cash": 3324.06,
-   "positionsValue": 6654.47,
-   "benchmarkNav": 9921.46,
-   "benchmarkClose": 78.3,
+   "positionsValue": 6660.55,
+   "benchmarkNav": 9922.73,
+   "benchmarkClose": 78.31,
    "growthValue": 0.0,
-   "coreValue": 749.48,
+   "coreValue": 754.81,
    "daytradeValue": 0.0
   }
  ],
