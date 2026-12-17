@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked FMG and RIO (attention spikes) but both are DOWN-trend so ineligible for new buys regardless; FMG's spike ties to a broad materials/risk-off sell-off and RIO's to its 14 Dec year-end update/capital-release plan, neither a buy signal. Searched UP-trend candidates with strong momentum (CPU, TNE, QBE, COL, ALL, SUN) and found only stale or routine items (buybacks, paid dividends, Nov results already priced in, leadership notices) with nothing dated in the last few days that qualifies as a fresh catalyst. No Hormuz de-escalation news found for held STO.AX, which sits between its stop and target with 1 day left on the minimum hold, so continuing to hold it unchanged. Holding across the board; active sleeve balance unchanged (STO.AX core only, no growth positions open).",
-  "lastUpdated": "2026-12-17T01:11:45Z",
+  "lastRunNotes": "Checked today's biggest UP-trend movers (PME, TNE, QBE) and COL's Wikipedia attention spike (1.8x) for a fresh catalyst: PME's Sutter Health deal is 8 days old and already priced in with mixed reaction, COL's spike traces back to the 26 Nov investor day and Oct AI-assistant rollout (stale), TNE's move follows an already-paid 11 Dec dividend, and QBE's news is a minor Pacific CEO appointment. None qualify as a fresh, specific catalyst. Held STO.AX (core, Hormuz oil trade) sits between stop (8.65) and target (11.6) with no de-escalation news and 1 day left on its minimum hold anyway, so no action. Holding across the board; growth/core balance unchanged with STO as the only swing position.",
+  "lastUpdated": "2026-12-17T03:11:37Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.135,
+    "lastPrice": 9.14,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.36
+   "lastPrice": 78.3
   },
   "cashFreed": "2026-10-05"
  },
@@ -699,13 +699,13 @@
   },
   {
    "date": "2026-12-17",
-   "nav": 9982.64,
+   "nav": 9978.53,
    "cash": 3324.06,
-   "positionsValue": 6658.58,
-   "benchmarkNav": 9929.06,
-   "benchmarkClose": 78.36,
+   "positionsValue": 6654.47,
+   "benchmarkNav": 9921.46,
+   "benchmarkClose": 78.3,
    "growthValue": 0.0,
-   "coreValue": 749.07,
+   "coreValue": 749.48,
    "daytradeValue": 0.0
   }
  ],
