@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad SPY +2.76% rally today, but no confirmed, dated, company-specific catalyst found for any UP-trend eligible name (AMZN, META, AVGO, AAPL, V, LLY, COST, PG, KO, DIS). The rumored driver (eased China chip export rules) appears false: confirmed news shows tightened export controls effective Dec 15 with China vowing a response, matching Lesson 1 (don't buy on unconfirmed rumor-stage catalysts). AVGO carries known heavy recent insider selling; AMD/NVDA are trend=DOWN and ineligible anyway. Holding with 0 active positions and no forced trade.",
-  "lastUpdated": "2026-12-17T17:13:47Z",
+  "lastRunNotes": "Broad semiconductor-led rally today (NVDA +11.8%, AMD +10.0%, INTC +8.0%, ORCL +7.2%) is being attributed by some outlets to 'improving US-China chip trade sentiment', but the actual news driving it - Commerce Secretary Lutnick's Senate hearing - is adversarial: bipartisan senators grilling him over Nvidia chips allegedly smuggled to China via Singapore, with calls to suspend export licenses, not ease them. This mirrors last session's finding that a rumored China-easing catalyst turned out false, so I'm treating today's narrative the same way. AMD (trend UP, momentum rank 1/31) is tempting but has no confirmed company-specific catalyst beyond sector sympathy, already round-tripped for a loss 3 weeks ago, and sits on heavy insider selling; AVGO/META/AMZN moved on broad tech-rally sympathy with no dated, specific news of their own, and AVGO still carries the previously-flagged $250M insider sale. Holding with 0 active positions; no forced trade.",
+  "lastUpdated": "2026-12-17T19:13:06Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 715.4
+   "lastPrice": 716.49
   },
   "cashFreed": "2026-10-05"
  },
@@ -690,11 +690,11 @@
   },
   {
    "date": "2026-12-17",
-   "nav": 6511.54,
+   "nav": 6517.67,
    "cash": 2492.6,
-   "positionsValue": 4018.95,
-   "benchmarkNav": 6605.19,
-   "benchmarkClose": 715.4,
+   "positionsValue": 4025.07,
+   "benchmarkNav": 6615.25,
+   "benchmarkClose": 716.49,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
