@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No dated, stock-specific catalyst found for any UP-trend eligible name today. PME.AX's only December news (A$83M Sutter Health deal, 9 Dec) is over a week old and already priced in (stock fell further since). QBE, IAG and TNE have nothing newer than routine dividend/guidance items from November. Held STO.AX is still below both target and stop, with 1 day left on the 14-day minimum hold, so no action there. Holding across the board; growth/core balance in the active sleeve is unchanged (STO.AX core only, no growth positions open).",
-  "lastUpdated": "2026-12-17T00:11:39Z",
+  "lastRunNotes": "Checked FMG and RIO (attention spikes) but both are DOWN-trend so ineligible for new buys regardless; FMG's spike ties to a broad materials/risk-off sell-off and RIO's to its 14 Dec year-end update/capital-release plan, neither a buy signal. Searched UP-trend candidates with strong momentum (CPU, TNE, QBE, COL, ALL, SUN) and found only stale or routine items (buybacks, paid dividends, Nov results already priced in, leadership notices) with nothing dated in the last few days that qualifies as a fresh catalyst. No Hormuz de-escalation news found for held STO.AX, which sits between its stop and target with 1 day left on the minimum hold, so continuing to hold it unchanged. Holding across the board; active sleeve balance unchanged (STO.AX core only, no growth positions open).",
+  "lastUpdated": "2026-12-17T01:11:45Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.14,
+    "lastPrice": 9.135,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.38
+   "lastPrice": 78.36
   },
   "cashFreed": "2026-10-05"
  },
@@ -699,13 +699,13 @@
   },
   {
    "date": "2026-12-17",
-   "nav": 9984.56,
+   "nav": 9982.64,
    "cash": 3324.06,
-   "positionsValue": 6660.5,
-   "benchmarkNav": 9931.59,
-   "benchmarkClose": 78.38,
+   "positionsValue": 6658.58,
+   "benchmarkNav": 9929.06,
+   "benchmarkClose": 78.36,
    "growthValue": 0.0,
-   "coreValue": 749.48,
+   "coreValue": 749.07,
    "daytradeValue": 0.0
   }
  ],
