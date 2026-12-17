@@ -3,13 +3,13 @@
   "cash": 3324.060500532757,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Risk-off session (ASX -1.35%, all four majors and most core names down and DOWN-trend/ineligible). Checked the UP-trend eligible names with the strongest signals: COL.AX (Wikipedia attention spike) has no news newer than its August FY26 results; CPU.AX's only fresh item is AustralianSuper trimming its stake from 9.9% to 8.8%, which is mildly bearish, not a buy catalyst; QBE.AX has no news since its 27 Nov reaffirmed guidance. No dated, stock-specific catalyst found for any eligible growth or core name today, and a broad market-wide selloff is not itself a tradeable catalyst. Held STO.AX is 12 days into its 14-day minimum hold, trading above its stop and below target, with no fresh Hormuz/oil development found this week, so it keeps its existing plan unchanged. Holding with no trades this session; growth/core balance unaffected (no active growth positions, STO.AX core only).",
-  "lastUpdated": "2026-12-16T04:11:56Z",
+  "lastRunNotes": "No dated, stock-specific catalyst found for any UP-trend eligible name today. PME.AX's only December news (A$83M Sutter Health deal, 9 Dec) is over a week old and already priced in (stock fell further since). QBE, IAG and TNE have nothing newer than routine dividend/guidance items from November. Held STO.AX is still below both target and stop, with 1 day left on the 14-day minimum hold, so no action there. Holding across the board; growth/core balance in the active sleeve is unchanged (STO.AX core only, no growth positions open).",
+  "lastUpdated": "2026-12-17T00:11:39Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 8.905,
+    "lastPrice": 9.14,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -32,7 +32,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.19
+   "lastPrice": 78.38
   },
   "cashFreed": "2026-10-05"
  },
@@ -695,6 +695,17 @@
    "benchmarkClose": 78.19,
    "growthValue": 0.0,
    "coreValue": 730.21,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-17",
+   "nav": 9984.56,
+   "cash": 3324.06,
+   "positionsValue": 6660.5,
+   "benchmarkNav": 9931.59,
+   "benchmarkClose": 78.38,
+   "growthValue": 0.0,
+   "coreValue": 749.48,
    "daytradeValue": 0.0
   }
  ],
