@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad chip-led rally (SPY +2.3%, AMD +6.9%, NVDA +8.6%, AVGO +5.8%, INTC +6.6%) traced to Micron's $8.5B US memory deal with Apple, Nvidia rebounding off Tuesday's selloff, and still-unconfirmed reports of eased China chip export rules -- no company-specific, confirmed catalyst for any watchlist name. AMD is extremely extended (mom12_1 +154%, rank 1/31) with heavy insider selling ($43.7M); AVGO also saw $250M insider selling after an 18% 5-day run. AAPL has a genuine underlying positive (reduced memory-cost pressure from the Micron deal) but barely moved today (+0.13%), showing no market conviction to trade against. Holding fully in cash; no trades this session.",
-  "lastUpdated": "2026-12-17T15:12:49Z",
+  "lastRunNotes": "Broad SPY +2.76% rally today, but no confirmed, dated, company-specific catalyst found for any UP-trend eligible name (AMZN, META, AVGO, AAPL, V, LLY, COST, PG, KO, DIS). The rumored driver (eased China chip export rules) appears false: confirmed news shows tightened export controls effective Dec 15 with China vowing a response, matching Lesson 1 (don't buy on unconfirmed rumor-stage catalysts). AVGO carries known heavy recent insider selling; AMD/NVDA are trend=DOWN and ineligible anyway. Holding with 0 active positions and no forced trade.",
+  "lastUpdated": "2026-12-17T17:13:47Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 712.65
+   "lastPrice": 715.4
   },
   "cashFreed": "2026-10-05"
  },
@@ -690,11 +690,11 @@
   },
   {
    "date": "2026-12-17",
-   "nav": 6496.1,
+   "nav": 6511.54,
    "cash": 2492.6,
-   "positionsValue": 4003.5,
-   "benchmarkNav": 6579.8,
-   "benchmarkClose": 712.65,
+   "positionsValue": 4018.95,
+   "benchmarkNav": 6605.19,
+   "benchmarkClose": 715.4,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
