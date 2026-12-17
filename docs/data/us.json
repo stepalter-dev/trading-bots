@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad semiconductor-led rally today (NVDA +11.8%, AMD +10.0%, INTC +8.0%, ORCL +7.2%) is being attributed by some outlets to 'improving US-China chip trade sentiment', but the actual news driving it - Commerce Secretary Lutnick's Senate hearing - is adversarial: bipartisan senators grilling him over Nvidia chips allegedly smuggled to China via Singapore, with calls to suspend export licenses, not ease them. This mirrors last session's finding that a rumored China-easing catalyst turned out false, so I'm treating today's narrative the same way. AMD (trend UP, momentum rank 1/31) is tempting but has no confirmed company-specific catalyst beyond sector sympathy, already round-tripped for a loss 3 weeks ago, and sits on heavy insider selling; AVGO/META/AMZN moved on broad tech-rally sympathy with no dated, specific news of their own, and AVGO still carries the previously-flagged $250M insider sale. Holding with 0 active positions; no forced trade.",
-  "lastUpdated": "2026-12-17T19:13:06Z",
+  "lastRunNotes": "Broad chip rally today (NVDA +12%, AMD +10.7%, INTC +8.3%, ORCL +7.3%) coincides with Howard Lutnick's scheduled Dec 17 Senate Banking Committee testimony on Nvidia/China chip exports, but pre-hearing reporting shows it's adversarial (bipartisan senators demanding Nvidia's China/SE Asia export licenses be revoked or suspended, Megaspeed blacklist-delay and Nvidia-CEO conflict-of-interest revelations) -- not an easing catalyst. This matches the exact pattern flagged as false in the prior two sessions. AMD (trend UP, momentum rank 1/31) and AVGO (trend UP) are the only buyable movers, but I found no specific, confirmed AMD or AVGO catalyst beyond this same contested hearing narrative and broad momentum; AVGO also shows $250M of insider selling in the last 30 days. Per standing lessons (growth-bucket edge is weak, 40-55% conviction bucket has had 0% win rate), holding fully in cash in the active sleeve rather than forcing a trade on an unconfirmed catalyst.",
+  "lastUpdated": "2026-12-17T20:11:37Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 716.49
+   "lastPrice": 718.25
   },
   "cashFreed": "2026-10-05"
  },
@@ -690,11 +690,11 @@
   },
   {
    "date": "2026-12-17",
-   "nav": 6517.67,
+   "nav": 6527.56,
    "cash": 2492.6,
-   "positionsValue": 4025.07,
-   "benchmarkNav": 6615.25,
-   "benchmarkClose": 716.49,
+   "positionsValue": 4034.96,
+   "benchmarkNav": 6631.5,
+   "benchmarkClose": 718.25,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
