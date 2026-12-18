@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of any catalyst found. No active positions are held (71% of NAV in cash) so there is nothing to sell and no plans are needed. Today's broad 1.7-9.9% decline across nearly every name at vol_x near 1.0x is market-wide beta tracking BTC's drop, not an asset-specific catalyst (per standing lesson 5). Web search found persistent extreme-fear sentiment and no dated, asset-specific news for any watchlist name. Holding.",
-  "lastUpdated": "2026-12-17T20:11:14Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the hard trend filter blocks every new swing buy regardless of any catalyst. No active positions are held (71% of NAV in cash), so there is nothing to sell and no plans are needed. Web search found no dated, asset-specific catalyst for any watchlist name today; CoinGecko's Fear & Greed reading (undated but recent) still shows Extreme Fear, consistent with the broad market-wide decline rather than a single-asset story (per standing lesson 5). Holding.",
+  "lastUpdated": "2026-12-18T02:11:22Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 45807.27
+   "lastPrice": 44922.9
   },
   "cashFreed": "2026-10-03"
  },
@@ -919,6 +919,17 @@
    "positionsValue": 1493.98,
    "benchmarkNav": 3812.15,
    "benchmarkClose": 45807.27,
+   "growthValue": 0.0,
+   "coreValue": 0.0,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-18",
+   "nav": 5077.67,
+   "cash": 3612.53,
+   "positionsValue": 1465.14,
+   "benchmarkNav": 3738.55,
+   "benchmarkClose": 44922.9,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -2031,6 +2042,10 @@
   {
    "date": "2026-12-17",
    "rank": 56
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 51
   }
  ]
 }
