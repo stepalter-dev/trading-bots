@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked Santos' Hormuz thesis for fresh news: no escalation or de-escalation since the 1 Dec spike, so kept the existing core plan unchanged (position is past the 14-day hold but neither target nor stop is hit). Woolworths' 2.9x Wikipedia attention spike is explained by negative news (two cyber incidents cutting roughly $180m of sales, plus an adverse ACCC court ruling on 'Prices Dropped') and it's DOWN-trend anyway, so not actionable. Opened a growth position in Pro Medicus (PME.AX) on a confirmed, repeated catalyst: its fourth major imaging-software contract win in under two months (A$83m 5-year Sutter Health deal announced 9 Dec, following Beth Israel Lahey and Valley Health wins), which appears to be driving today's continued re-rating from the AI-fear-driven 2026 selloff. Sized moderately (9% of NAV) given the stock already ran hard this week. Growth/core split after the trade is ~54%/46%, within the 35-65% band.",
-  "lastUpdated": "2026-12-18T01:12:37Z",
+  "lastRunNotes": "Checked Santos for fresh Hormuz news: no new escalation or de-escalation since the 1 Dec spike, only a Dec 2 MidOcean/XRG ~A$4.4bn stake disclosure and takeover speculation that's already reflected in the price, so kept the existing core plan unchanged (past the 14-day hold, between target and stop). Pro Medicus is still within its mandatory 14-day hold from today's earlier buy and no new company-specific news surfaced beyond the contract-win catalyst already priced in. Checked Computershare and TechnologyOne (strongest UP-trend momentum names not held) but found only stale results/dividend coverage and a minor AustralianSuper stake trim - nothing that clears the catalyst bar for a new swing buy. Holding with no new trades; active-sleeve growth/core balance stays roughly even (~7.3% vs ~7.6% of NAV).",
+  "lastUpdated": "2026-12-18T03:11:43Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.29,
+    "lastPrice": 9.225,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 243.7,
+    "lastPrice": 241.83,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.67
+   "lastPrice": 78.61
   },
   "cashFreed": "2026-10-05"
  },
@@ -725,13 +725,13 @@
   },
   {
    "date": "2026-12-18",
-   "nav": 10012.15,
+   "nav": 9996.68,
    "cash": 2586.38,
-   "positionsValue": 7425.77,
-   "benchmarkNav": 9968.35,
-   "benchmarkClose": 78.67,
-   "growthValue": 731.1,
-   "coreValue": 761.78,
+   "positionsValue": 7410.3,
+   "benchmarkNav": 9960.75,
+   "benchmarkClose": 78.61,
+   "growthValue": 725.49,
+   "coreValue": 756.45,
    "daytradeValue": 0.0
   }
  ],
