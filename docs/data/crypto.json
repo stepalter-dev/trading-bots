@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of any catalyst, and day-trading is still paused. No active positions are held (fully in cash aside from the BTC anchor), so there is nothing to sell and no held positions need a plan. Web search confirms the broad crypto bear market persists: Fear & Greed has been in 'Extreme Fear' (readings near 5-6) for weeks, BTC is down sharply from its Oct 2025 peak with record ETF outflows, and a small Dec 19 bounce on BoJ/inflation news was not asset-specific - holding.",
-  "lastUpdated": "2026-12-21T14:11:28Z",
+  "lastRunNotes": "Broad risk-off day: BTC -3.63% and every one of the 18 watchlist names down 2-6% with vol_x near 0.7-1.0x, consistent with market-wide beta rather than an asset-specific catalyst (per standing lesson). All 18 names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst, and day-trading is still paused. No active positions are held (fully in cash aside from the BTC anchor), so there is nothing to sell and no held positions need a plan. Holding.",
+  "lastUpdated": "2026-12-21T20:11:29Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 44993.48
+   "lastPrice": 44702.76
   },
   "cashFreed": "2026-10-03"
  },
@@ -958,11 +958,11 @@
   },
   {
    "date": "2026-12-21",
-   "nav": 5079.97,
+   "nav": 5070.49,
    "cash": 3612.53,
-   "positionsValue": 1467.44,
-   "benchmarkNav": 3744.43,
-   "benchmarkClose": 44993.48,
+   "positionsValue": 1457.96,
+   "benchmarkNav": 3720.24,
+   "benchmarkClose": 44702.76,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -2090,7 +2090,7 @@
   },
   {
    "date": "2026-12-21",
-   "rank": 63
+   "rank": 64
   }
  ]
 }
