@@ -1,6 +1,6 @@
 {
  "state": {
-  "cash": 8218.0,
+  "cash": 8073.0,
   "startingCash": 10000.0,
   "holdings": {
    "yc-lyon": {
@@ -126,7 +126,7 @@
     "thesis": "Messaging/infra layer for coordinating fleets of coding agents, already open-source with real GitHub adoption and a public enterprise partnership (Coder) covered by GlobeNewswire. Agent-orchestration infra is a hot, well-funded category and this team already has a distribution channel through Coder.",
     "pRaise12m": 0.45,
     "pAlive12m": 0.85,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-rystic": {
     "id": "yc-rystic",
@@ -151,7 +151,7 @@
     "thesis": "Local, stateful simulators of third-party APIs (Stripe, GitHub, Slack, Kalshi, etc.) for testing and training agents without hitting production services. Narrow but real pain point for every team building agents; named integrations suggest actual usage rather than a toy demo.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-talos-us": {
     "id": "yc-talos-us",
@@ -176,7 +176,7 @@
     "thesis": "Predictive maintenance hardware/software for large power transformers, a capital-intensive but high-value market (grid operators pay dearly to avoid unplanned outages). Hardware/enterprise sales cycles are slower, which tempers near-term funding odds, but the problem is real and durable.",
     "pRaise12m": 0.25,
     "pAlive12m": 0.7,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-veltha": {
     "id": "yc-veltha",
@@ -201,7 +201,7 @@
     "thesis": "AI-native TPA for workers' comp claims, founded by two ex-Palantir engineers with deployment experience at large institutions. Regulated-insurance niche has real budget and the team pedigree suggests it can navigate the compliance-heavy sales cycle.",
     "pRaise12m": 0.4,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-hopper": {
     "id": "yc-hopper",
@@ -226,7 +226,7 @@
     "thesis": "Trains speech models on a customer's own production call data for fast, specialized voice inference. Multiple open senior full-stack/voice-infra roles across job boards suggest real funded hiring and early customer traction.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.7,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-tilion": {
     "id": "yc-tilion",
@@ -251,7 +251,7 @@
     "thesis": "Recompiled Chromium ('Fortress') for undetectable agent browsing, with a shipped PyPI package and MCP server already in beta use. Crowded space (Kernel, Browserbase, Browser Use) keeps odds modest, but agent browser infra is a real and growing need.",
     "pRaise12m": 0.25,
     "pAlive12m": 0.55,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-tire-swing": {
     "id": "yc-tire-swing",
@@ -926,7 +926,7 @@
     "thesis": "Non-kinetic counter-drone system for ports and naval vessels, founded by an MIT PhD and former DARPA maritime-autonomy program lead. Drone threats to maritime infrastructure are a growing, well-funded defense priority, and the founder-market fit is unusually strong for this stage.",
     "pRaise12m": 0.4,
     "pAlive12m": 0.8,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-halmos-labs": {
     "id": "yc-halmos-labs",
@@ -951,7 +951,7 @@
     "thesis": "Automated, maximally-informative biotech R&D platform (simulates experiments before wet-lab work) from Lund, Sweden founders who already secured $500k pre-YC. Picks-and-shovels play on a real bottleneck in experimental biology, though hardware/lab integration cycles are slow.",
     "pRaise12m": 0.35,
     "pAlive12m": 0.75,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-truemile": {
     "id": "yc-truemile",
@@ -976,7 +976,7 @@
     "thesis": "AI dispatch for mid-market trucking fleets, tested on the founders' own fleet with a reported 8-17% revenue-per-mile uplift. Real operational traction, but logistics/dispatch is a crowded YC vertical (FleetWorks, Fleetline, Hemut, Oway) so differentiation risk is high.",
     "pRaise12m": 0.3,
     "pAlive12m": 0.7,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "hn-50526023": {
     "id": "hn-50526023",
@@ -1001,7 +1001,7 @@
     "thesis": "Solo/small-team research project claiming a 60x more efficient audio-to-MIDI model, with strong Show HN reception (308 points, 70 comments) suggesting real technical differentiation versus incumbents like Spotify's Basic Pitch. Pre-company stage and unverified business plan, so a small speculative cheque.",
     "pRaise12m": 0.15,
     "pAlive12m": 0.5,
-    "lastChecked": "2026-11-23"
+    "lastChecked": "2026-12-21"
    },
    "yc-risklytics": {
     "id": "yc-risklytics",
@@ -1327,10 +1327,111 @@
     "pRaise12m": 0.3,
     "pAlive12m": 0.75,
     "lastChecked": "2026-12-14"
+   },
+   "yc-openscaffold": {
+    "id": "yc-openscaffold",
+    "name": "OpenScaffold",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/openscaffold",
+    "website": "https://openscaffold.ai",
+    "oneLiner": "AI Engineer for Enterprises",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/openscaffold.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-12-21",
+    "tranches": [
+     {
+      "amount": 35.0,
+      "valuation": 20000000.0,
+      "date": "2026-12-21"
+     }
+    ],
+    "entryValuation": 20000000.0,
+    "markValuation": 20000000.0,
+    "status": "active",
+    "thesis": "Builds a live model of each enterprise customer from Slack/Linear/Zendesk activity to feed coding agents customer-specific context. Ex-USUL (YC S24) founding team and named early customers per independent coverage. Enterprise AI-deployment tooling is a real wedge even if the team is tiny.",
+    "pRaise12m": 0.3,
+    "pAlive12m": 0.7,
+    "lastChecked": "2026-12-21"
+   },
+   "hn-50893397": {
+    "id": "hn-50893397",
+    "name": "Grad – open-source post-training stack for developers",
+    "source": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50893397",
+    "website": "https://github.com/gradiated/grad",
+    "oneLiner": "",
+    "ycApi": null,
+    "teamSizeAtEntry": null,
+    "investedDate": "2026-12-21",
+    "tranches": [
+     {
+      "amount": 40.0,
+      "valuation": 22000000.0,
+      "date": "2026-12-21"
+     }
+    ],
+    "entryValuation": 22000000.0,
+    "markValuation": 22000000.0,
+    "status": "active",
+    "thesis": "Open-source post-training stack (train/eval/ship task-specific models) that hit 232 points on Show HN with a classic OSS-to-cloud monetization layer (Gradiated Cloud for GPU/hosting). Strong developer pull and a believable path to revenue, similar to other infra-for-AI-devs plays that have raised quickly.",
+    "pRaise12m": 0.4,
+    "pAlive12m": 0.75,
+    "lastChecked": "2026-12-21"
+   },
+   "yc-stasis": {
+    "id": "yc-stasis",
+    "name": "STASIS",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/stasis",
+    "website": "https://www.wearstasis.com/",
+    "oneLiner": "Smart glasses reading the brain via eye movements",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/stasis.json",
+    "teamSizeAtEntry": 2,
+    "investedDate": "2026-12-21",
+    "tranches": [
+     {
+      "amount": 35.0,
+      "valuation": 22000000.0,
+      "date": "2026-12-21"
+     }
+    ],
+    "entryValuation": 22000000.0,
+    "markValuation": 22000000.0,
+    "status": "active",
+    "thesis": "Eye-tracking smart glasses estimating fatigue/cognitive load, with founders carrying relevant Mayo Clinic neurology-AI and IoT-patent backgrounds, UNC research coverage, and real preorders ($99 deposit, March 2027 ship). Consumer hardware is capital-intensive and accuracy claims are unverified, but the traction and team fit are unusually strong for this stage.",
+    "pRaise12m": 0.35,
+    "pAlive12m": 0.6,
+    "lastChecked": "2026-12-21"
+   },
+   "yc-agent-37": {
+    "id": "yc-agent-37",
+    "name": "Agent 37",
+    "source": "YC Fall 2026",
+    "url": "https://www.ycombinator.com/companies/agent-37",
+    "website": "https://www.agent37.com",
+    "oneLiner": "Cheapest cloud computers for AI agents",
+    "ycApi": "https://yc-oss.github.io/api/batches/fall-2026/agent-37.json",
+    "teamSizeAtEntry": 0,
+    "investedDate": "2026-12-21",
+    "tranches": [
+     {
+      "amount": 35.0,
+      "valuation": 18000000.0,
+      "date": "2026-12-21"
+     }
+    ],
+    "entryValuation": 18000000.0,
+    "markValuation": 18000000.0,
+    "status": "active",
+    "thesis": "YC-backed low-cost persistent cloud sandboxes for AI agents, with live published per-minute pricing and a Product Hunt launch. Market is crowded (E2B, Daytona, Modal) which caps upside, but it's a real, shipping product solving a clear cost problem for agent builders.",
+    "pRaise12m": 0.25,
+    "pAlive12m": 0.65,
+    "lastChecked": "2026-12-21"
    }
   },
   "seen": [
    "gh-4lwayz/portwatch-vi",
+   "gh-alesha-pro/llm.asm",
    "gh-amosblomqvist/learnharness",
    "gh-anefzaoui/misterdownloadmanager",
    "gh-anhao/ai-pose-gallery-zh",
@@ -1339,6 +1440,7 @@
    "gh-erkamyaman/rust-anything",
    "gh-ersinkoc/phonebox",
    "gh-eynnzerr/telemetrycleaner",
+   "gh-gary23w/f-ck_data_brokers",
    "gh-gathin23/cleanyourtv",
    "gh-gelenmedya/rustyfiles",
    "gh-google-research/harness2",
@@ -1346,6 +1448,7 @@
    "gh-heydamir/unslop",
    "gh-horizon-rust/horizon",
    "gh-huami1314/gestaltx",
+   "gh-hut-hzf/ung220z-tool",
    "gh-itsnotrexed/leonida",
    "gh-jakeschincariol/day-trader-skill",
    "gh-jakeschincariol/replica-skill",
@@ -1357,6 +1460,7 @@
    "gh-l0ng-ai/openidea",
    "gh-larpcity/larp",
    "gh-lee-xeo/claude-cage",
+   "gh-lewisorton/tailremote",
    "gh-libracoder/kiri",
    "gh-marvisak/victory",
    "gh-mdiri-ai/soduwork",
@@ -1366,8 +1470,10 @@
    "gh-patch-gg/pixelfx",
    "gh-pengchujin/aerial-tv",
    "gh-rddmwmddr/android-ad-cleaner",
+   "gh-rokartur/rscode",
    "gh-routinemiku/apkstart",
    "gh-seedds/nxnative",
+   "gh-skuza-oss/vodka",
    "gh-storytold/craft-anything",
    "gh-storytold/filmcraft",
    "gh-storytold/lightcraft",
@@ -1375,9 +1481,11 @@
    "gh-storytold/photocraft",
    "gh-storytold/wordcraft",
    "gh-tangency-labs/solidcraft",
+   "gh-the-shop/mitnc",
    "gh-tiann/idroid",
    "gh-unclebob/ub-mode",
    "gh-valentderah/totk-pc-recomp",
+   "gh-walidboulanouar/freefall",
    "gh-wangzan101/mika",
    "gh-wheresryan22/anatomy",
    "gh-wrong-nebula/forma",
@@ -1482,6 +1590,14 @@
    "hn-50864434",
    "hn-50865101",
    "hn-50868134",
+   "hn-50893397",
+   "hn-50906026",
+   "hn-50927560",
+   "hn-50939404",
+   "hn-50950997",
+   "hn-50956530",
+   "hn-50972864",
+   "hn-50975131",
    "ph-1203994",
    "ph-1238671",
    "ph-1249438",
@@ -1575,13 +1691,23 @@
    "ph-1343135",
    "ph-1343290",
    "ph-1346980",
+   "ph-1347844",
    "ph-1348986",
+   "ph-1353771",
    "ph-1354535",
+   "ph-1356177",
    "ph-1356393",
+   "ph-1361224",
+   "ph-1361495",
+   "ph-1363173",
+   "ph-1368090",
+   "ph-1372290",
    "yc-0security",
    "yc-acyclic",
    "yc-adalat-ai",
+   "yc-agent-37",
    "yc-agent-relay",
+   "yc-ailit",
    "yc-altair-health",
    "yc-antimattr",
    "yc-anyalpha",
@@ -1593,6 +1719,7 @@
    "yc-aviern",
    "yc-axiomat",
    "yc-axonnic",
+   "yc-biodelivera",
    "yc-biomes",
    "yc-blinka",
    "yc-boat",
@@ -1602,6 +1729,7 @@
    "yc-canos",
    "yc-capveon",
    "yc-cesara",
+   "yc-chempilotai",
    "yc-collar",
    "yc-constor",
    "yc-contourholdings",
@@ -1633,6 +1761,7 @@
    "yc-ignition-benefits",
    "yc-inflection-space-systems",
    "yc-isoquant",
+   "yc-kairos-health",
    "yc-kanopy",
    "yc-keres",
    "yc-lantern-ai",
@@ -1643,6 +1772,7 @@
    "yc-lyon",
    "yc-melty-gg",
    "yc-metalcraft",
+   "yc-micora",
    "yc-munito-ai",
    "yc-native",
    "yc-neomatter",
@@ -1653,6 +1783,7 @@
    "yc-open-actuation",
    "yc-openhack",
    "yc-openlake-technologies",
+   "yc-openscaffold",
    "yc-openseo",
    "yc-orca-aerospace",
    "yc-organizely",
@@ -1672,7 +1803,9 @@
    "yc-ravenphone",
    "yc-reason-machines",
    "yc-reconero",
+   "yc-redoubt-insurance",
    "yc-reific",
+   "yc-resin-technologies",
    "yc-rhem-labs",
    "yc-rightnow",
    "yc-risklytics",
@@ -1680,6 +1813,7 @@
    "yc-rook-space",
    "yc-rote",
    "yc-routerplus",
+   "yc-ryhla",
    "yc-rystic",
    "yc-saccade",
    "yc-sentient-os",
@@ -1690,6 +1824,7 @@
    "yc-sintropix",
    "yc-sona8",
    "yc-spacesheep",
+   "yc-stasis",
    "yc-streamline-systems",
    "yc-super-powers-mobility-spm",
    "yc-superradiant",
@@ -1717,14 +1852,15 @@
    "yc-veltha",
    "yc-vexo",
    "yc-vibe-robotics",
+   "yc-viraj-aero",
    "yc-vorelios",
    "yc-vouchwealth",
    "yc-voyager",
    "yc-vyra",
    "yc-xulux"
   ],
-  "lastUpdated": "2026-12-14T00:13:07Z",
-  "lastRunNotes": "Checked the 10 holdings due for a news check (Simantic, Covera, Reconero, Constor, Canos, Altair Health, Lyon, herdr, Forward, Whiteboard) via web search; found only stale/pre-investment funding chatter and some name collisions with unrelated companies (e.g. Corvera vs Covera, Altira vs Altair Health), nothing meeting the bar for a verified raise/shutdown/acquisition in the last 60 days, so no updates this week. From the 36 new candidates, backed four with the clearest traction signals: Sutrix (real ARR in a healthcare-data niche), Papaya and Aucert (two YC agent-infra/agent-QA plays with shipping products in hot categories), and Gradon (AEC vertical AI with concrete tool integrations). Skipped the fast-growing GitHub repos (sculta, idroid, larp, etc.) despite high star counts — days-old repos with 8k–23k stars read as possible inorganic growth and lack any visible company/funding structure to price a cheque against."
+  "lastUpdated": "2026-12-21T00:12:37Z",
+  "lastRunNotes": "Checked the 10 holdings due for review (Agent Relay, Rystic, Talos, Veltha, Hopper, Tilion, Caladh, Halmos Labs, TrueMile, kobi.music/audio-to-MIDI); all searches turned up only noisy aggregator pages, conflicting figures, or unrelated same-named companies, with nothing rising to a verified raise/acquisition/shutdown with real evidence, so no marks changed. From this week's 36 candidates, backed four with real traction signals: OpenScaffold (enterprise deployment-context agent, ex-USUL founders, named customers per Fondo), Gradiated/Grad (strong Show HN reception for an OSS post-training stack with a clear cloud monetization path), STASIS (eye-tracking smart glasses with domain-credentialed founders and real preorders/academic coverage), and Agent37 (YC-backed cheap agent-sandbox hosting with live pricing and PH launch). Skipped Fish Audio (already raised ~$52M seed, too rich for this cheque size), Redoubt Insurance (team of 1, thin verification) and the trending GitHub repos (joke/novelty projects, one of them a credential-extraction tool, not real investable companies)."
  },
  "nav_history": [
   {
@@ -1810,6 +1946,13 @@
    "cash": 8218.0,
    "holdingsValue": 1782.0,
    "deployed": 1782.0
+  },
+  {
+   "date": "2026-12-21",
+   "nav": 10000.0,
+   "cash": 8073.0,
+   "holdingsValue": 1927.0,
+   "deployed": 1927.0
   }
  ],
  "deals": [
@@ -2501,6 +2644,58 @@
    "pAlive12m": 0.75,
    "thesis": "AI for architecture/engineering/construction firms that plugs directly into incumbent tools (Civil 3D, Revit, ETABS, Bluebeam) rather than replacing them — a lower-friction wedge into a notoriously slow-moving vertical. Early stage with a 3-person team, but the integration-first approach is a sensible go-to-market.",
    "url": "https://www.ycombinator.com/companies/gradon"
+  },
+  {
+   "type": "invest",
+   "id": "yc-openscaffold",
+   "name": "OpenScaffold",
+   "source": "YC Fall 2026",
+   "date": "2026-12-21T00:12:37Z",
+   "amount": 35.0,
+   "valuation": 20000000.0,
+   "pRaise12m": 0.3,
+   "pAlive12m": 0.7,
+   "thesis": "Builds a live model of each enterprise customer from Slack/Linear/Zendesk activity to feed coding agents customer-specific context. Ex-USUL (YC S24) founding team and named early customers per independent coverage. Enterprise AI-deployment tooling is a real wedge even if the team is tiny.",
+   "url": "https://www.ycombinator.com/companies/openscaffold"
+  },
+  {
+   "type": "invest",
+   "id": "hn-50893397",
+   "name": "Grad – open-source post-training stack for developers",
+   "source": "Show HN",
+   "date": "2026-12-21T00:12:37Z",
+   "amount": 40.0,
+   "valuation": 22000000.0,
+   "pRaise12m": 0.4,
+   "pAlive12m": 0.75,
+   "thesis": "Open-source post-training stack (train/eval/ship task-specific models) that hit 232 points on Show HN with a classic OSS-to-cloud monetization layer (Gradiated Cloud for GPU/hosting). Strong developer pull and a believable path to revenue, similar to other infra-for-AI-devs plays that have raised quickly.",
+   "url": "https://news.ycombinator.com/item?id=50893397"
+  },
+  {
+   "type": "invest",
+   "id": "yc-stasis",
+   "name": "STASIS",
+   "source": "YC Fall 2026",
+   "date": "2026-12-21T00:12:37Z",
+   "amount": 35.0,
+   "valuation": 22000000.0,
+   "pRaise12m": 0.35,
+   "pAlive12m": 0.6,
+   "thesis": "Eye-tracking smart glasses estimating fatigue/cognitive load, with founders carrying relevant Mayo Clinic neurology-AI and IoT-patent backgrounds, UNC research coverage, and real preorders ($99 deposit, March 2027 ship). Consumer hardware is capital-intensive and accuracy claims are unverified, but the traction and team fit are unusually strong for this stage.",
+   "url": "https://www.ycombinator.com/companies/stasis"
+  },
+  {
+   "type": "invest",
+   "id": "yc-agent-37",
+   "name": "Agent 37",
+   "source": "YC Fall 2026",
+   "date": "2026-12-21T00:12:37Z",
+   "amount": 35.0,
+   "valuation": 18000000.0,
+   "pRaise12m": 0.25,
+   "pAlive12m": 0.65,
+   "thesis": "YC-backed low-cost persistent cloud sandboxes for AI agents, with live published per-minute pricing and a Product Hunt launch. Market is crowded (E2B, Daytona, Modal) which caps upside, but it's a real, shipping product solving a clear cost problem for agent builders.",
+   "url": "https://www.ycombinator.com/companies/agent-37"
   }
  ],
  "forecasts": [
@@ -3350,6 +3545,70 @@
    "prob": 0.75,
    "made": "2026-12-14",
    "due": "2027-12-14",
+   "outcome": null
+  },
+  {
+   "id": "yc-openscaffold",
+   "event": "raise_12m",
+   "prob": 0.3,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "yc-openscaffold",
+   "event": "alive_12m",
+   "prob": 0.7,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "hn-50893397",
+   "event": "raise_12m",
+   "prob": 0.4,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "hn-50893397",
+   "event": "alive_12m",
+   "prob": 0.75,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "yc-stasis",
+   "event": "raise_12m",
+   "prob": 0.35,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "yc-stasis",
+   "event": "alive_12m",
+   "prob": 0.6,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "yc-agent-37",
+   "event": "raise_12m",
+   "prob": 0.25,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
+   "outcome": null
+  },
+  {
+   "id": "yc-agent-37",
+   "event": "alive_12m",
+   "prob": 0.65,
+   "made": "2026-12-21",
+   "due": "2027-12-21",
    "outcome": null
   }
  ]
