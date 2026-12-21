@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No new catalysts found: Santos's Hormuz risk premium is unchanged since early December with no fresh escalation or de-escalation, so its core plan stands. Pro Medicus remains in its mandatory 14-day hold (11 days left) with no news beyond the already-priced Sutter Health deal. Checked QBE (guidance reaffirmed Nov 27, routine leadership changes, no fresh trigger), Computershare (only a minor AustralianSuper stake trim, no price-sensitive news) and other UP-trend momentum names; nothing rose to the bar of a specific, real catalyst. Active sleeve stays at ~15.4% of NAV (one core, one growth), holding this session.",
-  "lastUpdated": "2026-12-21T00:11:41Z",
+  "lastRunNotes": "No new trades. Santos's Hormuz oil risk premium thesis is unchanged - recent coverage shows the strait has seen repeated reopen/close cycles with no confirmed fresh escalation or de-escalation since early December, so the core STO plan stands even though it's now past minimum hold. Pro Medicus remains in its mandatory 14-day hold (target 14.6% away, not reached) with no new contract news since October. Checked Wikipedia-attention spikes on RIO.AX (positive Franco-Nevada silver stream deal, guidance held) and WOW.AX (negative - major December cyberattack cutting ~A$180m sales, online shopping suspended into 2027) but both are DOWN-trend so not buyable regardless. TechnologyOne and Woodside momentum names had no fresh catalyst since their already-priced November/early-December releases. Active sleeve stays at one core (STO) + one growth (PME), ~15.6% of NAV; growth/core split within band.",
+  "lastUpdated": "2026-12-21T01:12:02Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.305,
+    "lastPrice": 9.355,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 267.35,
+    "lastPrice": 272.38,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.43
+   "lastPrice": 79.33
   },
   "cashFreed": "2026-10-05"
  },
@@ -736,13 +736,13 @@
   },
   {
    "date": "2026-12-21",
-   "nav": 10141.64,
+   "nav": 10153.29,
    "cash": 2586.38,
-   "positionsValue": 7555.26,
-   "benchmarkNav": 10064.65,
-   "benchmarkClose": 79.43,
-   "growthValue": 802.05,
-   "coreValue": 763.01,
+   "positionsValue": 7566.91,
+   "benchmarkNav": 10051.98,
+   "benchmarkClose": 79.33,
+   "growthValue": 817.14,
+   "coreValue": 767.11,
    "daytradeValue": 0.0
   }
  ],
