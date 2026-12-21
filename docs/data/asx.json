@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked Santos for Hormuz developments: tanker-risk premium is still fluctuating (Brent dipped 3 Dec on signs of recovering supply) with no clear escalation or de-escalation since the original spike, so the existing core plan stands unchanged. Pro Medicus remains in its mandatory 14-day hold with no new company news beyond the already-priced Sutter Health deal. Scanned QBE, Suncorp and Origin (strongest UP-trend momentum names not held) but found only routine reaffirmations/buyback notices, not fresh catalysts, so no new swing buys. Active sleeve stays at ~15% of NAV across one core and one growth position (both within mandate); holding is the right call this session.",
-  "lastUpdated": "2026-12-18T04:11:25Z",
+  "lastRunNotes": "No new catalysts found: Santos's Hormuz risk premium is unchanged since early December with no fresh escalation or de-escalation, so its core plan stands. Pro Medicus remains in its mandatory 14-day hold (11 days left) with no news beyond the already-priced Sutter Health deal. Checked QBE (guidance reaffirmed Nov 27, routine leadership changes, no fresh trigger), Computershare (only a minor AustralianSuper stake trim, no price-sensitive news) and other UP-trend momentum names; nothing rose to the bar of a specific, real catalyst. Active sleeve stays at ~15.4% of NAV (one core, one growth), holding this session.",
+  "lastUpdated": "2026-12-21T00:11:41Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.245,
+    "lastPrice": 9.305,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 243.02,
+    "lastPrice": 267.35,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 78.64
+   "lastPrice": 79.43
   },
   "cashFreed": "2026-10-05"
  },
@@ -732,6 +732,17 @@
    "benchmarkClose": 78.64,
    "growthValue": 729.06,
    "coreValue": 758.09,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-21",
+   "nav": 10141.64,
+   "cash": 2586.38,
+   "positionsValue": 7555.26,
+   "benchmarkNav": 10064.65,
+   "benchmarkClose": 79.43,
+   "growthValue": 802.05,
+   "coreValue": 763.01,
    "daytradeValue": 0.0
   }
  ],
