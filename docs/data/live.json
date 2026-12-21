@@ -2,7 +2,7 @@
  "markets": {
   "us": {
    "prices": {
-    "SPY": 727.39
+    "SPY": 730.28
    },
    "benchmark": "SPY"
   },
@@ -16,10 +16,10 @@
   },
   "crypto": {
    "prices": {
-    "BTC-USD": 45530.66
+    "BTC-USD": 44800.86
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-12-21T08:52:25Z"
+ "updatedAt": "2026-12-21T18:37:48Z"
 }
