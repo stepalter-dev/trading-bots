@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Holding, no trades. Checked PME.AX's big move (Northwell Health A$185m 10-yr deal on 17 Dec, on top of Sutter Health A$83m) - the contract-win thesis is intact and it's still in its mandatory 14-day hold (11 days left), so no action needed. Checked STO.AX/Hormuz coverage - sources conflict on whether the strait risk premium has eased, with no clear fresh escalation or de-escalation this week, so the core oil thesis stands even though the position is now past minimum hold. Checked CPU.AX and TNE.AX (strong momentum, UP trend) for a catalyst behind today's broad market move (STW +0.90%) - found only stale FY26 results/dividend news already priced in, no fresh trigger, so no new buy. Growth/core split unchanged at roughly even weighting within the active sleeve; no held positions lack a plan.",
-  "lastUpdated": "2026-12-21T03:12:21Z",
+  "lastRunNotes": "No fresh, specific catalyst found to justify a trade. STO.AX's Hormuz risk premium is unchanged since last session (no new escalation/de-escalation); PME.AX has no new contract news beyond the known Sutter/Northwell wins and remains in mandatory hold. RIO.AX (Franco-Nevada streaming deal) and WOW.AX (cyberattack sales hit) both explain their Wikipedia attention spikes with real news, but both are in DOWN trend so no buy is possible regardless. CPU.AX's momentum lacks a dated catalyst (just a shareholder trimming its stake), and WDS.AX's one real catalyst (North West Shelf court win) is ~10 days old and likely already priced in. Holding; growth/core split stays within the 35-65% band (~52%/48% of the active sleeve).",
+  "lastUpdated": "2026-12-21T04:12:21Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.335,
+    "lastPrice": 9.36,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 275.39,
+    "lastPrice": 278.71,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.48
+   "lastPrice": 79.44
   },
   "cashFreed": "2026-10-05"
  },
@@ -736,13 +736,13 @@
   },
   {
    "date": "2026-12-21",
-   "nav": 10171.99,
+   "nav": 10180.98,
    "cash": 2586.38,
-   "positionsValue": 7585.62,
-   "benchmarkNav": 10070.99,
-   "benchmarkClose": 79.48,
-   "growthValue": 826.17,
-   "coreValue": 765.47,
+   "positionsValue": 7594.61,
+   "benchmarkNav": 10065.92,
+   "benchmarkClose": 79.44,
+   "growthValue": 836.13,
+   "coreValue": 767.52,
    "daytradeValue": 0.0
   }
  ],
