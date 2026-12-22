@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No new, decisive catalyst found: the Hormuz oil risk premium behind STO.AX is muted/sluggish and Goldman now sees it as roughly priced out, but there's no clean de-escalation event this week (a Dec 16 rally even gave STO a +2% day), so it doesn't clear the bar to sell early versus the existing 2-3 week reassess horizon. PME.AX added a 5th contract win (Northwell Health, A$185m) but remains in mandatory hold regardless. No UP-trend watchlist name turned up a fresh, specific, dated catalyst (WDS's court win and RIO/WOW's Wikipedia spikes are all stale, priced-in, or non-tradeable DOWN-trend names), so holding both positions unchanged. Growth/core split stays balanced (~52%/48% of active sleeve).",
-  "lastUpdated": "2026-12-22T00:12:26Z",
+  "lastRunNotes": "No new, decisive catalyst found. STO.AX: the Hormuz oil risk premium remains muted with no clean de-escalation event this week (search results are stale, pre-December), so it doesn't clear the bar to sell early vs. the existing 2-3 week reassess horizon. PME.AX added no new contract news beyond the already-known Northwell Health deal and remains in mandatory hold (day 4 of 14) regardless. Checked other high-momentum UP-trend names (WDS.AX, QBE.AX, CPU.AX) but found only stale or routine news already priced in, not a fresh dated catalyst. Holding with no trades; growth/core balance unchanged at roughly even split within the active sleeve.",
+  "lastUpdated": "2026-12-22T01:11:48Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.47,
+    "lastPrice": 9.41,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 280.335,
+    "lastPrice": 280.35,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.85
+   "lastPrice": 79.77
   },
   "cashFreed": "2026-10-05"
  },
@@ -747,13 +747,13 @@
   },
   {
    "date": "2026-12-22",
-   "nav": 10225.8,
+   "nav": 10214.89,
    "cash": 2586.38,
-   "positionsValue": 7639.42,
-   "benchmarkNav": 10117.87,
-   "benchmarkClose": 79.85,
-   "growthValue": 841.0,
-   "coreValue": 776.54,
+   "positionsValue": 7628.52,
+   "benchmarkNav": 10107.73,
+   "benchmarkClose": 79.77,
+   "growthValue": 841.05,
+   "coreValue": 771.62,
    "daytradeValue": 0.0
   }
  ],
