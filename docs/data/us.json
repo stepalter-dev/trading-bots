@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Fully in cash with no active positions; today's session is a continuation of the broad AI-capex-bubble unwind that's been running since Sept/Oct 2026, with AMD -6.3%, NVDA -4.2%, AVGO -3.1%, INTC -4.5% all red again but no fresh, specific, confirmed catalyst for any single name (AMD/AVGO insider sales are the usual large pre-scheduled 10b5-1 type, not a buy signal). NVDA/INTC/AVGO-adjacent down names are DOWN-trend and ineligible anyway; AMD and AVGO are UP-trend but per standing lessons growth swings need a real catalyst, not just a price drop plus high momentum rank, and this fund's growth bucket has a 17% win rate historically. No core name screens as having a genuine catalyst either (today's defensive names are mostly flat/slightly green on a down day, nothing unusual). Holding: growth 0% / core 0% of active sleeve, no trades, no plan changes needed since there are no open positions.",
-  "lastUpdated": "2026-12-22T19:11:53Z",
+  "lastRunNotes": "Reviewed today's biggest movers (AMD -6.9%, NVDA -4.5%, AVGO -3.0%, INTC -4.6%, ORCL -3.2%) and energy strength (XLE/XOM up on momentum); web search found no fresh, confirmed, name-specific catalyst for any of them today, just a continuation of the same generic AI-capex-bubble unwind already flagged in prior sessions, plus AMD/AVGO insider sales that are the usual pre-scheduled 10b5-1 type, not a signal. No held positions and no held-position plans are needed. Holding this session, consistent with the standing lesson that growth swings need a specific confirmed catalyst rather than just a price drop and high momentum rank.",
+  "lastUpdated": "2026-12-22T20:11:46Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 727.67
+   "lastPrice": 727.065
   },
   "cashFreed": "2026-10-05"
  },
@@ -723,11 +723,11 @@
   },
   {
    "date": "2026-12-22",
-   "nav": 6580.47,
+   "nav": 6577.08,
    "cash": 2492.6,
-   "positionsValue": 4087.88,
-   "benchmarkNav": 6718.48,
-   "benchmarkClose": 727.67,
+   "positionsValue": 4084.48,
+   "benchmarkNav": 6712.89,
+   "benchmarkClose": 727.065,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
