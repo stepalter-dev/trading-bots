@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Broad tech/AI selloff continuing today (AMD -7.3%, INTC -6.0%, NVDA -4.9%, AVGO -4.1%, most growth names red) against a backdrop of persistent AI-capex-bubble worry that has been building since Sept/Oct 2026 with no single fresh catalyst found today for AMD, AVGO, NVDA or INTC specifically - this looks like continued unwind/profit-taking in an already-volatile sector rather than a new confirmed event. NVDA and INTC are DOWN-trend and ineligible for new buys anyway; AMD and AVGO are UP-trend but per standing lessons (growth swings need a specific confirmed catalyst, not just a price drop) there's nothing concrete enough to justify a dip-buy. Portfolio is fully in cash (0 active positions) so there is nothing to hold or exit either. Holding with no trades this session.",
-  "lastUpdated": "2026-12-22T17:12:24Z",
+  "lastRunNotes": "Fully in cash with no active positions; today's session is a continuation of the broad AI-capex-bubble unwind that's been running since Sept/Oct 2026, with AMD -6.3%, NVDA -4.2%, AVGO -3.1%, INTC -4.5% all red again but no fresh, specific, confirmed catalyst for any single name (AMD/AVGO insider sales are the usual large pre-scheduled 10b5-1 type, not a buy signal). NVDA/INTC/AVGO-adjacent down names are DOWN-trend and ineligible anyway; AMD and AVGO are UP-trend but per standing lessons growth swings need a real catalyst, not just a price drop plus high momentum rank, and this fund's growth bucket has a 17% win rate historically. No core name screens as having a genuine catalyst either (today's defensive names are mostly flat/slightly green on a down day, nothing unusual). Holding: growth 0% / core 0% of active sleeve, no trades, no plan changes needed since there are no open positions.",
+  "lastUpdated": "2026-12-22T19:11:53Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 725.54
+   "lastPrice": 727.67
   },
   "cashFreed": "2026-10-05"
  },
@@ -723,11 +723,11 @@
   },
   {
    "date": "2026-12-22",
-   "nav": 6568.51,
+   "nav": 6580.47,
    "cash": 2492.6,
-   "positionsValue": 4075.91,
-   "benchmarkNav": 6698.81,
-   "benchmarkClose": 725.54,
+   "positionsValue": 4087.88,
+   "benchmarkNav": 6718.48,
+   "benchmarkClose": 727.67,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
