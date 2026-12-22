@@ -3,8 +3,8 @@
   "cash": 2492.596048731581,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Checked the session's big movers (AMD -8.0%, AVGO -5.2%, NVDA -4.2%, INTC -6.0%) via news search. AMD's drop looks like an unwind of its unexplained Dec 15-18 rally (the insider sales were routine pre-arranged 10b5-1 sales, not a catalyst, and timing was coincidental). AVGO's drop looks like giving back its Dec 9-12 earnings-beat pop; no new Broadcom-specific negative news found. NVDA and INTC are DOWN-trend and ineligible for new buys anyway. No fresh, confirmed catalyst (vs. just a price reversal) surfaced on either AMD or AVGO to justify a contrarian dip-buy, so per standing lessons (require a specific confirmed catalyst; growth-bucket momentum-only setups have underperformed) I'm holding cash. Fully in cash with no open positions, so growth/core balance is 0%/0%; no plans or reviews needed this session.",
-  "lastUpdated": "2026-12-22T15:12:22Z",
+  "lastRunNotes": "Broad tech/AI selloff continuing today (AMD -7.3%, INTC -6.0%, NVDA -4.9%, AVGO -4.1%, most growth names red) against a backdrop of persistent AI-capex-bubble worry that has been building since Sept/Oct 2026 with no single fresh catalyst found today for AMD, AVGO, NVDA or INTC specifically - this looks like continued unwind/profit-taking in an already-volatile sector rather than a new confirmed event. NVDA and INTC are DOWN-trend and ineligible for new buys anyway; AMD and AVGO are UP-trend but per standing lessons (growth swings need a specific confirmed catalyst, not just a price drop) there's nothing concrete enough to justify a dip-buy. Portfolio is fully in cash (0 active positions) so there is nothing to hold or exit either. Holding with no trades this session.",
+  "lastUpdated": "2026-12-22T17:12:24Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "SPY",
    "shares": 5.617764,
    "avgCost": 768.0367442656811,
-   "lastPrice": 726.26
+   "lastPrice": 725.54
   },
   "cashFreed": "2026-10-05"
  },
@@ -723,11 +723,11 @@
   },
   {
    "date": "2026-12-22",
-   "nav": 6572.55,
+   "nav": 6568.51,
    "cash": 2492.6,
-   "positionsValue": 4079.96,
-   "benchmarkNav": 6705.46,
-   "benchmarkClose": 726.26,
+   "positionsValue": 4075.91,
+   "benchmarkNav": 6698.81,
+   "benchmarkClose": 725.54,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
