@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "No fresh, decisive catalyst found. STO.AX: Hormuz/oil risk-premium news is still the same Dec 1 mine-strike story with no confirmed de-escalation or further escalation since last session, so it stays within its original 2-3 week reassess horizon (held 18 days, -2.6%, plan intact). PME.AX: Northwell Health ($185m, 17 Dec) is a known deal already reflected in the price and still in mandatory hold (4/14 days); no change to its target/stop. RIO.AX's Wikipedia attention spike traces to its Dec 14 investor update/portfolio deals (Kennecott silver stream, Borates sale, Los Azules), already-known news, and RIO is trend-DOWN so not tradeable anyway. CPU.AX, QBE.AX and other UP-trend momentum names showed only routine filings/shareholder notices, no specific catalyst clearing the bar. Growth/core balance unchanged (PME growth vs STO core, both within band); holding both positions, no trades this session.",
-  "lastUpdated": "2026-12-22T04:11:37Z",
+  "lastRunNotes": "No fresh, specific catalyst today despite the broad 2.22% ASX rally - that move looks market-wide (Middle East de-escalation hope), not name-specific, so it doesn't justify a swing buy. STO.AX: Hormuz/oil risk-premium story is unchanged since last session, no confirmed de-escalation or escalation; now past minimum hold but thesis/plan intact, holding. PME.AX: still in mandatory hold (day 5/14); the only December news found (AHN contract renewal, Dec 1) predates and is already reflected in the recent run-up to 268.16, no new trigger. Growth/core split stays as-is (no trades) and both held positions already carry plans, so no plan updates needed.",
+  "lastUpdated": "2026-12-23T00:11:20Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.435,
+    "lastPrice": 9.6,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 275.19,
+    "lastPrice": 267.54,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 79.64
+   "lastPrice": 80.55
   },
   "cashFreed": "2026-10-05"
  },
@@ -754,6 +754,17 @@
    "benchmarkClose": 79.64,
    "growthValue": 825.57,
    "coreValue": 773.67,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-23",
+   "nav": 10250.87,
+   "cash": 2586.38,
+   "positionsValue": 7664.49,
+   "benchmarkNav": 10206.57,
+   "benchmarkClose": 80.55,
+   "growthValue": 802.62,
+   "coreValue": 787.2,
    "daytradeValue": 0.0
   }
  ],
