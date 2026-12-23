@@ -20,3 +20,11 @@ def test_review_market_verdicts(monkeypatch):
     r = review.review_market("us", {"date": "2026-09-25", "nav": 100, "benchmarkNav": 100})
     assert r["verdict"] == "PASS" and r["return"] == 10.0 and r["benchmark"] == 5.0
     assert r["drawdown"] == -3.0 and r["benchmarkDrawdown"] == -8.0 and r["trades"] == 1 and r["costs"] == 1.1
+
+
+def test_review_after_a_clean_slate_uses_its_own_start(monkeypatch):
+    hist = [{"date": "2026-12-28", "nav": 6600, "benchmarkNav": 6600}, {"date": "2027-03-24", "nav": 7260, "benchmarkNav": 6930}]
+    state = {"positions": {}, "freshStart": "2026-12-28", "startingCash": 6600.0}
+    monkeypatch.setattr(review.store, "load", lambda k: {"nav_history": hist, "trades": [], "state": state})
+    r = review.review_market("us", {"date": "2026-09-24", "nav": 7246, "benchmarkNav": 7084})
+    assert r["from"] == "2026-12-28" and r["return"] == 10.0 and r["benchmark"] == 5.0 and r["verdict"] == "PASS"

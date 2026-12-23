@@ -14,7 +14,7 @@ import json
 import os
 import sys
 
-from . import brain, core, engine, learning, signals, strength, vc
+from . import brain, core, engine, learning, signals, store, strength, vc
 from .markets import MARKETS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -36,6 +36,8 @@ def push_data(key):
         return r.returncode, (r.stdout + r.stderr).strip()
 
     git("add", rel)
+    if os.path.exists(store.archive_path(key)):
+        git("add", f"docs/data/archive/{os.path.basename(store.archive_path(key))}")
     if git("diff", "--cached", "--quiet")[0] == 0:
         print("no data change to push")
         return True

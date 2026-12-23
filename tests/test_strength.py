@@ -43,9 +43,9 @@ def test_nothing_changes_before_the_review(tmp_path):
         assert strength.configure(MARKETS["us"], str(tmp_path / "junk.json")) is MARKETS["us"]
 
 
-def test_a_failed_slice_moves_to_80_percent_index(tmp_path):
+def test_every_slice_starts_even_whatever_the_old_result(tmp_path):
     us, asx, c = on(tmp_path, "us"), on(tmp_path, "asx"), on(tmp_path, "crypto")
-    assert (us["anchor_normal"], us["active_max"]) == (0.80, 0.15)
+    assert (us["anchor_normal"], us["active_max"]) == (0.60, 0.35)  # the old rules failed; that does not count
     assert (asx["anchor_normal"], asx["active_max"]) == (0.60, 0.35)
     assert c["active_max"] == 0.0 and engine.anchor_target(c, Q(1, up=False)) == 0.30 and engine.anchor_target(c, Q(1)) == 0.60
     assert "strength" not in MARKETS["us"]
@@ -165,3 +165,42 @@ def test_briefing_shows_picks_without_saving_them(tmp_path):
     s, px = fresh(), market("us", ["AAPL", "MSFT"])
     text = strength.briefing(s, on(tmp_path, "us"), px, 10000, datetime(2026, 12, 29, 15, tzinfo=timezone.utc))
     assert "WAITING TO BE BOUGHT: AAPL, MSFT" in text and "strength" not in s
+
+
+def old_data():
+    return {"state": {"cash": 100.0, "startingCash": 7025.0, "positions": {"AMD": {"shares": 9, "avgCost": 500, "lastPrice": 400, "bucket": "growth"}}, "cashFreed": "x",
+                      "lastRunNotes": "old", "lastUpdated": "2026-12-24T20:00:00Z"},
+            "nav_history": [{"date": "2026-12-24", "nav": 6500, "benchmarkNav": 6700, "benchmarkClose": 700}], "trades": [{"id": 1}], "journal": [{"id": 1}],
+            "lessons": ["old"], "coinbaseRank": [{"date": "2026-12-23", "rank": 75}]}
+
+
+def test_clean_slate_happens_once_and_keeps_the_old_records(tmp_path):
+    cfg, data, px = on(tmp_path, "us"), old_data(), market("us", ["AAPL"])
+    before = copy.deepcopy(data)
+    assert strength.fresh_start(data, cfg, px, "2026-12-28", 0.66) == before
+    assert data["state"]["cash"] == data["state"]["startingCash"] == 6600.0 and data["state"]["positions"] == {}
+    assert data["trades"] == data["journal"] == data["lessons"] == data["nav_history"] == [] and data["coinbaseRank"]
+    data["state"]["cash"] = 5.0
+    assert strength.fresh_start(data, cfg, px, "2027-01-04", 0.66) is None and data["state"]["cash"] == 5.0
+    aud = old_data()
+    strength.fresh_start(aud, on(tmp_path, "asx"), market("asx"), "2026-12-29", 0.66)
+    assert aud["state"]["cash"] == 10000.0
+
+
+def test_no_clean_slate_on_a_broken_feed(tmp_path):
+    cfg, data = on(tmp_path, "us"), old_data()
+    assert strength.fresh_start(data, cfg, {}, "2026-12-28", 0.66) is None and data == old_data()
+    assert strength.fresh_start(data, cfg, {"SPY": Q(700)}, "2026-12-28", 0.66) is None and data == old_data()
+
+
+def test_opening_exchange_rate_falls_back_when_odd():
+    assert strength.start_rate({"ok": True, "price": 0.66}, 0.7025) == 0.66
+    for bad in (None, {"ok": False}, {"ok": True, "price": 66}, {"ok": True, "price": 0}):
+        assert strength.start_rate(bad, 0.7025) == 0.7025
+
+
+def test_archive_is_written_once(tmp_path, monkeypatch):
+    monkeypatch.setattr(store, "DATA_DIR", str(tmp_path))
+    store.save_archive("us", {"a": 1})
+    store.save_archive("us", {"a": 2})
+    assert json.load(open(store.archive_path("us"), encoding="utf-8")) == {"a": 1}

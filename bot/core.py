@@ -43,12 +43,19 @@ def begin(key, force=False, now_utc=None):
         if not qt or now_utc.timestamp() - qt > 45 * 60:
             raise Skip("benchmark quote is stale - market closed or holiday")
 
+    feed_failed = len(failed) / len(prices) > 0.5
+    archive = None
+    if cfg.get("strength") and not feed_failed and not state.get("freshStart"):
+        rate = strength.start_rate(pricing.fetch_one("AUDUSD=X") if cfg["currency"] == "$" else None, store.load("fund")["startAudUsd"])
+        archive = strength.fresh_start(data, cfg, prices, now_local.strftime("%Y-%m-%d"), rate)
+
     return {
+        "archive": archive,  # the old rules' records, saved once when the new rules take over
         "cfg": cfg,
         "data": data,
         "prices": prices,
         "failed": failed,
-        "feed_failed": len(failed) / len(prices) > 0.5,
+        "feed_failed": feed_failed,
         "bench": bench,
         "now_utc": now_utc,
         "now_local": now_local,
@@ -145,6 +152,8 @@ def finish(s, decision, dry=False):
     if dry:
         return summary + "\n--dry: not saved, not posted"
 
+    if s.get("archive"):
+        store.save_archive(cfg["key"], s["archive"])
     store.save(cfg["key"], data)
     # Discord only when something happened: a trade (incl. stops and index rebalances) or a data-feed alert.
     # Quiet holds are still saved and shown on the dashboard.

@@ -1008,9 +1008,9 @@
 
   // The rules that start once the 25 Dec 2026 review is saved (bot/strength.py)
   function strengthRules(market) {
-    return "<strong>Rules:</strong> A$10,000 slice of the A$40,000 paper fund, fake money only · " + (market === "crypto"
+    return "<strong>Rules:</strong> A$10,000 slice of the A$40,000 paper fund, fake money only · fresh start on " + escH(portfolioState.freshStart) + " · " + (market === "crypto"
       ? "holds only Bitcoin and cash: 60% Bitcoin while it is above its 200-day average, 30% while it is below"
-      : "most of the slice sits in the market index and is rebalanced automatically (60%, or 80% if the slice failed both tests in its last review) · the rest goes to the 5 strongest rising shares, checked once a month · news can only hold a share back, never choose one · emergency stop 25% below the buy price · no leverage, options or shorting");
+      : "most of the slice sits in the market index and is rebalanced automatically (60%) · the rest goes to the 5 strongest rising shares, checked once a month · news can only hold a share back, never choose one · emergency stop 25% below the buy price · no leverage, options or shorting");
   }
 
   function planHtml(p) {
@@ -1470,6 +1470,8 @@
 
   async function loadSpecial() {
     try { const r = await fetch("data/fund.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) fundCfg = await r.json(); } catch (e) {}
+    // the text for the new rules takes over once a market has made its fresh start
+    if (fundCfg && fundCfg.next && Object.keys(MARKETS).some((k) => stores[k].portfolioState && stores[k].portfolioState.freshStart)) Object.assign(fundCfg, fundCfg.next);
     try { const r = await fetch("data/vc.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) vcData = await r.json(); } catch (e) {}
     try {
       const r = await fetch(PRICE_API + "?t=AUDUSD%3DX");

@@ -11,6 +11,9 @@ Shares (US and ASX)
 Crypto
 - Bitcoin only, through the index anchor and its existing 200-day rule. Other coins are sold, none are bought.
 
+Each market starts from a clean slate at its first session under these rules: A$10,000, no holdings, no trades,
+no lessons. The old records are kept in docs/data/archive.
+
 Until the review exists every function here is unused and the 2026-09-25 rules run unchanged.
 """
 import json
@@ -24,6 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REVIEW_PATH = os.path.join(ROOT, "docs", "data", "review.json")
 REVIEW_FROM = "2026-12-24"  # the review runs at 23:10 UTC on 24 Dec, which is 25 Dec in Australia
 
+START_AUD = 10000.0
 PICKS = 5
 KEEP = 10
 STOP_PCT = 25.0
@@ -46,16 +50,32 @@ def finished_review(path=None):
 
 def configure(cfg, path=None):
     """cfg unchanged before the review; afterwards a copy with the strength rules switched on."""
-    review = finished_review(path)
-    if not review:
+    if not finished_review(path):
         return cfg
     out = {**cfg, "strength": True, "anchor_normal": engine.ANCHOR_TARGET, "active_max": engine.ACTIVE_MAX}
-    verdict = next((m.get("verdict") for m in review["markets"] if m.get("key") == cfg["key"]), None)
-    if verdict == "FAIL" and cfg["key"] != "crypto":  # agreed on 2026-09-25: a slice that fails both tests moves to 80% index
-        out.update(anchor_normal=0.80, active_max=0.15)
     if cfg["key"] == "crypto":
         out["active_max"] = 0.0
     return out
+
+
+def start_rate(quote, fallback):
+    """AUD/USD for the opening balance: today's rate if it looks sane, else the fund's first one."""
+    rate = (quote or {}).get("price") if (quote or {}).get("ok") else None
+    return rate if rate and 0.4 < rate < 1.1 else fallback
+
+
+def fresh_start(data, cfg, prices, date_local, aud_usd):
+    """Wipe one market's results the first time it runs under these rules. Returns the old records, or None if
+    it has already been done or the price feed is too poor to start on (it is tried again next session)."""
+    if data["state"].get("freshStart") or not (prices.get(cfg["benchmark"]) or {}).get("ok") or ranked(cfg, prices) is None:
+        return None
+    old = json.loads(json.dumps(data))
+    cash = round(START_AUD * (aud_usd if cfg["currency"] == "$" else 1.0), 2)
+    market_signals = {k: data[k] for k in ("coinbaseRank", "devActivity") if k in data}  # readings of the market, not results
+    data.clear()
+    data.update({"state": {"cash": cash, "startingCash": cash, "positions": {}, "freshStart": date_local, "dataFeedFailures": 0, "dataFeedAlert": None,
+                           "lastRunNotes": ""}, "nav_history": [], "trades": [], "journal": [], "lessons": [], **market_signals})
+    return old
 
 
 def ranked(cfg, prices):

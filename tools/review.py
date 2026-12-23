@@ -29,6 +29,9 @@ def drawdown(series):
 
 def review_market(key, base):
     d = learning.ensure(store.load(key))
+    if d["state"].get("freshStart"):  # judged from its own clean slate, not from the old rules' baseline
+        start = d["state"]["startingCash"]
+        base = {"date": d["state"]["freshStart"], "nav": start, "benchmarkNav": start}
     hist = [h for h in sorted(d["nav_history"], key=lambda x: x["date"]) if h["date"] >= base["date"]]
     if len(hist) < 2:
         return {"key": key, "label": MARKETS[key]["label"], "status": "not enough history yet"}
@@ -48,6 +51,8 @@ def review_market(key, base):
 def main():
     fund = json.load(open(os.path.join(ROOT, "docs", "data", "fund.json"), encoding="utf-8"))
     base = fund["rulesBaseline"]
+    if any(store.load(k)["state"].get("freshStart") for k in ("us", "asx", "crypto")):
+        fund.update(fund.get("next") or {})
     rows = [review_market(k, base[k]) for k in ("us", "asx", "crypto")]
     v = vc.load()
     now = datetime.now(timezone.utc)
@@ -73,7 +78,7 @@ def main():
         json.dump(prev, open(path, "w", encoding="utf-8"), indent=1)
         color = 3066993 if all(r.get("verdict") == "PASS" for r in rows) else 15105570
         notify.post({"username": "Fund Review"}, [{"title": "\U0001F4CB Quarterly Fund Review", "description": text[:4000], "color": color,
-                                                  "timestamp": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "footer": {"text": "Judged against criteria set on 2026-09-25"}}])
+                                                  "timestamp": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "footer": {"text": "Judged against criteria written down before the period began"}}])
 
 
 if __name__ == "__main__":

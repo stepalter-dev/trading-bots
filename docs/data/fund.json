@@ -74,7 +74,31 @@
   },
   "vc": {
    "date": "2026-09-25",
-   "nav": 10000.0
+   "nav": 10000
+  }
+ },
+ "next": {
+  "rules": {
+   "adopted": "2026-12-25",
+   "summary": "Shares: 60% in the market index, up to 35% in the 5 strongest rising shares, checked once a month; news can only hold a share back; emergency stop 25% below the buy price. Crypto: Bitcoin and cash only (60% Bitcoin above its 200-day average, 30% below). Tested in tools/replay.py.",
+   "frozen_until_review": true,
+   "changes": [
+    {
+     "date": "2026-12-25",
+     "change": "New approach with a clean slate, approved by the owner on 23 December before the review: each market restarts with A$10,000 at its first session after the review. Earlier results no longer count for or against it and are kept in docs/data/archive. The VC Scout is unchanged and carries on."
+    }
+   ]
+  },
+  "review": {
+   "next": "2027-03-25",
+   "every": "quarter (25 Dec, 25 Mar, 25 Jun, 25 Sep)",
+   "success_criteria": [
+    "Each market slice (US, ASX, crypto) beats its benchmark after all costs, measured from its fresh start.",
+    "Each market slice's worst drawdown over the period is no deeper than its benchmark's.",
+    "No rule changes before the review, so the result is a fair test."
+   ],
+   "if_it_fails": "A share slice that fails both tests moves further into its index (80%). One quarter is a short test, so a pass is not proof.",
+   "vc": "The VC Scout is judged on forecast calibration (Brier score) once enough forecasts resolve, not on returns in the first year."
   }
  }
 }
