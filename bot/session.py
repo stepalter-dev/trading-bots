@@ -14,7 +14,7 @@ import json
 import os
 import sys
 
-from . import brain, core, engine, learning, signals, vc
+from . import brain, core, engine, learning, signals, strength, vc
 from .markets import MARKETS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -107,6 +107,11 @@ def main(argv=None):
         state = s["data"]["state"]
         engine.mark_to_market(state, s["prices"])
         cfg = s["cfg"]
+        if cfg.get("strength"):
+            nav = engine.nav_of(state)
+            print(strength.briefing(state, cfg, s["prices"], nav, s["now_local"]) + learning.briefing_text(s["data"], cfg, nav))
+            print("\nSave ONLY the JSON object described above to a file, e.g. /tmp/decision.json, and run the `apply` command.")
+            return 0
         print(brain.format_system(cfg))
         print("\n========== BRIEFING ==========")
         print(brain.build_context(state, cfg, s["prices"], s["data"]["trades"], engine.nav_of(state), s["bench"], s["slot"], s["is_last"], s["now_local"])
