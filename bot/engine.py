@@ -123,7 +123,7 @@ def anchor_target(cfg, bench_quote):
     low = cfg.get("anchor_downtrend")
     if low is not None and (bench_quote or {}).get("above_ma200") is False:
         return low
-    return ANCHOR_TARGET
+    return cfg.get("anchor_normal", ANCHOR_TARGET)
 
 
 def rebalance_anchor(state, cfg, prices, now_iso, date_local):
@@ -136,7 +136,7 @@ def rebalance_anchor(state, cfg, prices, now_iso, date_local):
         return [], ["Anchor not rebalanced: no benchmark price this session."]
     quote = r["price"]
     target = anchor_target(cfg, r)
-    trend_note = "" if target == ANCHOR_TARGET else f" (reduced: {bench} is below its 200-day average)"
+    trend_note = "" if target == cfg.get("anchor_normal", ANCHOR_TARGET) else f" (reduced: {bench} is below its 200-day average)"
     a = state.get("anchor")
     if a:
         a["lastPrice"] = quote
@@ -176,7 +176,7 @@ def rebalance_anchor(state, cfg, prices, now_iso, date_local):
                 if units <= 0:
                     continue
                 tr = _sell(state, cfg, t, units, px, now_iso, date_local,
-                           "Rebalance: trimmed pro rata to fund the 60% index anchor (core-satellite rule).", None)
+                           f"Rebalance: trimmed pro rata to fund the {target:.0%} index anchor (core-satellite rule).", None)
                 if tr:
                     tr["exitReason"] = "rebalance"
                     trades.append(tr)

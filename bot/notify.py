@@ -72,7 +72,9 @@ def build_embeds(cfg, *, nav, bench_nav, growth_pct, feed_alert, feed_failed_now
             pnl = t["realizedPnL"]
             f.append({"name": "Realized P&L", "value": f"**{'+' if pnl >= 0 else ''}{_money(cfg, pnl)} ({t.get('realizedPnLPct', 0):+.2f}%)**", "inline": True})
         plan = t.get("plan")
-        if plan:
+        if plan and plan.get("kind") == "strength":
+            f.append({"name": "Plan", "value": f"Emergency stop `{_money(cfg, plan['stop'])}` · checked monthly", "inline": False})
+        elif plan:
             f.append({"name": "Plan", "value": f"Target `{_money(cfg, plan['target'])}` · Stop `{_money(cfg, plan['stop'])}` · Odds `{plan['prob']:.0%}` · R:R `{plan['rr']:.1f}:1`", "inline": False})
         if t.get("exitReason") == "stop":
             f.append({"name": "Exit", "value": "Stop-loss hit - sold per plan", "inline": False})

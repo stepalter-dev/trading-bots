@@ -6,7 +6,7 @@ finish()  - apply a decision, do the accounting, save, post to Discord
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import edge, engine, learning, notify, prices as pricing, signals, store
+from . import edge, engine, learning, notify, prices as pricing, signals, store, strength
 from .markets import MARKETS, universe
 
 DUPLICATE_MINUTES = 45
@@ -17,7 +17,7 @@ class Skip(Exception):
 
 
 def begin(key, force=False, now_utc=None):
-    cfg = MARKETS[key]
+    cfg = strength.configure(MARKETS[key])  # unchanged until the 25 Dec 2026 review is saved
     now_utc = now_utc or datetime.now(timezone.utc)
     now_local = now_utc.astimezone(ZoneInfo(cfg["tz"]))
     data = learning.ensure(store.load(key))
@@ -72,6 +72,11 @@ def finish(s, decision, dry=False):
 
     if s["feed_failed"]:
         decision_notes = "Price feed unhealthy this session (more than half of price fetches failed) - no new trades, holdings marked at last-known prices."
+    elif cfg.get("strength"):
+        decision_notes = str(decision.get("notes") or "")[:1000]
+        done, snotes = strength.run(state, cfg, prices, decision, s["now_iso"], s["date_local"])
+        executed += done
+        notes += snotes
     else:
         decision_notes = decision.get("notes", "")
         # the plan's stop is binding: exit first, before any new decisions

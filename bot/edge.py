@@ -118,6 +118,8 @@ def plan_line(pos, price, cur):
     plan = pos.get("plan")
     if not plan:
         return "NO PLAN - set one via `plans` (target, stop, probability)"
+    if plan.get("kind") == "strength":
+        return f"emergency stop {cur}{plan['stop']:g}, checked monthly"
     to_t = (plan["target"] - price) / price * 100
     to_s = (price - plan["stop"]) / price * 100
     flag = "  ** TARGET REACHED - take profit or set a new plan **" if price >= plan["target"] else ""
