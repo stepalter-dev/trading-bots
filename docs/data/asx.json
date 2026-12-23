@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Holding, no new trades. Hormuz/oil risk premium (STO.AX thesis) remains intact and if anything escalated further: mid-December reports show Iran declaring a 'new phase' of strait management with a record-high single-day tanker strike count (Dec 14) and no confirmed de-escalation, so staying past day 19 rather than selling into strength. PME.AX remains in mandatory hold (day 5/14, 9 more days); today's -3.33% day move looks like profit-taking after its +21.9% 5-day run rather than new negative news, and no sale is possible regardless. Checked CPU.AX (momentum rank 3) for a fresh catalyst: found only AustralianSuper trimming its stake (9.90%->8.81%) and already-known FY27 guidance, not a genuine trading catalyst. Growth/core split among active positions stays within band (1 growth, 1 core); no watchlist name had a real, fresh catalyst meeting the trend/reward:risk bar today.",
-  "lastUpdated": "2026-12-23T03:11:30Z",
+  "lastRunNotes": "Hormuz tensions have escalated, not de-escalated, since the STO.AX buy: near-daily tanker attacks through mid-December (peak ~8 tankers hit on 16 Dec), Iran blacklisting a shipping fleet, and Santos' chair touting Australian LNG's strategic value amid the disruption - the oil risk-premium thesis stays intact, so no sale despite the position being sellable. PME.AX remains in mandatory hold (day 5/14) with no negative news; the contract-win streak continues (A$185m Northwell, A$83m Sutter in December) supporting the original AI-disruption-fear thesis. Checked WDS.AX (momentum rank 5, correlated oil/LNG play - would double down on the same Hormuz macro bet already held via STO, and its best catalyst, a court ruling on the NWS extension, is 12 days old and already priced in) and QBE.AX (momentum rank 4, but only routine leadership appointments and reaffirmed guidance, no fresh catalyst) and found nothing that clears the bar for a new position. Holding with growth/core roughly balanced (PME 7.8% growth, STO 7.7% core) rather than forcing a trade.",
+  "lastUpdated": "2026-12-23T04:11:33Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.64,
+    "lastPrice": 9.675,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 266.445,
+    "lastPrice": 267.45,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.52
+   "lastPrice": 80.74
   },
   "cashFreed": "2026-10-05"
  },
@@ -758,13 +758,13 @@
   },
   {
    "date": "2026-12-23",
-   "nav": 10248.6,
+   "nav": 10271.07,
    "cash": 2586.38,
-   "positionsValue": 7662.22,
-   "benchmarkNav": 10202.77,
-   "benchmarkClose": 80.52,
-   "growthValue": 799.34,
-   "coreValue": 790.48,
+   "positionsValue": 7684.7,
+   "benchmarkNav": 10230.65,
+   "benchmarkClose": 80.74,
+   "growthValue": 802.35,
+   "coreValue": 793.35,
    "daytradeValue": 0.0
   }
  ],
