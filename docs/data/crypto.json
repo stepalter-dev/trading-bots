@@ -3,8 +3,8 @@
   "cash": 3612.5296434855077,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average, so the trend filter blocks every new swing buy regardless of catalyst strength, and there are no active positions (fully in cash aside from the BTC anchor) to sell or plan. Web search confirms the risk-off is still macro-driven: Bloomberg (Dec 21) reports ~$7B in 2026 BTC ETF outflows erasing the funds' cumulative gains, tied to a hawkish Fed and a priced-in Dec 8-9 rate hike, not any single-asset catalyst. Holding is the correct decision again this session; growth/core balance is moot with zero active positions.",
-  "lastUpdated": "2026-12-24T08:11:10Z",
+  "lastRunNotes": "All 18 watchlist names remain in DOWN trend vs their 200-day average despite today's broad +1-3% bounce (market-wide beta tracking BTC's +3.15%, not an asset-specific catalyst), so the trend filter blocks every new swing buy. No active positions exist to sell or plan. Web search confirms the macro risk-off backdrop is unchanged: 2026 Fed hikes under Chair Kevin Warsh and ~$7.1B in 2026 BTC ETF outflows (through Dec 15) continue to pressure crypto broadly, with no single-name catalyst strong enough to override the trend filter even if it weren't blocking. Holding is correct again; growth/core balance is moot with zero active positions.",
+  "lastUpdated": "2026-12-24T14:11:17Z",
   "positions": {},
   "startingCash": 7025.0,
   "rescaled": {
@@ -16,7 +16,7 @@
    "ticker": "BTC-USD",
    "shares": 0.03261452,
    "avgCost": 77685.29862319937,
-   "lastPrice": 47875.79
+   "lastPrice": 48498.31
   },
   "cashFreed": "2026-10-03"
  },
@@ -991,11 +991,11 @@
   },
   {
    "date": "2026-12-24",
-   "nav": 5173.98,
+   "nav": 5194.28,
    "cash": 3612.53,
-   "positionsValue": 1561.45,
-   "benchmarkNav": 3984.31,
-   "benchmarkClose": 47875.79,
+   "positionsValue": 1581.75,
+   "benchmarkNav": 4036.12,
+   "benchmarkClose": 48498.31,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -2135,7 +2135,7 @@
   },
   {
    "date": "2026-12-24",
-   "rank": 64
+   "rank": 63
   }
  ]
 }
