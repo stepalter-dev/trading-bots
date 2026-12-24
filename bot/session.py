@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def push_data(key):
-    """Commit docs/data/<key>.json and push it to main with plain git.
+    """Commit docs/data/<key>.json (and the market's practice files) and push it to main with plain git.
 
     The routine sandbox's git remote already carries access once the repo has been
     attached, so no token handling is needed here.
@@ -36,6 +36,9 @@ def push_data(key):
         return r.returncode, (r.stdout + r.stderr).strip()
 
     git("add", rel)
+    for name in (f"practice-{key}", f"skipped-{key}"):  # the practice versions' own files, if there are any
+        if os.path.exists(store.path(name)):
+            git("add", f"docs/data/{name}.json")
     if os.path.exists(store.archive_path(key)):
         git("add", f"docs/data/archive/{os.path.basename(store.archive_path(key))}")
     if git("diff", "--cached", "--quiet")[0] == 0:
@@ -134,6 +137,8 @@ def main(argv=None):
         decision = {"notes": "Decision file unreadable - held; no trades.", "trades": []}
     decision.setdefault("trades", [])
     print(core.finish(s, decision, dry=args.dry))
+    if not args.dry:
+        core.run_practice(s)
     if not args.dry and not args.no_push:
         ok = push_data(args.market)
         if not ok:

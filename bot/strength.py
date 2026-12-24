@@ -15,6 +15,9 @@ Each market starts from a clean slate at its first session under these rules: A$
 no lessons. The old records are kept in docs/data/archive.
 
 Until the review exists every function here is unused and the 2026-09-25 rules run unchanged.
+
+PICKS, KEEP and STOP_PCT are the main bot's settings. A caller that wants others (bot/practice.py, tools/replay.py)
+puts "picks", "keep" or "stop_pct" in its own copy of cfg; the constants are never changed while running.
 """
 import json
 import os
@@ -97,7 +100,7 @@ def _days(a, b):
 
 def _size(cfg, nav, price):
     """Units for one pick: an equal part of the active share, or a single share if that fits the position cap."""
-    usd = cfg["active_max"] * nav / PICKS
+    usd = cfg["active_max"] * nav / cfg.get("picks", PICKS)
     fill = engine.fill_price(cfg, price, "buy")
     units = engine.round_units(cfg, usd / fill)
     if units <= 0 and cfg["whole_units"] and fill <= min(engine.SWING_POSITION_CAP, cfg["active_max"]) * nav:
@@ -119,12 +122,13 @@ def month_plan(state, cfg, prices, date_local):
     if order is None:
         return None
     nav = engine.nav_of(state)
-    keep = [t for t in state["positions"] if t in order[:KEEP]]
+    strongest = order[:cfg.get("keep", KEEP)]
+    keep = [t for t in state["positions"] if t in strongest]
     # a holding without a price today is judged again next month, never sold blind
     fresh["sells"] = [t for t in state["positions"] if t not in keep and (prices.get(t) or {}).get("ok")]
     picks = sorted(keep, key=order.index)
-    for t in order[:KEEP]:
-        if len(picks) >= PICKS:
+    for t in strongest:
+        if len(picks) >= cfg.get("picks", PICKS):
             break
         if t not in picks and _size(cfg, nav, prices[t]["price"])[0] > 0 and t not in recent:
             picks.append(t)
@@ -164,7 +168,7 @@ def _buy(state, cfg, ticker, price, rank, now_iso, date_local):
     fee = engine.fee_of(cfg, units, fill)
     cost = units * fill + fee
     state["cash"] -= cost
-    plan = {"kind": "strength", "stop": round(price * (1 - STOP_PCT / 100), 6)}
+    plan = {"kind": "strength", "stop": round(price * (1 - cfg.get("stop_pct", STOP_PCT) / 100), 6)}
     bucket = bucket_of(cfg, ticker)
     state["positions"][ticker] = {"shares": units, "avgCost": cost / units, "lastPrice": price, "bucket": bucket, "openedDate": date_local, "plan": plan}
     return {"id": engine._trade_id(date_local, ticker), "ticker": ticker, "action": "buy", "shares": units, "price": round(fill, 6), "refPrice": price,
@@ -182,7 +186,7 @@ def run(state, cfg, prices, decision, now_iso, date_local):
         stopped, _ = edge.stop_exits(state, cfg, prices, now_iso, date_local, engine._sell)
         trades += stopped
         for t in stopped:
-            t["rationale"] = f"Emergency stop: the price fell {STOP_PCT:.0f}% or more below the buy price."
+            t["rationale"] = f"Emergency stop: the price fell {cfg.get('stop_pct', STOP_PCT):.0f}% or more below the buy price."
             state["strength"]["stopped"][t["ticker"]] = date_local
     plan = month_plan(state, cfg, prices, date_local)
     if plan is None:
@@ -200,7 +204,7 @@ def run(state, cfg, prices, decision, now_iso, date_local):
                 plan["sells"].remove(t)
         for p in state["positions"].values():  # holdings carried over from the old rules get the wide stop
             if (p.get("plan") or {}).get("kind") != "strength":
-                p["plan"] = {"kind": "strength", "stop": round(p["avgCost"] * (1 - STOP_PCT / 100), 6)}
+                p["plan"] = {"kind": "strength", "stop": round(p["avgCost"] * (1 - cfg.get("stop_pct", STOP_PCT) / 100), 6)}
     rebal, rnotes = engine.rebalance_anchor(state, cfg, prices, now_iso, date_local)
     trades += rebal
     notes += rnotes
