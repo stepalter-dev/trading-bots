@@ -156,6 +156,21 @@ def test_main_bot_is_byte_identical_with_practice_on_off_or_broken(key, desk, mo
     assert before == constants()
 
 
+def test_shared_settings_never_change_even_while_a_version_runs(desk, monkeypatch, capsys):
+    folder, _ = desk("a")
+    before, real, seen = copy.deepcopy(constants()), strength.run, []
+
+    def watched(state, cfg, *a):
+        seen.append((cfg.get("picks"), constants() == before))
+        done = real(state, cfg, *a)
+        seen.append((cfg.get("picks"), constants() == before))
+        return done
+    monkeypatch.setattr(strength, "run", watched)
+    run_days("asx", folder, monkeypatch, capsys, days=1)
+    assert [p for p, _ in seen[::2]] == [None, 5, 3, 8, 5, 5, 5]  # the main bot first, then every version
+    assert all(same for _, same in seen)
+
+
 def test_dry_runs_and_the_old_rules_leave_no_practice_files(desk, monkeypatch, capsys, tmp_path):
     folder, _ = desk("a")
     now = datetime(2026, 12, 28, 17, tzinfo=timezone.utc)
@@ -167,6 +182,20 @@ def test_dry_runs_and_the_old_rules_leave_no_practice_files(desk, monkeypatch, c
     (folder / "review.json").write_text("{}")  # no finished review: the September rules are still running
     session.main(["apply", "us", str(folder / "d.txt"), "--force", "--no-push"])
     assert not (folder / "practice-us.json").exists()
+
+
+def test_the_other_runner_updates_them_too(desk, monkeypatch, capsys):
+    from bot import run
+
+    folder, _ = desk("a")
+    now = datetime(2026, 12, 28, 17, tzinfo=timezone.utc)
+    monkeypatch.setattr(pricing, "fetch_all", feed(now.date()))
+    monkeypatch.setattr(core, "begin", lambda k, force=False: BEGIN(k, force, now))
+    monkeypatch.setattr(run.signals, "briefing_text", lambda *a: "")
+    run.main(["us", "--force", "--stub", "--dry"])
+    assert not (folder / "practice-us.json").exists()
+    run.main(["us", "--force", "--stub"])
+    assert (folder / "practice-us.json").exists()
 
 
 def test_push_adds_the_practice_files_only_when_they_exist(monkeypatch, tmp_path):

@@ -29,11 +29,21 @@ Claude only proposes. `bot/engine.py` is a deterministic referee that enforces e
 
 Changes since adoption are logged in `docs/data/fund.json` under `rules.changes`. A quarterly review (`tools/review.py`, run by its own routine) judges each slice against criteria written down before the period began.
 
+## Practice versions
+
+Beside each share market's main bot, five pretend copies run the same rules with exactly one setting changed: 3 or 8 shares instead of 5, an emergency stop at 20% or 35% instead of 25%, or selling anything outside the top 5 instead of the top 10. `bot/practice.py` lists them with the reason for each.
+
+- They are plain code that runs after the main bot has saved, on the same prices, with the same costs, index anchor and opening money. They never affect the main bot, and an error in them cannot stop a session.
+- They ignore the main bot's news hold-backs. That is a second difference, so each is compared with a `control` copy: the main rules, unchanged, also without hold-backs.
+- Shares the main bot held back are logged with the reason, then compared with the index after 30 and 90 days.
+- `python tools/practice_score.py` shows the standings. It may suggest a version only in a quarterly review week, after at least 350 days and 20 share trades (10 of them different from the control's), and only if it is ahead of the control, the main bot and the index after costs. With this many versions one can win by luck, and the tool changes nothing: a person decides.
+- `python tools/replay.py us` (or `asx`) replays them on past prices. Today's watchlist flatters the past.
+
 ## Layout
 
-- `bot/` - the engine: `session.py` (entry point), `core.py` (session lifecycle), `engine.py` (referee), `edge.py` (odds check and stops), `brain.py` (prompt and briefing), `learning.py` (trade journal and scorecard), `signals.py` (insider trades, Wikipedia attention, GitHub activity, Coinbase rank), `vc.py` (VC Scout), `prices.py`, `notify.py` (Discord), `markets.py` (watchlists and settings).
-- `docs/` - the dashboard (GitHub Pages) and the data files in `docs/data/`.
-- `tools/` - `backtest.py`, `review.py`, `backup.py` and the one-off migration scripts.
+- `bot/` - the engine: `session.py` (entry point), `core.py` (session lifecycle), `engine.py` (referee), `edge.py` (odds check and stops), `brain.py` (prompt and briefing), `learning.py` (trade journal and scorecard), `signals.py` (insider trades, Wikipedia attention, GitHub activity, Coinbase rank), `vc.py` (VC Scout), `prices.py`, `notify.py` (Discord), `markets.py` (watchlists and settings), `practice.py` (practice versions).
+- `docs/` - the dashboard (GitHub Pages) and the data files in `docs/data/` (`practice-*.json` and `skipped-*.json` belong to the practice versions).
+- `tools/` - `backtest.py`, `replay.py`, `review.py`, `practice_score.py`, `backup.py` and the one-off migration scripts.
 - `tests/` - run with `python -m pytest -q tests`.
 - `alt-github-actions/` - a parked alternative that runs on GitHub Actions with the paid Anthropic API instead of routines.
 
