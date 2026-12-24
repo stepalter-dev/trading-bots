@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Hormuz tensions have escalated, not de-escalated, since the STO.AX buy: near-daily tanker attacks through mid-December (peak ~8 tankers hit on 16 Dec), Iran blacklisting a shipping fleet, and Santos' chair touting Australian LNG's strategic value amid the disruption - the oil risk-premium thesis stays intact, so no sale despite the position being sellable. PME.AX remains in mandatory hold (day 5/14) with no negative news; the contract-win streak continues (A$185m Northwell, A$83m Sutter in December) supporting the original AI-disruption-fear thesis. Checked WDS.AX (momentum rank 5, correlated oil/LNG play - would double down on the same Hormuz macro bet already held via STO, and its best catalyst, a court ruling on the NWS extension, is 12 days old and already priced in) and QBE.AX (momentum rank 4, but only routine leadership appointments and reaffirmed guidance, no fresh catalyst) and found nothing that clears the bar for a new position. Holding with growth/core roughly balanced (PME 7.8% growth, STO 7.7% core) rather than forcing a trade.",
-  "lastUpdated": "2026-12-23T04:11:33Z",
+  "lastRunNotes": "No new swing trades: STO.AX's Hormuz risk-premium thesis is intact (near-daily tanker attacks continued through 20-21 Dec per Newsquawk/Seatrade reporting, no de-escalation), so held per existing plan. PME.AX remains in mandatory hold (day 6/14) and the catalyst is still firing in our favor - a fifth major contract win, A$288m/7yr with Advocate Health (21 Dec), on top of the Northwell (A$185m, 17 Dec) and Sutter (A$83m, 9 Dec) deals already noted - but price (263.21) hasn't reached the A$312 target, so no sale, existing plan stands. Checked CPU.AX and QBE.AX (both trend UP, strong momentum) but found no fresh specific catalyst beyond stale FY26 guidance and routine leadership changes, so no new buys; FMG's big day move is in a downtrend (no new buys allowed) anyway. Growth/core balance unchanged and within band.",
+  "lastUpdated": "2026-12-24T00:11:40Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.675,
+    "lastPrice": 9.625,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 267.45,
+    "lastPrice": 263.22,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.74
+   "lastPrice": 80.84
   },
   "cashFreed": "2026-10-05"
  },
@@ -765,6 +765,17 @@
    "benchmarkClose": 80.74,
    "growthValue": 802.35,
    "coreValue": 793.35,
+   "daytradeValue": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "nav": 10261.83,
+   "cash": 2586.38,
+   "positionsValue": 7675.45,
+   "benchmarkNav": 10243.32,
+   "benchmarkClose": 80.84,
+   "growthValue": 789.66,
+   "coreValue": 789.25,
    "daytradeValue": 0.0
   }
  ],
