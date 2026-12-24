@@ -1,0 +1,55 @@
+{
+ "reviews": [
+  {
+   "date": "2026-12-24",
+   "markets": [
+    {
+     "key": "us",
+     "label": "US stocks",
+     "from": "2026-09-24",
+     "to": "2026-12-24",
+     "return": -8.23,
+     "benchmark": -3.56,
+     "drawdown": -12.3,
+     "benchmarkDrawdown": -11.12,
+     "trades": 20,
+     "costs": 26.14,
+     "beatBenchmark": false,
+     "shallowerDrawdown": false,
+     "verdict": "FAIL"
+    },
+    {
+     "key": "asx",
+     "label": "ASX stocks",
+     "from": "2026-09-25",
+     "to": "2026-12-24",
+     "return": 3.77,
+     "benchmark": 3.4,
+     "drawdown": -5.39,
+     "benchmarkDrawdown": -5.93,
+     "trades": 16,
+     "costs": 108.94,
+     "beatBenchmark": true,
+     "shallowerDrawdown": true,
+     "verdict": "PASS"
+    },
+    {
+     "key": "crypto",
+     "label": "crypto",
+     "from": "2026-09-25",
+     "to": "2026-12-24",
+     "return": -27.57,
+     "benchmark": -43.11,
+     "drawdown": -30.66,
+     "benchmarkDrawdown": -49.43,
+     "trades": 30,
+     "costs": 39.8,
+     "beatBenchmark": true,
+     "shallowerDrawdown": true,
+     "verdict": "PASS"
+    }
+   ],
+   "text": "Quarterly review - 24 Dec 2026 (rules adopted 2026-09-25)\n\nUS stocks: FAIL - return -8.23% vs benchmark -3.56%; worst drawdown -12.30% vs -11.12%; 20 trades, costs 26.14\nASX stocks: PASS - return +3.77% vs benchmark +3.40%; worst drawdown -5.39% vs -5.93%; 16 trades, costs 108.94\ncrypto: PASS - return -27.57% vs benchmark -43.11%; worst drawdown -30.66% vs -49.43%; 30 trades, costs 39.80\nVC Scout: NAV A$10,000.00; No forecasts resolved yet (114 open). Most resolve 12 months after each cheque, or earlier on a raise or shutdown.\n\nPre-agreed next step: A slice that fails both tests moves further into its index (anchor 80%). A slice that passes keeps its rules. Day-trading stays paused unless the journal shows a positive edge over at least 15 closed trades."
+  }
+ ]
+}
