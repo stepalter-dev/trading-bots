@@ -3,13 +3,13 @@
   "cash": 2586.3756205327572,
   "dataFeedAlert": null,
   "dataFeedFailures": 0,
-  "lastRunNotes": "Holding, no new swing trades. STO.AX's Hormuz oil-risk-premium thesis remains intact: tanker attacks near the Strait of Hormuz continued through late December with no de-escalation, and the position (7.7% NAV, 20 days held) is far from both its A$11.60 target and A$8.65 stop, so existing plan stands. PME.AX's catalyst keeps firing in our favor - a fifth major US contract (A$288m, 7yr, Advocate Health, 21 Dec) following Northwell (A$185m, 17 Dec) and Sutter (A$83m, 9 Dec) - but price (A$265.22) hasn't reached the A$312 target and the position remains in mandatory hold (day 6/14), so no sale; existing plan stands. Checked CPU.AX and QBE.AX again (both trend UP, decent momentum) but found no new specific catalyst beyond stale/reiterated guidance, so no buy. RIO.AX shows a Wikipedia attention spike (1.7x) and genuine news (a US$2.75bn Franco-Nevada silver stream, capital-release program, upper-end copper guidance) but it's trend DOWN, so new buys are blocked by the rules regardless. Growth/core split within band; cash buffer intact.",
-  "lastUpdated": "2026-12-24T01:11:59Z",
+  "lastRunNotes": "Reviewed STO.AX (Hormuz oil-risk premium thesis still intact, and now also drawing takeover interest from XRG/MidOcean, who have built an ~8-9% stake near A$10.50, above the current A$9.63) and PME.AX (locked in mandatory hold with 8 days left; a third December US contract win, A$288m Advocate Health, keeps that catalyst firing in our favor). Checked CPU.AX and QBE.AX for a fresh catalyst but their news (FY26 results, flood-book sale) is over two weeks old and already priced in, so no edge to trade on. Holding both positions unchanged; the active sleeve is split roughly 50/50 growth/core, within the target band, so no new swing trades this session.",
+  "lastUpdated": "2026-12-24T03:11:53Z",
   "positions": {
    "STO.AX": {
     "shares": 82,
     "avgCost": 9.685854731707318,
-    "lastPrice": 9.67,
+    "lastPrice": 9.615,
     "bucket": "core",
     "openedDate": "2026-12-04",
     "plan": {
@@ -24,7 +24,7 @@
    "PME.AX": {
     "shares": 3,
     "avgCost": 245.89495999999997,
-    "lastPrice": 265.35,
+    "lastPrice": 268.18,
     "bucket": "growth",
     "openedDate": "2026-12-18",
     "plan": {
@@ -47,7 +47,7 @@
    "ticker": "STW.AX",
    "shares": 75.414891,
    "avgCost": 78.6623758842674,
-   "lastPrice": 80.87
+   "lastPrice": 80.91
   },
   "cashFreed": "2026-10-05"
  },
@@ -769,13 +769,13 @@
   },
   {
    "date": "2026-12-24",
-   "nav": 10274.17,
+   "nav": 10281.16,
    "cash": 2586.38,
-   "positionsValue": 7687.79,
-   "benchmarkNav": 10247.12,
-   "benchmarkClose": 80.87,
-   "growthValue": 796.05,
-   "coreValue": 792.94,
+   "positionsValue": 7694.79,
+   "benchmarkNav": 10252.19,
+   "benchmarkClose": 80.91,
+   "growthValue": 804.54,
+   "coreValue": 788.43,
    "daytradeValue": 0.0
   }
  ],
