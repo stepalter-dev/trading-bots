@@ -48,6 +48,8 @@ def main(argv=None):
             print("Decision step failed:", repr(e))
             decision = {"notes": f"Decision step failed this session ({type(e).__name__}) - holding; no trades.", "trades": []}
     print(core.finish(s, decision, dry=args.dry))
+    if not args.dry:
+        core.run_practice(s)
     return 0
 
 

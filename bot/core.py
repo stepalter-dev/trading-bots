@@ -2,6 +2,7 @@
 
 begin()   - gates + prices; returns a session dict, or raises Skip
 finish()  - apply a decision, do the accounting, save, post to Discord
+run_practice() - afterwards, update the practice versions; whatever goes wrong there stops there
 """
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -168,3 +169,14 @@ def finish(s, decision, dry=False):
     )
     notify.post(cfg, embeds)
     return summary
+
+
+def run_practice(s):
+    """Update the practice versions (bot/practice.py) after finish() has saved the main bot's results.
+    Nothing here can stop or change a main session, not even a practice module that does not import."""
+    try:
+        from . import practice
+
+        practice.after_session(s)
+    except Exception as e:  # noqa: BLE001
+        print(f"Practice versions: skipped this session ({type(e).__name__}). The main bot is not affected; nothing to do.")
