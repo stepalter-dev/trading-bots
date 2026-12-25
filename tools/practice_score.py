@@ -113,7 +113,7 @@ def skipped_report(key, data):
         if done:
             worse = sum(a["vsIndexPct"] < 0 for a in done)
             out.append(f"   After {days} days: {worse} of {len(done)} did worse than the index, so holding them back helped; average {sum(a['vsIndexPct'] for a in done) / len(done):+.1f}% against it.")
-    out.append("   Price changes only: no dividends, and a share split would show up as a false fall. A handful of cases proves nothing either way.")
+    out.append("   Price changes only: no dividends. A handful of cases proves nothing either way.")
     return out
 
 

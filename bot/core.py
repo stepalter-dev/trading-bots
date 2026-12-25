@@ -7,7 +7,7 @@ run_practice() - afterwards, update the practice versions; whatever goes wrong t
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import edge, engine, learning, notify, prices as pricing, signals, store, strength
+from . import edge, engine, learning, notify, prices as pricing, signals, splits, store, strength
 from .markets import MARKETS, universe
 
 DUPLICATE_MINUTES = 45
@@ -49,6 +49,7 @@ def begin(key, force=False, now_utc=None):
     if cfg.get("strength") and not feed_failed and not state.get("freshStart"):
         rate = strength.start_rate(pricing.fetch_one("AUDUSD=X") if cfg["currency"] == "$" else None, store.load("fund")["startAudUsd"])
         archive = strength.fresh_start(data, cfg, prices, now_local.strftime("%Y-%m-%d"), rate)
+    split_notes = splits.rescale(data["state"], cfg, prices, data["state"].get("freshStart"))
 
     return {
         "archive": archive,  # the old rules' records, saved once when the new rules take over
@@ -58,6 +59,7 @@ def begin(key, force=False, now_utc=None):
         "failed": failed,
         "feed_failed": feed_failed,
         "bench": bench,
+        "split_notes": split_notes,
         "now_utc": now_utc,
         "now_local": now_local,
         "date_local": now_local.strftime("%Y-%m-%d"),
@@ -73,7 +75,7 @@ def finish(s, decision, dry=False):
     state, nav_history, trades = data["state"], data["nav_history"], data["trades"]
     engine.mark_to_market(state, prices)
 
-    executed, notes = [], []
+    executed, notes = [], list(s.get("split_notes") or [])
     flat, fnotes = engine.forced_flatten(state, cfg, prices, s["now_iso"], s["date_local"], s["is_last"])
     executed += flat
     notes += fnotes
@@ -115,7 +117,7 @@ def finish(s, decision, dry=False):
     last_h = hist[-1] if hist else None
     bench = s["bench"]
     if bench and last_h and last_h.get("benchmarkClose"):
-        bench_nav = last_h["benchmarkNav"] * bench["price"] / last_h["benchmarkClose"]
+        bench_nav = last_h["benchmarkNav"] * bench["price"] * splits.ratio_since(bench, cfg, last_h["date"])[0] / last_h["benchmarkClose"]
     elif last_h:
         bench_nav = last_h["benchmarkNav"]
     else:

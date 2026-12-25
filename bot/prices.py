@@ -1,10 +1,11 @@
-"""Price/volume/trend data from Yahoo Finance's public chart endpoint (2 years of daily bars)."""
+"""Price/volume/trend data from Yahoo Finance's public chart endpoint (2 years of daily bars, with any share splits)."""
+import math
 import time
 from concurrent.futures import ThreadPoolExecutor
 
 from .http import get_json
 
-URL = "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=1d&range=2y"
+URL = "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=1d&range=2y&events=split"
 DAY = 86400
 
 
@@ -27,11 +28,30 @@ def trend_stats(ts, closes, now_ts):
     return ma200, mom
 
 
+def split_events(res, now):
+    """[[unix time the split took effect, new shares per old share]], oldest first. Anything malformed or still to come
+    is left out, as if it had not been listed."""
+    events = res.get("events")
+    listed = events.get("splits") if isinstance(events, dict) else None
+    out = []
+    for e in listed.values() if isinstance(listed, dict) else []:
+        try:
+            when, ratio = float(e["date"]), float(e["numerator"]) / float(e["denominator"])
+        except (KeyError, TypeError, ValueError, ArithmeticError):
+            continue
+        if 0 < when <= now and 0 < ratio < math.inf and ratio != 1:
+            out.append([when, ratio])
+    return sorted(out)
+
+
 def parse_chart(res):
     meta = res["meta"]
     price = meta.get("regularMarketPrice")
     if price is None:
         raise RuntimeError("no price")
+    splits, traded = split_events(res, time.time()), meta.get("regularMarketTime")
+    if splits and traded and traded < splits[-1][0]:
+        raise RuntimeError("no trade since the share split")  # the price could be from before or after it
     quote = res.get("indicators", {}).get("quote", [{}])[0]
     raw_ts = res.get("timestamp") or []
     pairs = [(t, c) for t, c in zip(raw_ts, quote.get("close") or []) if c is not None]
@@ -60,6 +80,7 @@ def parse_chart(res):
         "ma200": ma200,
         "above_ma200": (price > ma200) if ma200 else None,
         "mom12_1": mom,
+        "splits": splits,
     }
 
 

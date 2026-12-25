@@ -25,6 +25,7 @@ Claude only proposes. `bot/engine.py` is a deterministic referee that enforces e
 - **Active positions:** at most 35% of the slice in total and 12% per position, with at least 5% in cash.
 - **Every buy** needs a target, a stop and a probability. The referee requires 2:1 reward-to-risk and a positive expected value after fees, and only buys above the 200-day average.
 - **Trading less:** at most 2 trades per session, a 14-day minimum hold (stops and reached targets excepted), and new buys capped at 30% of the slice per 30 days. Day-trading is paused.
+- **Share splits:** when the price source lists a split or consolidation, `bot/splits.py` rescales the shares, cost and stop once, so the value stays the same. A price fall without a listed split is treated as a real fall.
 - **Costs:** every fill pays modelled slippage and broker fees, so all results are after costs.
 
 Changes since adoption are logged in `docs/data/fund.json` under `rules.changes`. A quarterly review (`tools/review.py`, run by its own routine) judges each slice against criteria written down before the period began.
@@ -41,7 +42,7 @@ Beside each share market's main bot, five pretend copies run the same rules with
 
 ## Layout
 
-- `bot/` - the engine: `session.py` (entry point), `core.py` (session lifecycle), `engine.py` (referee), `edge.py` (odds check and stops), `brain.py` (prompt and briefing), `learning.py` (trade journal and scorecard), `signals.py` (insider trades, Wikipedia attention, GitHub activity, Coinbase rank), `vc.py` (VC Scout), `prices.py`, `notify.py` (Discord), `markets.py` (watchlists and settings), `practice.py` (practice versions).
+- `bot/` - the engine: `session.py` (entry point), `core.py` (session lifecycle), `engine.py` (referee), `edge.py` (odds check and stops), `brain.py` (prompt and briefing), `learning.py` (trade journal and scorecard), `signals.py` (insider trades, Wikipedia attention, GitHub activity, Coinbase rank), `vc.py` (VC Scout), `prices.py`, `notify.py` (Discord), `markets.py` (watchlists and settings), `practice.py` (practice versions), `splits.py` (share splits).
 - `docs/` - the dashboard (GitHub Pages) and the data files in `docs/data/` (`practice-*.json` and `skipped-*.json` belong to the practice versions).
 - `tools/` - `backtest.py`, `replay.py`, `review.py`, `practice_score.py`, `backup.py` and the one-off migration scripts.
 - `tests/` - run with `python -m pytest -q tests`.

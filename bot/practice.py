@@ -18,7 +18,7 @@ import os
 import random
 from datetime import date
 
-from . import engine, store, strength
+from . import engine, splits, store, strength
 
 MARKET_KEYS = ("us", "asx")
 
@@ -120,8 +120,15 @@ def update_versions(s):
         raise PracticeError("the versions were changed while a test was running")
     if data["history"] and data["history"][-1]["date"] > today:
         raise PracticeError("this session is older than the last one saved")
+    if data["history"]:  # the index prices noted so far, if the index fund itself has split since
+        ratio, _ = splits.ratio_since(prices.get(s["cfg"]["benchmark"]), s["cfg"], data["history"][-1]["date"])
+        if ratio != 1:
+            data["indexStart"] /= ratio
+            for h in data["history"]:
+                h["index"] /= ratio
     navs = {}
     for name, v in data["versions"].items():
+        splits.rescale(v["state"], s["cfg"], prices, data["start"])
         done = step(v["state"], version_cfg(s["cfg"], name), prices, s["now_iso"], today, s["feed_failed"])
         v["trades"] += [_slim(t) for t in done]
         if v["state"]["cash"] < -0.01:
@@ -162,7 +169,9 @@ def update_skipped(s):
             e.update(priceDate=today, price=price, index=index)
         for days in SKIPPED_CHECKS:
             if str(days) not in e["after"] and _days(e["priceDate"], today) >= days:
-                share, market = (price / e["price"] - 1) * 100, (index / e["index"] - 1) * 100
+                was, index_was = (e[k] / splits.ratio_since(prices[t], s["cfg"], e["priceDate"])[0]
+                                  for k, t in (("price", e["ticker"]), ("index", s["cfg"]["benchmark"])))
+                share, market = (price / was - 1) * 100, (index / index_was - 1) * 100
                 e["after"][str(days)] = {"date": today, "sharePct": round(share, 2), "indexPct": round(market, 2),
                                          "vsIndexPct": round(share - market, 2)}
     if data != before:
