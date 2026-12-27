@@ -94,7 +94,7 @@ def hold_back_first(prompt):
 
 def everything(folder, posts, prompts, key):
     """All that belongs to the main bot, as exact bytes: its data, its archive, the other files, its prompts, its posts."""
-    files = {p.relative_to(folder).as_posix(): p.read_bytes() for p in sorted(folder.rglob("*.json")) if not p.name.startswith(("practice-", "skipped-"))}
+    files = {p.relative_to(folder).as_posix(): p.read_bytes() for p in sorted(folder.rglob("*.json")) if not p.name.startswith(("practice-", "skipped-", "styles-"))}
     assert f"{key}.json" in files and (key == "crypto" or f"archive/{key}-to-2026-12.json" in files)
     return files, prompts, posts
 

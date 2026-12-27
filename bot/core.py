@@ -2,7 +2,7 @@
 
 begin()   - gates + prices; returns a session dict, or raises Skip
 finish()  - apply a decision, do the accounting, save, post to Discord
-run_practice() - afterwards, update the practice versions; whatever goes wrong there stops there
+run_practice() - afterwards, update the practice versions and the two extra styles; whatever goes wrong there stops there
 """
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -182,3 +182,9 @@ def run_practice(s):
         practice.after_session(s)
     except Exception as e:  # noqa: BLE001
         print(f"Practice versions: skipped this session ({type(e).__name__}). The main bot is not affected; nothing to do.")
+    try:
+        from . import styles
+
+        styles.after_session(s)
+    except Exception as e:  # noqa: BLE001
+        print(f"Extra styles: skipped this session ({type(e).__name__}). The main bot is not affected; nothing to do.")

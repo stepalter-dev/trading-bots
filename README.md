@@ -40,6 +40,15 @@ Beside each share market's main bot, five pretend copies run the same rules with
 - `python tools/practice_score.py` shows the standings. It may suggest a version only in a quarterly review week, after at least 350 days and 20 share trades (10 of them different from the control's), and only if it is ahead of the control, the main bot and the index after costs. With this many versions one can win by luck, and the tool changes nothing: a person decides.
 - `python tools/replay.py us` (or `asx`) replays them on past prices. Today's watchlist flatters the past.
 
+## Three bots side by side
+
+`bot/styles.py` runs two extra pretend bots after each session of the US, ASX and crypto bots, on the same prices and with the same costs. They never affect the main bot.
+
+- **Aggressive day trader** (A$3,000 a market): all in on the five biggest risers of the day, swapped every session, shares sold before the close. It stops below 5% of its opening money. On two years of past hourly prices it was wiped out in all three markets, mostly by costs; it runs to show what heavy trading does.
+- **Extremely cautious** (A$10,000 a market): 40% in the index fund, 10% while that is below its 200-day average, the rest in cash. For crypto, 15% in Bitcoin, or none.
+
+The dashboard's "Three bots" view reads `docs/data/styles-*.json`.
+
 ## Layout
 
 - `bot/` - the engine: `session.py` (entry point), `core.py` (session lifecycle), `engine.py` (referee), `edge.py` (odds check and stops), `brain.py` (prompt and briefing), `learning.py` (trade journal and scorecard), `signals.py` (insider trades, Wikipedia attention, GitHub activity, Coinbase rank), `vc.py` (VC Scout), `prices.py`, `notify.py` (Discord), `markets.py` (watchlists and settings), `practice.py` (practice versions), `splits.py` (share splits).

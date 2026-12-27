@@ -36,7 +36,7 @@ def push_data(key):
         return r.returncode, (r.stdout + r.stderr).strip()
 
     git("add", rel)
-    for name in (f"practice-{key}", f"skipped-{key}"):  # the practice versions' own files, if there are any
+    for name in (f"practice-{key}", f"skipped-{key}", f"styles-{key}"):  # the practice versions' and extra styles' own files, if any
         if os.path.exists(store.path(name)):
             git("add", f"docs/data/{name}.json")
     if os.path.exists(store.archive_path(key)):

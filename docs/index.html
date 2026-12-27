@@ -512,6 +512,7 @@
 
   <div class="market-switch" role="tablist" aria-label="Market">
     <button class="market-btn active" id="marketbtn-fund" data-market="fund" role="tab" aria-selected="true">Fund</button>
+    <button class="market-btn" id="marketbtn-styles" data-market="styles" role="tab" aria-selected="false">Three bots</button>
     <button class="market-btn" id="marketbtn-us" data-market="us" role="tab" aria-selected="false">US stocks</button>
     <button class="market-btn" id="marketbtn-asx" data-market="asx" role="tab" aria-selected="false">ASX stocks</button>
     <button class="market-btn" id="marketbtn-crypto" data-market="crypto" role="tab" aria-selected="false">Crypto</button>
@@ -783,6 +784,7 @@
     showSpecial(!!SPECIAL[currentMarket]);
     if (currentMarket === "fund") return renderFund();
     if (currentMarket === "vc") return renderVC();
+    if (currentMarket === "styles") return renderStyles();
     cfg = MARKETS[currentMarket];
     portfolioState = stores[currentMarket].portfolioState;
     navHistory = stores[currentMarket].navHistory;
@@ -1317,8 +1319,9 @@
   }
 
   // ---------- Fund overview + VC Scout (views that are not a price-traded market) ----------
-  const SPECIAL = { fund: true, vc: true };
+  const SPECIAL = { fund: true, vc: true, styles: true };
   let activeTab = "overview";
+  const stylesData = {};
   let fundCfg = null, vcData = null, audUsd = null, audUsdAt = null;
   const escH = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const money = (v, cur, dp) => (v < 0 ? "-" : "") + cur + Math.abs(v).toLocaleString("en-AU", { minimumFractionDigits: dp == null ? 2 : dp, maximumFractionDigits: dp == null ? 2 : dp });
@@ -1458,6 +1461,44 @@
         : '<div style="font-size:13px;color:var(--ink-faint)">No deals yet.</div>') + '</div>';
   }
 
+  // Three bots: the main bot, the day trader and the cautious bot, side by side (data from bot/styles.py)
+  function renderStyles() {
+    document.getElementById("footer-rules").innerHTML = "<strong>Rules:</strong> all three bots use pretend money, the same prices, and the same broker fees · each result is measured from the day the extra bots started · the main bot is not affected by the other two";
+    document.getElementById("page-title").textContent = "Three bots";
+    document.getElementById("page-eyebrow").textContent = "Steady, aggressive and extremely cautious, side by side. Fake money only.";
+    const keys = [["us", "US stocks", "US$"], ["asx", "ASX stocks", "A$"], ["crypto", "Crypto", "US$"]];
+    const lu = keys.map((k) => stylesData[k[0]] && stylesData[k[0]].lastUpdated).filter(Boolean).sort().pop();
+    document.getElementById("last-updated").textContent = lu ? fmtDate(lu) : "—";
+    const units = (n) => Number(n).toLocaleString("en-AU", { maximumFractionDigits: 4 });
+    document.getElementById("special-view").innerHTML =
+      '<div class="panel"><h2>The three bots</h2><ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.6">' +
+        '<li><b>Main bot:</b> mostly the whole-market fund, plus up to five of the strongest shares. A$10,000 a market.</li>' +
+        '<li><b>Aggressive day trader:</b> puts everything into the five biggest risers of the day and swaps them every session. Sells all its shares before the close. A$3,000 a market.</li>' +
+        '<li><b>Extremely cautious:</b> a little in the index fund (or Bitcoin), less when it is falling. The rest stays in cash. A$10,000 a market.</li></ul></div>' +
+      keys.map(([k, label, cur]) => {
+        const d = stylesData[k], h = d && d.history[d.history.length - 1];
+        if (!h) return '<div class="panel"><h2>' + label + '</h2><div class="caption" style="margin:0">Waiting for the first session.</div></div>';
+        const row = (name, val, start) => {
+          const ret = (val / start - 1) * 100;
+          return '<tr><td><b>' + name + '</b></td><td class="num">' + (val === h.index ? "—" : money(val, cur)) + '</td><td class="num ' + cls(ret) + '">' + pctS(ret) + '</td></tr>';
+        };
+        const dt = d.styles.daytrader, ca = d.styles.cautious, held = Object.entries(dt.state.positions);
+        const from = new Date(d.start + "T00:00:00Z").toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+        return '<div class="panel"><h2>' + label + '</h2><div class="caption">Since ' + from + '. Values are from the last session.</div>' +
+          '<div style="overflow-x:auto"><table><thead><tr><th>Bot</th><th>Value</th><th>Return</th></tr></thead><tbody>' +
+          row("Main bot", h.main, d.mainStart) + row("Day trader", h.daytrader, dt.state.startingCash) + row("Cautious", h.cautious, ca.state.startingCash) +
+          row("Just the " + (k === "crypto" ? "Bitcoin price" : "index"), h.index, d.indexStart) + '</tbody></table></div>' +
+          '<div class="caption" style="margin:10px 0 0"><b>Trading costs so far:</b> day trader ' + money(dt.totals.costs, cur) + ' over ' + dt.totals.trades + ' trades, cautious ' + money(ca.totals.costs, cur) + ' over ' + ca.totals.trades + '</div>' +
+          (dt.state.wipedOut ? '<div class="caption" style="margin:10px 0 0"><b>The day trader ran out of money on ' + escH(dt.state.wipedOut) + '</b> and has stopped.</div>'
+            : '<div class="caption" style="margin:6px 0 0"><b>Day trader holds:</b> ' + (held.length ? held.map(([s]) => escH(s.replace("-USD", "").replace(".AX", ""))).join(", ") : "nothing right now") +
+              (dt.totals.sells ? ' · ' + dt.totals.wins + ' of ' + dt.totals.sells + ' sales made money' : "") + '</div>') +
+          (dt.trades.length ? '<details style="margin-top:10px;font-size:13px"><summary style="cursor:pointer;padding:6px 0">Day trader\'s latest trades</summary>' + dt.trades.slice(-15).reverse().map((x) =>
+            '<div style="padding:4px 0;border-top:1px solid var(--line)">' + (x.action === "buy" ? "Bought " : "Sold ") + units(x.shares) + ' ' + escH(x.ticker.replace("-USD", "").replace(".AX", "")) + ' at ' + money(x.price, cur) +
+            (x.realizedPnL != null ? ' · <span class="' + cls(x.realizedPnL) + '">' + (x.realizedPnL >= 0 ? "+" : "−") + money(Math.abs(x.realizedPnL), cur) + '</span>' : "") + ' · ' + fmtDate(x.date) + '</div>').join("") + '</details>' : "") +
+          '</div>';
+      }).join("");
+  }
+
   function selectMarket(key) {
     currentMarket = key;
     document.querySelectorAll(".market-btn").forEach((b) => {
@@ -1472,6 +1513,9 @@
     try { const r = await fetch("data/fund.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) fundCfg = await r.json(); } catch (e) {}
     // the text for the new rules takes over once a market has made its fresh start
     if (fundCfg && fundCfg.next && Object.keys(MARKETS).some((k) => stores[k].portfolioState && stores[k].portfolioState.freshStart)) Object.assign(fundCfg, fundCfg.next);
+    await Promise.all(["us", "asx", "crypto"].map(async (k) => {
+      try { const r = await fetch("data/styles-" + k + ".json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) stylesData[k] = await r.json(); } catch (e) {}
+    }));
     try { const r = await fetch("data/vc.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) vcData = await r.json(); } catch (e) {}
     try {
       const r = await fetch(PRICE_API + "?t=AUDUSD%3DX");
