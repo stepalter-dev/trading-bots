@@ -494,6 +494,56 @@
   }
   @media (max-width: 600px) { .updated { text-align: left; } header { align-items: flex-start; } }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  /* Three bots */
+  :root { --b-main: #2a6fb5; --b-day: #d9601a; --b-care: #1f9d6b; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --b-main: #4a90d9; --b-day: #e07a2f; --b-care: #2aa58a; } }
+  :root[data-theme="dark"] { --b-main: #4a90d9; --b-day: #e07a2f; --b-care: #2aa58a; }
+  .summit { display: grid; grid-template-columns: 1fr 240px; gap: 32px; }
+  .summit h2 { font-size: 20px; }
+  .climb { margin-top: 18px; }
+  .climb-top { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; }
+  .climb-top b { font-size: 20px; }
+  .climb-track { position: relative; height: 12px; margin: 6px 0 5px; border-radius: 6px; background: var(--surface-alt); overflow: hidden; }
+  .climb-track i { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background: var(--b-day); }
+  .climb-track em { position: absolute; left: 30%; top: 0; bottom: 0; width: 2px; background: var(--surface); }
+  .climb-note { font-size: 13px; color: var(--ink-soft); }
+  .pot { display: flex; flex-direction: column; justify-content: center; gap: 6px; padding-left: 32px; border-left: 1px solid var(--line); }
+  .pot span { font-size: 14px; color: var(--ink-soft); }
+  .pot b { font-size: 38px; font-weight: 600; line-height: 1.05; }
+  .pot small { font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+  .who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 4px 0 28px; }
+  .who div { border-top: 3px solid; padding-top: 10px; }
+  .who b, .who span { display: block; color: var(--ink); font-size: 15px; }
+  .who span { margin-top: 4px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
+  .w-main { border-color: var(--b-main) !important; } .w-day { border-color: var(--b-day) !important; } .w-care { border-color: var(--b-care) !important; }
+  .race { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; align-items: center; }
+  .race svg { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  .race text { font: 11px "Schibsted Grotesk", sans-serif; fill: var(--ink-soft); }
+  .race polyline { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .race .zero, .race .cross { stroke: var(--ink-faint); stroke-width: 1; }
+  polyline.b-main { stroke: var(--b-main); } polyline.b-day { stroke: var(--b-day); } polyline.b-care { stroke: var(--b-care); }
+  polyline.b-index { stroke: var(--ink-faint); stroke-dasharray: 4 3; }
+  .race-say { min-height: 36px; margin-top: 4px; font-size: 12px; line-height: 1.5; color: var(--ink-soft); }
+  .market td.r, .market th.r { text-align: right; }
+  #special-view .race td.r:last-child, #special-view .race th.r:last-child { padding-right: 0; }
+  #special-view .panel { overflow-x: auto; }
+  .key { display: inline-block; width: 14px; height: 0; margin-right: 8px; vertical-align: middle; border-top: 3px solid var(--b-main); }
+  .key.b-day { border-color: var(--b-day); } .key.b-care { border-color: var(--b-care); } .key.b-index { border-top: 2px dashed var(--ink-faint); }
+  .market h3 { margin: 22px 0 0; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 600; }
+  .mind { margin: 4px 0 12px; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+  .mind b { color: var(--ink); font-weight: 600; }
+  .idea { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(70px, 1fr) 58px; gap: 14px; align-items: center; padding: 6px 0; font-size: 13px; color: var(--ink-soft); }
+  .idea.on { color: var(--ink); font-weight: 600; }
+  .idea small { margin-left: 4px; font-size: 12px; font-weight: 500; color: var(--ink-soft); white-space: nowrap; }
+  .idea .num { text-align: right; }
+  .market details { margin-top: 10px; font-size: 13px; }
+  .market summary { cursor: pointer; padding: 8px 0; }
+  .entry { padding: 7px 0; border-top: 1px solid var(--line); line-height: 1.5; }
+  @media (max-width: 760px) {
+    .summit, .race, .who { grid-template-columns: 1fr; }
+    .summit { gap: 22px; } .who { gap: 16px; } .race { gap: 12px; }
+    .pot { padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  }
 </style>
 </head>
 <body>
@@ -1463,40 +1513,88 @@
 
   // Three bots: the main bot, the day trader and the cautious bot, side by side (data from bot/styles.py)
   function renderStyles() {
-    document.getElementById("footer-rules").innerHTML = "<strong>Rules:</strong> all three bots use pretend money, the same prices, and the same broker fees · each result is measured from the day the extra bots started · the main bot is not affected by the other two";
+    document.getElementById("footer-rules").innerHTML = "<strong>Rules:</strong> all three bots use pretend money, the same prices and the same broker fees · each result is measured from the day the extra bots started · amounts are in A$, and US ones use the exchange rate the bots started with · the main bot is not affected by the other two";
     document.getElementById("page-title").textContent = "Three bots";
     document.getElementById("page-eyebrow").textContent = "Steady, aggressive and extremely cautious, side by side. Fake money only.";
     const keys = [["us", "US stocks", "US$"], ["asx", "ASX stocks", "A$"], ["crypto", "Crypto", "US$"]];
     const lu = keys.map((k) => stylesData[k[0]] && stylesData[k[0]].lastUpdated).filter(Boolean).sort().pop();
     document.getElementById("last-updated").textContent = lu ? fmtDate(lu) : "—";
     const units = (n) => Number(n).toLocaleString("en-AU", { maximumFractionDigits: 4 });
+    const short = (t) => escH(t.replace("-USD", "").replace(".AX", ""));
+    const day = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-AU", { day: "numeric", month: "short", timeZone: "UTC" });
+    const last = (d) => d && d.history[d.history.length - 1];
+    const aud = (d, v) => v / d.startingCash * 10000; // each market's opening money is worth A$10,000
+    const whole = (v) => money(v, "A$", 0);
+    const fundOf = (d) => aud(d, d.styles.daytrader.state.fund || 0);
+
+    const climbs = keys.map(([k, label]) => {
+      const d = stylesData[k], h = last(d), dt = h && d.styles.daytrader;
+      const fund = h ? fundOf(d) : 0, now = h ? aud(d, h.daytrader) - fund : 3000, goals = h ? (dt.state.banked || []).length : 0;
+      const at = Math.max(0, Math.min(100, now / 100));
+      const note = !h ? "Waiting for the first session" : dt.state.wipedOut ? "Out of money since " + day(dt.state.wipedOut) + ". Still learning on paper."
+        : goals ? "Reached the goal " + (goals === 1 ? "once" : goals + " times") : whole(10000 - now) + " to go";
+      return '<div class="climb"><div class="climb-top"><span>' + label + '</span><b class="num">' + whole(now) + '</b></div>' +
+        '<div class="climb-track" role="img" aria-label="' + label + ": " + whole(now) + ' on the way to A$10,000"><i style="width:' + at.toFixed(1) + '%"></i><em></em></div><div class="climb-note">' + note + '</div></div>';
+    }).join("");
+    const saved = keys.reduce((sum, [k]) => sum + (last(stylesData[k]) ? fundOf(stylesData[k]) : 0), 0);
+    const goals = keys.reduce((n, [k]) => n + (last(stylesData[k]) ? (stylesData[k].styles.daytrader.state.banked || []).length : 0), 0);
+
+    const race = (k, d) => {
+      const H = d.history, dt = d.styles.daytrader, ca = d.styles.cautious;
+      const S = [["main", "Main bot", "b-main", d.mainStart], ["daytrader", "Day trader", "b-day", dt.state.startingCash], ["cautious", "Cautious", "b-care", ca.state.startingCash], ["index", k === "crypto" ? "Just Bitcoin" : "Just the index", "b-index", d.indexStart]];
+      const ret = (s, h) => (h[s[0]] / s[3] - 1) * 100, h = last(d);
+      const table = '<table><thead><tr><th>Bot</th><th class="r">Worth</th><th class="r">Return</th></tr></thead><tbody>' + S.map((s) =>
+        '<tr><td><span class="key ' + s[2] + '"></span>' + s[1] + '</td><td class="num r">' + (s[0] === "index" ? "—" : whole(aud(d, h[s[0]]))) + '</td><td class="num r ' + cls(ret(s, h)) + '">' + pctS(ret(s, h)) + '</td></tr>').join("") + '</tbody></table>';
+      if (H.length < 2) return '<div class="race"><div class="caption" style="margin:0">The chart starts after the second day.</div><div>' + table + '</div></div>';
+      const all = H.flatMap((x) => S.map((s) => ret(s, x))).concat(0), W = 360, T = 10, B = 142, L = 42, R = 352;
+      const span = Math.max(...all) - Math.min(...all) || 1, step = [0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000].find((x) => span / x <= 4) || 5000;
+      const lo = Math.floor(Math.min(...all) / step) * step, hi = Math.max(lo + step, Math.ceil(Math.max(...all) / step) * step);
+      const x = (i) => L + (R - L) * i / (H.length - 1), y = (v) => B - (B - T) * (v - lo) / (hi - lo);
+      let grid = "";
+      for (let v = lo; v <= hi + 1e-9; v += step) grid += '<line class="' + (Math.abs(v) < 1e-9 ? "zero" : "grid-line") + '" x1="' + L + '" x2="' + R + '" y1="' + y(v) + '" y2="' + y(v) + '"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + (v > 0 ? "+" : "") + +v.toFixed(1) + '%</text>';
+      const lines = [3, 0, 2, 1].map((n) => '<polyline class="' + S[n][2] + '" points="' + H.map((r, i) => x(i).toFixed(1) + "," + y(ret(S[n], r)).toFixed(1)).join(" ") + '"/>').join("");
+      const say = H.map((r) => day(r.date) + ": " + S.map((s) => s[1] + " " + pctS(ret(s, r))).join(" · "));
+      return '<div class="race"><div><svg viewBox="0 0 ' + W + ' 164" role="img" aria-label="Return since the start, by bot. The latest figures are in the table." data-say="' + escH(JSON.stringify(say)) + '">' + grid + lines +
+        '<line class="cross" y1="' + T + '" y2="' + B + '" visibility="hidden"/><text x="' + L + '" y="160">' + day(H[0].date) + '</text><text x="' + R + '" y="160" text-anchor="end">' + day(h.date) + '</text></svg><div class="race-say">Touch the chart to see any day.</div></div><div>' + table + '</div></div>';
+    };
+
+    const learned = (k, d) => {
+      const dt = d.styles.daytrader, m = dt.learned;
+      if (!m) return "";
+      const top = Math.max(...m.ideas.map((i) => Math.abs(i.pct)), 0.01), live = m.days - m.pastDays;
+      return '<h3>What the day trader has learned</h3><p class="mind">' + (dt.state.wipedOut ? "Best idea right now: " : "Right now it buys ") + "<b>" + escH(m.now) + '</b>.</p>' +
+        '<div class="ideas">' + m.ideas.map((i) => '<div class="idea' + (i.using ? " on" : "") + '"><span>' + escH(i.idea.charAt(0).toUpperCase() + i.idea.slice(1)) + (i.using ? " <small>in use</small>" : "") + '</span><span class="ret-bar"><i class="' + cls(i.pct) + '" style="' + (i.pct >= 0 ? "left:50%" : "right:50%") + ";width:" + (Math.abs(i.pct) / top * 48).toFixed(1) + '%"></i></span><span class="num">' + pctS(i.pct) + '</span></div>').join("") + '</div>' +
+        '<div class="caption" style="margin:8px 0 0">Average result a day for each idea after fees, with recent days counting most. ' + (m.ideas[0].pct <= 0 ? "Every idea is losing at the moment, so it uses the one losing least. " : "") +
+        "Learned from " + Number(m.learnedFrom).toLocaleString("en-AU") + " practice trades: " + m.pastDays + " days of past prices and " + live + (live === 1 ? " day" : " days") + ' live.</div>' +
+        (m.diary.length ? '<details><summary>Its learning diary</summary>' + m.diary.slice().reverse().map((e) => '<div class="entry"><b>' + day(e.date) + '</b> ' + (e.kind === "day" ? "Its own idea made " + pctS(e.usedPct) + ". " + escH(e.text.replace(/\.$/, "")) + " (" + pctS(e.bestPct) + ")." : escH(e.text)) + '</div>').join("") + '</details>' : "");
+    };
+
     document.getElementById("special-view").innerHTML =
-      '<div class="panel"><h2>The three bots</h2><ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.6">' +
-        '<li><b>Main bot:</b> mostly the whole-market fund, plus up to five of the strongest shares. A$10,000 a market.</li>' +
-        '<li><b>Aggressive day trader:</b> puts everything into the five biggest risers of the day and swaps them every session. Sells all its shares before the close. A$3,000 a market.</li>' +
-        '<li><b>Extremely cautious:</b> a little in the index fund (or Bitcoin), less when it is falling. The rest stays in cash. A$10,000 a market.</li></ul></div>' +
+      '<section class="panel summit"><div><h2>The day trader\'s climb to A$10,000</h2><div class="caption">It starts with A$3,000 in each market. Each time it reaches A$10,000, the A$7,000 it made goes into the winnings fund and it starts again.</div>' + climbs + '</div>' +
+        '<div class="pot"><span>Winnings fund</span><b class="num">' + whole(saved) + '</b><small>' + (goals ? "Goal reached " + (goals === 1 ? "once" : goals + " times") + ". This money is never traded." : "Nothing in it yet. Money put here is never traded.") + '</small></div></section>' +
+      '<section class="who"><div class="w-main"><b>Main bot</b><span>Mostly the whole-market fund, plus up to five of the strongest shares. A$10,000 a market.</span></div>' +
+        '<div class="w-day"><b>Aggressive day trader</b><span>All in, every session, on whichever idea has been working best. A$3,000 a market.</span></div>' +
+        '<div class="w-care"><b>Extremely cautious</b><span>A little in the index fund or Bitcoin, less when it is falling. The rest is cash. A$10,000 a market.</span></div></section>' +
       keys.map(([k, label, cur]) => {
-        const d = stylesData[k], h = d && d.history[d.history.length - 1];
-        if (!h) return '<div class="panel"><h2>' + label + '</h2><div class="caption" style="margin:0">Waiting for the first session.</div></div>';
-        const row = (name, val, start) => {
-          const ret = (val / start - 1) * 100;
-          return '<tr><td><b>' + name + '</b></td><td class="num">' + (val === h.index ? "—" : money(val, cur)) + '</td><td class="num ' + cls(ret) + '">' + pctS(ret) + '</td></tr>';
-        };
-        const dt = d.styles.daytrader, ca = d.styles.cautious, held = Object.entries(dt.state.positions);
-        const from = new Date(d.start + "T00:00:00Z").toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-        return '<div class="panel"><h2>' + label + '</h2><div class="caption">Since ' + from + '. Values are from the last session.</div>' +
-          '<div style="overflow-x:auto"><table><thead><tr><th>Bot</th><th>Value</th><th>Return</th></tr></thead><tbody>' +
-          row("Main bot", h.main, d.mainStart) + row("Day trader", h.daytrader, dt.state.startingCash) + row("Cautious", h.cautious, ca.state.startingCash) +
-          row("Just the " + (k === "crypto" ? "Bitcoin price" : "index"), h.index, d.indexStart) + '</tbody></table></div>' +
-          '<div class="caption" style="margin:10px 0 0"><b>Trading costs so far:</b> day trader ' + money(dt.totals.costs, cur) + ' over ' + dt.totals.trades + ' trades, cautious ' + money(ca.totals.costs, cur) + ' over ' + ca.totals.trades + '</div>' +
-          (dt.state.wipedOut ? '<div class="caption" style="margin:10px 0 0"><b>The day trader ran out of money on ' + escH(dt.state.wipedOut) + '</b> and has stopped.</div>'
-            : '<div class="caption" style="margin:6px 0 0"><b>Day trader holds:</b> ' + (held.length ? held.map(([s]) => escH(s.replace("-USD", "").replace(".AX", ""))).join(", ") : "nothing right now") +
-              (dt.totals.sells ? ' · ' + dt.totals.wins + ' of ' + dt.totals.sells + ' sales made money' : "") + '</div>') +
-          (dt.trades.length ? '<details style="margin-top:10px;font-size:13px"><summary style="cursor:pointer;padding:6px 0">Day trader\'s latest trades</summary>' + dt.trades.slice(-15).reverse().map((x) =>
-            '<div style="padding:4px 0;border-top:1px solid var(--line)">' + (x.action === "buy" ? "Bought " : "Sold ") + units(x.shares) + ' ' + escH(x.ticker.replace("-USD", "").replace(".AX", "")) + ' at ' + money(x.price, cur) +
-            (x.realizedPnL != null ? ' · <span class="' + cls(x.realizedPnL) + '">' + (x.realizedPnL >= 0 ? "+" : "−") + money(Math.abs(x.realizedPnL), cur) + '</span>' : "") + ' · ' + fmtDate(x.date) + '</div>').join("") + '</details>' : "") +
-          '</div>';
+        const d = stylesData[k];
+        if (!last(d)) return '<div class="panel"><h2>' + label + '</h2><div class="caption" style="margin:0">Waiting for the first session.</div></div>';
+        const dt = d.styles.daytrader, ca = d.styles.cautious, held = Object.keys(dt.state.positions);
+        return '<div class="panel market"><h2>' + label + '</h2><div class="caption">Since ' + day(d.start) + '. The day trader\'s figure includes its winnings fund.</div>' + race(k, d) +
+          '<div class="caption" style="margin:14px 0 0"><b>Lost to trading costs:</b> day trader ' + money(aud(d, dt.totals.costs), "A$") + ' over ' + dt.totals.trades + ' trades, cautious ' + money(aud(d, ca.totals.costs), "A$") + ' over ' + ca.totals.trades + '.<br><b>Day trader holds:</b> ' + (held.length ? held.map(short).join(", ") : "nothing right now") + "." +
+          (dt.totals.sells ? " " + dt.totals.wins + ' of its ' + dt.totals.sells + ' sales made money.' : "") + '</div>' + learned(k, d) +
+          (dt.trades.length ? '<details><summary>Its latest trades</summary>' + dt.trades.slice(-15).reverse().map((x) =>
+            '<div class="entry">' + (x.action === "buy" ? "Bought " : "Sold ") + units(x.shares) + ' ' + short(x.ticker) + ' at ' + money(x.price, cur) +
+            (x.realizedPnL != null ? ' · <span class="' + cls(x.realizedPnL) + '">' + (x.realizedPnL >= 0 ? "+" : "−") + money(Math.abs(x.realizedPnL), cur) + '</span>' : "") + ' · ' + fmtDate(x.date) + '</div>').join("") + '</details>' : "") + '</div>';
       }).join("");
+    document.querySelectorAll("#special-view svg[data-say]").forEach((svg) => {
+      const say = JSON.parse(svg.dataset.say), line = svg.querySelector(".cross"), out = svg.nextElementSibling;
+      const show = (e) => {
+        const box = svg.getBoundingClientRect(), i = Math.max(0, Math.min(say.length - 1, Math.round(((e.clientX - box.left) / box.width * 360 - 42) / 310 * (say.length - 1))));
+        line.setAttribute("x1", 42 + 310 * i / (say.length - 1)); line.setAttribute("x2", 42 + 310 * i / (say.length - 1)); line.setAttribute("visibility", "visible");
+        out.textContent = say[i];
+      };
+      svg.addEventListener("pointermove", show); svg.addEventListener("pointerdown", show);
+    });
   }
 
   function selectMarket(key) {

@@ -1,8 +1,10 @@
 """Three styles side by side: the main bot, a day trader and an extremely cautious bot. Pretend money only.
 
-- The day trader takes the most risk it can without borrowing. Every session it puts all its money into the PICKS names
-  that have risen most today, selling whatever is no longer on that list. Shares are all sold at the last session of
-  the day. Crypto never closes, so there it just keeps swapping. No stops, no index fund, no cash kept back.
+- The day trader takes the most risk it can without borrowing: always all in, no stops, no index fund, no cash kept back.
+  What it buys, how many bets it makes and how often it swaps is learned (bot/daytrader.py). Shares are all sold at the
+  last session of the day. Crypto never closes, so there it carries on through the night.
+- When the day trader reaches A$10,000, everything above its A$3,000 opening money goes into its winnings fund, which is
+  never traded, and it starts again with A$3,000.
 - The cautious bot holds no single shares or small coins. It keeps a small part in the market's own index fund (Bitcoin
   for crypto), less while that is below its 200-day average, and the rest in cash.
 - Both are plain code that runs after the main bot has saved, on the prices it already fetched, with the same fees and
@@ -14,10 +16,9 @@ import copy
 import os
 import random
 
-from . import engine, splits, store
-from .markets import bucket_of, universe
+from . import daytrader, engine, splits, store
+from .markets import bucket_of
 
-PICKS = 5             # names the day trader holds at once
 WIPED_OUT = 0.05      # it stops for good below this share of its opening money
 KEEP_TRADES = 60      # the page shows recent trades; totals are counted separately, so the file stays small
 MAX_ERRORS = 50
@@ -27,7 +28,7 @@ CAUTIOUS = {"us": (0.40, 0.10), "asx": (0.40, 0.10), "crypto": (0.15, 0.0)}
 
 # "money" is each style's opening money as a part of the main bot's A$10,000: the day trader gets A$3,000 (its owner's choice)
 STYLES = {
-    "daytrader": {"label": "Aggressive day trader", "money": 0.3, "about": "All in on today's five biggest risers, swapped every session."},
+    "daytrader": {"label": "Aggressive day trader", "money": 0.3, "about": "All in every session, on whichever of its ideas has been working best."},
     "cautious": {"label": "Extremely cautious", "money": 1.0, "about": "A little in the index fund, less when it is falling. The rest stays in cash."},
 }
 
@@ -39,12 +40,6 @@ def styles_key(key):
 def _ok(prices, ticker):
     r = prices.get(ticker) or {}
     return r["price"] if r.get("ok") else None
-
-
-def risers(cfg, prices):
-    """Everything with a price and a move for today, biggest riser first. The index fund itself is not a pick for shares."""
-    names = [t for t in universe(cfg) if (t != cfg["benchmark"] or cfg["key"] == "crypto") and _ok(prices, t) and prices[t].get("chg") is not None]
-    return sorted(names, key=lambda t: (-prices[t]["chg"], t))
 
 
 def _units(cfg, budget, fill):
@@ -67,24 +62,36 @@ def _buy(state, cfg, ticker, price, budget, now_iso, today):
     return {"ticker": ticker, "action": "buy", "shares": units, "price": round(fill, 6), "refPrice": price, "fee": fee, "date": now_iso, "bucket": bucket}
 
 
-def daytrade(state, cfg, prices, now_iso, today, is_last):
-    """One session: sell what is not among today's top risers (everything at a share market's last session), then go all in."""
-    trades = []
-    closing = is_last and cfg["stock_hours"]
-    order = [] if closing or state.get("wipedOut") else risers(cfg, prices)
+def bank_winnings(state, cfg, prices, goal, now_iso, today):
+    """At the goal: sell everything, put all but the opening money in the winnings fund, and start again."""
+    if engine.nav_of(state) < goal or any(not _ok(prices, t) for t in state["positions"]):
+        return []
+    sold = [engine._sell(state, cfg, t, p["shares"], _ok(prices, t), now_iso, today, "", None) for t, p in list(state["positions"].items())]
+    amount = round(state["cash"] - state["startingCash"], 2)
+    state["cash"] -= amount
+    state["fund"] = round(state.get("fund", 0.0) + amount, 2)
+    state["banked"] = state.get("banked", []) + [{"date": today, "amount": amount}]
+    return sold
+
+
+def daytrade(state, cfg, prices, now_iso, today, is_last, goal=float("inf")):
+    """One session: learn from what happened, then hold exactly what the chosen idea says, with all the money."""
+    brain = state.setdefault("brain", daytrader.new_brain(cfg["key"]))
+    trades = bank_winnings(state, cfg, prices, goal, now_iso, today)
     if engine.nav_of(state) < WIPED_OUT * state["startingCash"]:
-        state["wipedOut"], order = state.get("wipedOut") or today, []
-    # a share too dear for one part of the money is passed over for the next riser
-    part = engine.nav_of(state) / PICKS
-    affordable = [t for t in order if t in state["positions"] or _units(cfg, part, engine.fill_price(cfg, prices[t]["price"], "buy")) > 0]
-    want = affordable[:PICKS]
+        state["wipedOut"] = state.get("wipedOut") or today
+    want = daytrader.think(brain, cfg, prices, today, is_last,
+                           state["startingCash"] if state.get("wipedOut") else max(engine.nav_of(state), daytrader.LEAST * state["startingCash"]))
+    if state.get("wipedOut"):  # it keeps learning on paper, but has no money left to trade
+        want = []
+    bets = daytrader.parts(brain["using"])[1]
     for t in list(state["positions"]):
         price = _ok(prices, t)
         if t not in want and price:  # no price today: it waits for the next session
             tr = engine._sell(state, cfg, t, state["positions"][t]["shares"], price, now_iso, today, "", None)
             if tr:
                 trades.append(tr)
-    new = [t for t in want if t not in state["positions"]][:max(0, PICKS - len(state["positions"]))]
+    new = [t for t in want if t not in state["positions"] and _ok(prices, t)][:max(0, bets - len(state["positions"]))]
     for i, t in enumerate(new):
         tr = _buy(state, cfg, t, prices[t]["price"], state["cash"] / (len(new) - i), now_iso, today)
         if tr:
@@ -92,7 +99,7 @@ def daytrade(state, cfg, prices, now_iso, today, is_last):
     return trades
 
 
-def cautious(state, cfg, prices, now_iso, today, is_last):
+def cautious(state, cfg, prices, now_iso, today, is_last, goal=None):
     normal, falling = CAUTIOUS[cfg["key"]]
     return engine.rebalance_anchor(state, {**cfg, "anchor_normal": normal, "anchor_downtrend": falling}, prices, now_iso, today)[0]
 
@@ -142,7 +149,7 @@ def update(s):
         state = style["state"]
         splits.rescale(state, cfg, prices, data["start"])
         engine.mark_to_market(state, prices)
-        done = [] if s["feed_failed"] else RULES[n](state, cfg, prices, now_iso, today, s["is_last"])
+        done = [] if s["feed_failed"] else RULES[n](state, cfg, prices, now_iso, today, s["is_last"], data["startingCash"])
         if state["cash"] < -0.01:
             raise ValueError("a style spent more than it had")
         tot = style["totals"]
@@ -153,7 +160,9 @@ def update(s):
         tot["wins"] += sum(t["realizedPnL"] > 0 for t in sells)
         keep = ("date", "ticker", "action", "shares", "price", "fee", "realizedPnL")
         style["trades"] = (style["trades"] + [{k: t[k] for k in keep if k in t} for t in done])[-KEEP_TRADES:]
-        row[n] = round(engine.nav_of(state), 2)
+        row[n] = round(engine.nav_of(state) + state.get("fund", 0.0), 2)
+        if "brain" in state:
+            style["learned"] = daytrader.summary(state["brain"])
     data["history"] = [h for h in data["history"] if h["date"] != today] + [row]
     data["lastUpdated"] = now_iso
     store.save(name, data)

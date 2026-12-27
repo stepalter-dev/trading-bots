@@ -44,7 +44,7 @@ Beside each share market's main bot, five pretend copies run the same rules with
 
 `bot/styles.py` runs two extra pretend bots after each session of the US, ASX and crypto bots, on the same prices and with the same costs. They never affect the main bot.
 
-- **Aggressive day trader** (A$3,000 a market): all in on the five biggest risers of the day, swapped every session, shares sold before the close. It stops below 5% of its opening money. On two years of past hourly prices it was wiped out in all three markets, mostly by costs; it runs to show what heavy trading does.
+- **Aggressive day trader** (A$3,000 a market): always all in, and it learns. After every session `bot/daytrader.py` scores 36 ways of trading (six ideas about what to buy, one to five bets, swapped or held for the day) on what each would have made after costs, and each day it trades the one that has been working best. Its opening scores come from about two years of past hourly prices (`tools/daytrader_history.py`). At A$10,000 the winnings go into a fund that is never traded and it starts again with A$3,000. It stops below 5% of its opening money but keeps learning. In a fair replay of those two years it never reached the goal and lost its money in all three markets, more slowly than with fixed rules.
 - **Extremely cautious** (A$10,000 a market): 40% in the index fund, 10% while that is below its 200-day average, the rest in cash. For crypto, 15% in Bitcoin, or none.
 
 The dashboard's "Three bots" view reads `docs/data/styles-*.json`.
