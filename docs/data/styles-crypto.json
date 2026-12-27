@@ -1,0 +1,411 @@
+{
+ "about": "Pretend money. Two extra bots that run beside the main one. See bot/styles.py.",
+ "start": "2026-12-27",
+ "startingCash": 6518.0,
+ "mainStart": 6506.57,
+ "indexStart": 50042.82,
+ "styles": {
+  "daytrader": {
+   "label": "Aggressive day trader",
+   "money": 0.3,
+   "about": "All in every session, on whichever of its ideas has been working best.",
+   "state": {
+    "cash": 0.15863798392342687,
+    "startingCash": 1955.4,
+    "positions": {
+     "UNI7083-USD": {
+      "shares": 83.956978,
+      "avgCost": 4.656214732150447,
+      "lastPrice": 4.6395,
+      "bucket": "growth",
+      "openedDate": "2026-12-27"
+     },
+     "BTC-USD": {
+      "shares": 0.007783,
+      "avgCost": 50223.108226655524,
+      "lastPrice": 50042.82,
+      "bucket": "core",
+      "openedDate": "2026-12-27"
+     },
+     "ETH-USD": {
+      "shares": 0.242982,
+      "avgCost": 1609.3171001814126,
+      "lastPrice": 1603.54,
+      "bucket": "core",
+      "openedDate": "2026-12-27"
+     },
+     "XRP-USD": {
+      "shares": 484.480349,
+      "avgCost": 0.8072979833663709,
+      "lastPrice": 0.8044,
+      "bucket": "core",
+      "openedDate": "2026-12-27"
+     },
+     "AAVE-USD": {
+      "shares": 4.075191,
+      "avgCost": 96.01466446430852,
+      "lastPrice": 95.67,
+      "bucket": "growth",
+      "openedDate": "2026-12-27"
+     }
+    },
+    "brain": {
+     "scores": {
+      "up-today/1/swap": -0.0191618,
+      "up-today/1/hold": -0.0130743,
+      "up-today/3/swap": -0.0197435,
+      "up-today/3/hold": -0.0079922,
+      "up-today/5/swap": -0.0167112,
+      "up-today/5/hold": -0.0075624,
+      "down-today/1/swap": -0.0198802,
+      "down-today/1/hold": -0.0064541,
+      "down-today/3/swap": -0.015646,
+      "down-today/3/hold": -0.0067359,
+      "down-today/5/swap": -0.0138972,
+      "down-today/5/hold": -0.0060923,
+      "up-hours/1/swap": -0.0289105,
+      "up-hours/1/hold": -0.008331,
+      "up-hours/3/swap": -0.0272507,
+      "up-hours/3/hold": -0.0077595,
+      "up-hours/5/swap": -0.0248197,
+      "up-hours/5/hold": -0.0077596,
+      "down-hours/1/swap": -0.0278855,
+      "down-hours/1/hold": -0.0070374,
+      "down-hours/3/swap": -0.0248395,
+      "down-hours/3/hold": -0.0078057,
+      "down-hours/5/swap": -0.0229492,
+      "down-hours/5/hold": -0.0063078,
+      "up-week/1/swap": -0.0090938,
+      "up-week/1/hold": -0.0069548,
+      "up-week/3/swap": -0.0080928,
+      "up-week/3/hold": -0.0053633,
+      "up-week/5/swap": -0.0071617,
+      "up-week/5/hold": -0.0041702,
+      "down-week/1/swap": -0.0115546,
+      "down-week/1/hold": -0.0086203,
+      "down-week/3/swap": -0.009027,
+      "down-week/3/hold": -0.0068572,
+      "down-week/5/swap": -0.0077496,
+      "down-week/5/hold": -0.0054104
+     },
+     "days": 719,
+     "learnedFrom": 100637,
+     "pastDays": 719,
+     "using": "up-week/5/hold",
+     "today": {
+      "up-today/1/swap": -0.0035999795438273496,
+      "up-today/1/hold": -0.0035999795438273496,
+      "up-today/3/swap": -0.003600030684258975,
+      "up-today/3/hold": -0.003600030684258975,
+      "up-today/5/swap": -0.0035999795438273496,
+      "up-today/5/hold": -0.0035999795438273496,
+      "down-today/1/swap": -0.0035999795438273496,
+      "down-today/1/hold": -0.0035999795438273496,
+      "down-today/3/swap": -0.003600030684258975,
+      "down-today/3/hold": -0.003600030684258975,
+      "down-today/5/swap": -0.0035999795438273496,
+      "down-today/5/hold": -0.0035999795438273496,
+      "up-hours/1/swap": 0.0,
+      "up-hours/1/hold": 0.0,
+      "up-hours/3/swap": 0.0,
+      "up-hours/3/hold": 0.0,
+      "up-hours/5/swap": 0.0,
+      "up-hours/5/hold": 0.0,
+      "down-hours/1/swap": 0.0,
+      "down-hours/1/hold": 0.0,
+      "down-hours/3/swap": 0.0,
+      "down-hours/3/hold": 0.0,
+      "down-hours/5/swap": 0.0,
+      "down-hours/5/hold": 0.0,
+      "up-week/1/swap": -0.0035999795438273496,
+      "up-week/1/hold": -0.0035999795438273496,
+      "up-week/3/swap": -0.003600030684258975,
+      "up-week/3/hold": -0.003600030684258975,
+      "up-week/5/swap": -0.0035999795438273496,
+      "up-week/5/hold": -0.0035999795438273496,
+      "down-week/1/swap": -0.0035999795438273496,
+      "down-week/1/hold": -0.0035999795438273496,
+      "down-week/3/swap": -0.003600030684258975,
+      "down-week/3/hold": -0.003600030684258975,
+      "down-week/5/swap": -0.0035999795438273496,
+      "down-week/5/hold": -0.0035999795438273496
+     },
+     "held": {
+      "up-today/1/swap": {
+       "UNI7083-USD": 4.6395
+      },
+      "up-today/1/hold": {
+       "UNI7083-USD": 4.6395
+      },
+      "up-today/3/swap": {
+       "UNI7083-USD": 4.6395,
+       "SOL-USD": 60.9,
+       "ETH-USD": 1603.54
+      },
+      "up-today/3/hold": {
+       "UNI7083-USD": 4.6395,
+       "SOL-USD": 60.9,
+       "ETH-USD": 1603.54
+      },
+      "up-today/5/swap": {
+       "UNI7083-USD": 4.6395,
+       "SOL-USD": 60.9,
+       "ETH-USD": 1603.54,
+       "BTC-USD": 50042.82,
+       "BCH-USD": 187.77
+      },
+      "up-today/5/hold": {
+       "UNI7083-USD": 4.6395,
+       "SOL-USD": 60.9,
+       "ETH-USD": 1603.54,
+       "BTC-USD": 50042.82,
+       "BCH-USD": 187.77
+      },
+      "down-today/1/swap": {
+       "ADA-USD": 0.12594
+      },
+      "down-today/1/hold": {
+       "ADA-USD": 0.12594
+      },
+      "down-today/3/swap": {
+       "ADA-USD": 0.12594,
+       "NEAR-USD": 2.2332,
+       "XLM-USD": 0.114983
+      },
+      "down-today/3/hold": {
+       "ADA-USD": 0.12594,
+       "NEAR-USD": 2.2332,
+       "XLM-USD": 0.114983
+      },
+      "down-today/5/swap": {
+       "ADA-USD": 0.12594,
+       "NEAR-USD": 2.2332,
+       "XLM-USD": 0.114983,
+       "ATOM-USD": 0.9368,
+       "DOT-USD": 0.5398
+      },
+      "down-today/5/hold": {
+       "ADA-USD": 0.12594,
+       "NEAR-USD": 2.2332,
+       "XLM-USD": 0.114983,
+       "ATOM-USD": 0.9368,
+       "DOT-USD": 0.5398
+      },
+      "up-hours/1/swap": {},
+      "up-hours/1/hold": {},
+      "up-hours/3/swap": {},
+      "up-hours/3/hold": {},
+      "up-hours/5/swap": {},
+      "up-hours/5/hold": {},
+      "down-hours/1/swap": {},
+      "down-hours/1/hold": {},
+      "down-hours/3/swap": {},
+      "down-hours/3/hold": {},
+      "down-hours/5/swap": {},
+      "down-hours/5/hold": {},
+      "up-week/1/swap": {
+       "UNI7083-USD": 4.6395
+      },
+      "up-week/1/hold": {
+       "UNI7083-USD": 4.6395
+      },
+      "up-week/3/swap": {
+       "UNI7083-USD": 4.6395,
+       "BTC-USD": 50042.82,
+       "ETH-USD": 1603.54
+      },
+      "up-week/3/hold": {
+       "UNI7083-USD": 4.6395,
+       "BTC-USD": 50042.82,
+       "ETH-USD": 1603.54
+      },
+      "up-week/5/swap": {
+       "UNI7083-USD": 4.6395,
+       "BTC-USD": 50042.82,
+       "ETH-USD": 1603.54,
+       "XRP-USD": 0.8044,
+       "AAVE-USD": 95.67
+      },
+      "up-week/5/hold": {
+       "UNI7083-USD": 4.6395,
+       "BTC-USD": 50042.82,
+       "ETH-USD": 1603.54,
+       "XRP-USD": 0.8044,
+       "AAVE-USD": 95.67
+      },
+      "down-week/1/swap": {
+       "DOGE-USD": 0.04885
+      },
+      "down-week/1/hold": {
+       "DOGE-USD": 0.04885
+      },
+      "down-week/3/swap": {
+       "DOGE-USD": 0.04885,
+       "DOT-USD": 0.5398,
+       "ADA-USD": 0.12594
+      },
+      "down-week/3/hold": {
+       "DOGE-USD": 0.04885,
+       "DOT-USD": 0.5398,
+       "ADA-USD": 0.12594
+      },
+      "down-week/5/swap": {
+       "DOGE-USD": 0.04885,
+       "DOT-USD": 0.5398,
+       "ADA-USD": 0.12594,
+       "ATOM-USD": 0.9368,
+       "LTC-USD": 42.375
+      },
+      "down-week/5/hold": {
+       "DOGE-USD": 0.04885,
+       "DOT-USD": 0.5398,
+       "ADA-USD": 0.12594,
+       "ATOM-USD": 0.9368,
+       "LTC-USD": 42.375
+      }
+     },
+     "last": {
+      "SOL-USD": 60.9,
+      "ADA-USD": 0.12594,
+      "AVAX-USD": 5.803,
+      "LINK-USD": 7.895,
+      "DOGE-USD": 0.04885,
+      "DOT-USD": 0.5398,
+      "ATOM-USD": 0.9368,
+      "NEAR-USD": 2.2332,
+      "UNI7083-USD": 4.6395,
+      "AAVE-USD": 95.67,
+      "BTC-USD": 50042.82,
+      "ETH-USD": 1603.54,
+      "BNB-USD": 470.21,
+      "XRP-USD": 0.8044,
+      "LTC-USD": 42.375,
+      "BCH-USD": 187.77,
+      "TRX-USD": 0.2863044,
+      "XLM-USD": 0.114983
+     },
+     "day": "2026-12-27",
+     "diary": []
+    }
+   },
+   "totals": {
+    "trades": 5,
+    "sells": 0,
+    "wins": 0,
+    "costs": 7.02
+   },
+   "trades": [
+    {
+     "date": "2026-12-27T20:11:08Z",
+     "ticker": "UNI7083-USD",
+     "action": "buy",
+     "shares": 83.956978,
+     "price": 4.644139,
+     "fee": 1.0138
+    },
+    {
+     "date": "2026-12-27T20:11:08Z",
+     "ticker": "BTC-USD",
+     "action": "buy",
+     "shares": 0.007783,
+     "price": 50092.86282,
+     "fee": 1.0137
+    },
+    {
+     "date": "2026-12-27T20:11:08Z",
+     "ticker": "ETH-USD",
+     "action": "buy",
+     "shares": 0.242982,
+     "price": 1605.14354,
+     "fee": 1.0141
+    },
+    {
+     "date": "2026-12-27T20:11:08Z",
+     "ticker": "XRP-USD",
+     "action": "buy",
+     "shares": 484.480349,
+     "price": 0.805204,
+     "fee": 1.0143
+    },
+    {
+     "date": "2026-12-27T20:11:08Z",
+     "ticker": "AAVE-USD",
+     "action": "buy",
+     "shares": 4.075191,
+     "price": 95.76567,
+     "fee": 1.0147
+    }
+   ],
+   "learned": {
+    "now": "this week's biggest risers, split over 5, held to the end of the day",
+    "nowPct": -0.42,
+    "worst": "whatever jumped most in the last few hours, everything on one, swapped every session",
+    "worstPct": -2.89,
+    "ideas": [
+     {
+      "idea": "this week's biggest risers",
+      "pct": -0.42,
+      "using": true
+     },
+     {
+      "idea": "this week's biggest fallers",
+      "pct": -0.54,
+      "using": false
+     },
+     {
+      "idea": "today's biggest fallers",
+      "pct": -0.61,
+      "using": false
+     },
+     {
+      "idea": "whatever dropped most in the last few hours",
+      "pct": -0.63,
+      "using": false
+     },
+     {
+      "idea": "today's biggest risers",
+      "pct": -0.76,
+      "using": false
+     },
+     {
+      "idea": "whatever jumped most in the last few hours",
+      "pct": -0.78,
+      "using": false
+     }
+    ],
+    "days": 719,
+    "pastDays": 719,
+    "learnedFrom": 100637,
+    "diary": []
+   }
+  },
+  "cautious": {
+   "label": "Extremely cautious",
+   "money": 1.0,
+   "about": "A little in the index fund, less when it is falling. The rest stays in cash.",
+   "state": {
+    "cash": 6518.0,
+    "startingCash": 6518.0,
+    "positions": {}
+   },
+   "totals": {
+    "trades": 0,
+    "sells": 0,
+    "wins": 0,
+    "costs": 0.0
+   },
+   "trades": []
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-27",
+   "index": 50042.82,
+   "main": 6532.48,
+   "daytrader": 1948.38,
+   "cautious": 6518.0
+  }
+ ],
+ "errors": [],
+ "lastUpdated": "2026-12-27T20:11:08Z"
+}
