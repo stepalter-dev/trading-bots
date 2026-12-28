@@ -15,13 +15,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 986.5641900947902,
+    "cash": 641.0720300947903,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 471.273,
+      "lastPrice": 475.198,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -32,7 +32,7 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.305,
+      "lastPrice": 62.235,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -43,7 +43,7 @@
      "KO": {
       "shares": 4,
       "avgCost": 95.3125075,
-      "lastPrice": 95.015,
+      "lastPrice": 95.035,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -54,12 +54,23 @@
      "XOM": {
       "shares": 2,
       "avgCost": 161.6455325,
-      "lastPrice": 161.065,
+      "lastPrice": 161.1,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 120.79875
+      }
+     },
+     "AAPL": {
+      "shares": 1,
+      "avgCost": 345.49215999999996,
+      "lastPrice": 344.32,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 258.24
       }
      }
     },
@@ -80,7 +91,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 737.24
+     "lastPrice": 737.775
     }
    },
    "trades": [
@@ -133,6 +144,16 @@
      "refPrice": 161.065,
      "fee": 1.0,
      "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T19:11:21Z",
+     "ticker": "AAPL",
+     "action": "buy",
+     "shares": 1,
+     "price": 344.49216,
+     "refPrice": 344.32,
+     "fee": 1.0,
+     "bucket": "core"
     }
    ]
   },
@@ -151,7 +172,7 @@
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 471.273,
+      "lastPrice": 475.198,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -162,7 +183,7 @@
      "XLE": {
       "shares": 12,
       "avgCost": 62.369460833333335,
-      "lastPrice": 62.305,
+      "lastPrice": 62.235,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -173,7 +194,7 @@
      "KO": {
       "shares": 7,
       "avgCost": 95.20536464285713,
-      "lastPrice": 95.015,
+      "lastPrice": 95.035,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -197,7 +218,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 737.24
+     "lastPrice": 737.775
     }
    },
    "trades": [
@@ -252,13 +273,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1524.69312009479,
+    "cash": 730.86740509479,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 471.273,
+      "lastPrice": 475.198,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -269,7 +290,7 @@
      "XLE": {
       "shares": 4,
       "avgCost": 62.5361275,
-      "lastPrice": 62.305,
+      "lastPrice": 62.235,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -280,7 +301,7 @@
      "KO": {
       "shares": 2,
       "avgCost": 95.5625075,
-      "lastPrice": 95.015,
+      "lastPrice": 95.035,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -291,12 +312,34 @@
      "XOM": {
       "shares": 1,
       "avgCost": 162.1455325,
-      "lastPrice": 161.065,
+      "lastPrice": 161.1,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 120.79875
+      }
+     },
+     "AAPL": {
+      "shares": 1,
+      "avgCost": 345.49215999999996,
+      "lastPrice": 344.32,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 258.24
+      }
+     },
+     "V": {
+      "shares": 1,
+      "avgCost": 448.333555,
+      "lastPrice": 447.11,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 335.3325
       }
      }
     },
@@ -320,7 +363,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 737.24
+     "lastPrice": 737.775
     }
    },
    "trades": [
@@ -371,6 +414,26 @@
      "shares": 1,
      "price": 161.145533,
      "refPrice": 161.065,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T19:11:21Z",
+     "ticker": "AAPL",
+     "action": "buy",
+     "shares": 1,
+     "price": 344.49216,
+     "refPrice": 344.32,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T19:11:21Z",
+     "ticker": "V",
+     "action": "buy",
+     "shares": 1,
+     "price": 447.333555,
+     "refPrice": 447.11,
      "fee": 1.0,
      "bucket": "core"
     }
@@ -385,13 +448,13 @@
     "stop_pct": 20.0
    },
    "state": {
-    "cash": 986.5641900947902,
+    "cash": 641.0720300947903,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 471.273,
+      "lastPrice": 475.198,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -402,7 +465,7 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.305,
+      "lastPrice": 62.235,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -413,7 +476,7 @@
      "KO": {
       "shares": 4,
       "avgCost": 95.3125075,
-      "lastPrice": 95.015,
+      "lastPrice": 95.035,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -424,12 +487,23 @@
      "XOM": {
       "shares": 2,
       "avgCost": 161.6455325,
-      "lastPrice": 161.065,
+      "lastPrice": 161.1,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 128.852
+      }
+     },
+     "AAPL": {
+      "shares": 1,
+      "avgCost": 345.49215999999996,
+      "lastPrice": 344.32,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 275.456
       }
      }
     },
@@ -450,7 +524,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 737.24
+     "lastPrice": 737.775
     }
    },
    "trades": [
@@ -501,6 +575,16 @@
      "shares": 2,
      "price": 161.145533,
      "refPrice": 161.065,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T19:11:21Z",
+     "ticker": "AAPL",
+     "action": "buy",
+     "shares": 1,
+     "price": 344.49216,
+     "refPrice": 344.32,
      "fee": 1.0,
      "bucket": "core"
     }
@@ -515,13 +599,13 @@
     "stop_pct": 35.0
    },
    "state": {
-    "cash": 986.5641900947902,
+    "cash": 641.0720300947903,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 471.273,
+      "lastPrice": 475.198,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -532,7 +616,7 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.305,
+      "lastPrice": 62.235,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -543,7 +627,7 @@
      "KO": {
       "shares": 4,
       "avgCost": 95.3125075,
-      "lastPrice": 95.015,
+      "lastPrice": 95.035,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -554,12 +638,23 @@
      "XOM": {
       "shares": 2,
       "avgCost": 161.6455325,
-      "lastPrice": 161.065,
+      "lastPrice": 161.1,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 104.69225
+      }
+     },
+     "AAPL": {
+      "shares": 1,
+      "avgCost": 345.49215999999996,
+      "lastPrice": 344.32,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 223.808
       }
      }
     },
@@ -580,7 +675,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 737.24
+     "lastPrice": 737.775
     }
    },
    "trades": [
@@ -631,6 +726,16 @@
      "shares": 2,
      "price": 161.145533,
      "refPrice": 161.065,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T19:11:21Z",
+     "ticker": "AAPL",
+     "action": "buy",
+     "shares": 1,
+     "price": 344.49216,
+     "refPrice": 344.32,
      "fee": 1.0,
      "bucket": "core"
     }
@@ -645,13 +750,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 986.5641900947902,
+    "cash": 641.0720300947903,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 471.273,
+      "lastPrice": 475.198,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -662,7 +767,7 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.305,
+      "lastPrice": 62.235,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -673,7 +778,7 @@
      "KO": {
       "shares": 4,
       "avgCost": 95.3125075,
-      "lastPrice": 95.015,
+      "lastPrice": 95.035,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
@@ -684,12 +789,23 @@
      "XOM": {
       "shares": 2,
       "avgCost": 161.6455325,
-      "lastPrice": 161.065,
+      "lastPrice": 161.1,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 120.79875
+      }
+     },
+     "AAPL": {
+      "shares": 1,
+      "avgCost": 345.49215999999996,
+      "lastPrice": 344.32,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 258.24
       }
      }
     },
@@ -710,7 +826,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 737.24
+     "lastPrice": 737.775
     }
    },
    "trades": [
@@ -763,6 +879,16 @@
      "refPrice": 161.065,
      "fee": 1.0,
      "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T19:11:21Z",
+     "ticker": "AAPL",
+     "action": "buy",
+     "shares": 1,
+     "price": 344.49216,
+     "refPrice": 344.32,
+     "fee": 1.0,
+     "bucket": "core"
     }
    ]
   }
@@ -770,15 +896,15 @@
  "history": [
   {
    "date": "2026-12-28",
-   "index": 737.24,
-   "main": 6499.97,
+   "index": 737.775,
+   "main": 6505.22,
    "versions": {
-    "control": 6499.97,
-    "picks-3": 6501.08,
-    "picks-8": 6500.09,
-    "stop-20": 6499.97,
-    "stop-35": 6499.97,
-    "keep-5": 6499.97
+    "control": 6505.22,
+    "picks-3": 6507.14,
+    "picks-8": 6504.25,
+    "stop-20": 6505.22,
+    "stop-35": 6505.22,
+    "keep-5": 6505.22
    }
   }
  ],
