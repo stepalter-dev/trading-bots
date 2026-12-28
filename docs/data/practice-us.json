@@ -1,0 +1,555 @@
+{
+ "about": "Practice versions of the share rules. Pretend money. They never affect the main bot. See bot/practice.py.",
+ "start": "2026-12-28",
+ "startedLate": false,
+ "startingCash": 6508.0,
+ "mainStart": 6508.0,
+ "indexStart": 736.87,
+ "versions": {
+  "control": {
+   "label": "Same rules, no news hold-backs",
+   "why": "The like-for-like yardstick: the only thing a version changes against it is its one setting.",
+   "settings": {
+    "picks": 5,
+    "keep": 10,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 1691.1052850947901,
+    "startingCash": 6508.0,
+    "positions": {
+     "AMD": {
+      "shares": 1,
+      "avgCost": 475.0919275,
+      "lastPrice": 473.855,
+      "bucket": "growth",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 355.39125
+      }
+     },
+     "XLE": {
+      "shares": 7,
+      "avgCost": 62.42898464285714,
+      "lastPrice": 62.255,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 46.69125
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "AMD",
+      "XLE",
+      "KO",
+      "XOM",
+      "AAPL"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "SPY",
+     "shares": 5.295166,
+     "avgCost": 737.4272864920968,
+     "lastPrice": 736.87
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "SPY",
+     "action": "buy",
+     "shares": 5.295166,
+     "price": 737.238435,
+     "refPrice": 736.87,
+     "fee": 1.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "AMD",
+     "action": "buy",
+     "shares": 1,
+     "price": 474.091927,
+     "refPrice": 473.855,
+     "fee": 1.0,
+     "bucket": "growth"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "XLE",
+     "action": "buy",
+     "shares": 7,
+     "price": 62.286127,
+     "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    }
+   ]
+  },
+  "picks-3": {
+   "label": "Holds 3 shares",
+   "why": "If strength really carries on, the very strongest few should do best. The risk is one bad share hurting more.",
+   "settings": {
+    "picks": 3,
+    "keep": 10,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 1379.67464759479,
+    "startingCash": 6508.0,
+    "positions": {
+     "AMD": {
+      "shares": 1,
+      "avgCost": 475.0919275,
+      "lastPrice": 473.855,
+      "bucket": "growth",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 355.39125
+      }
+     },
+     "XLE": {
+      "shares": 12,
+      "avgCost": 62.369460833333335,
+      "lastPrice": 62.255,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 46.69125
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "AMD",
+      "XLE",
+      "KO"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "SPY",
+     "shares": 5.295166,
+     "avgCost": 737.4272864920968,
+     "lastPrice": 736.87
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "SPY",
+     "action": "buy",
+     "shares": 5.295166,
+     "price": 737.238435,
+     "refPrice": 736.87,
+     "fee": 1.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "AMD",
+     "action": "buy",
+     "shares": 1,
+     "price": 474.091927,
+     "refPrice": 473.855,
+     "fee": 1.0,
+     "bucket": "growth"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "XLE",
+     "action": "buy",
+     "shares": 12,
+     "price": 62.286127,
+     "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    }
+   ]
+  },
+  "picks-8": {
+   "label": "Holds 8 shares",
+   "why": "Spreads the same money wider, so one bad share hurts less. Costs more in minimum fees and dilutes the strongest.",
+   "settings": {
+    "picks": 8,
+    "keep": 10,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 1877.96366759479,
+    "startingCash": 6508.0,
+    "positions": {
+     "AMD": {
+      "shares": 1,
+      "avgCost": 475.0919275,
+      "lastPrice": 473.855,
+      "bucket": "growth",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 355.39125
+      }
+     },
+     "XLE": {
+      "shares": 4,
+      "avgCost": 62.5361275,
+      "lastPrice": 62.255,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 46.69125
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "AMD",
+      "XLE",
+      "KO",
+      "XOM",
+      "AAPL",
+      "V",
+      "PG",
+      "DIS"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "SPY",
+     "shares": 5.295166,
+     "avgCost": 737.4272864920968,
+     "lastPrice": 736.87
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "SPY",
+     "action": "buy",
+     "shares": 5.295166,
+     "price": 737.238435,
+     "refPrice": 736.87,
+     "fee": 1.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "AMD",
+     "action": "buy",
+     "shares": 1,
+     "price": 474.091927,
+     "refPrice": 473.855,
+     "fee": 1.0,
+     "bucket": "growth"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "XLE",
+     "action": "buy",
+     "shares": 4,
+     "price": 62.286127,
+     "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    }
+   ]
+  },
+  "stop-20": {
+   "label": "Emergency stop at 20%",
+   "why": "Gets out of a falling share sooner. The risk is selling on an ordinary dip and missing the recovery.",
+   "settings": {
+    "picks": 5,
+    "keep": 10,
+    "stop_pct": 20.0
+   },
+   "state": {
+    "cash": 1691.1052850947901,
+    "startingCash": 6508.0,
+    "positions": {
+     "AMD": {
+      "shares": 1,
+      "avgCost": 475.0919275,
+      "lastPrice": 473.855,
+      "bucket": "growth",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 379.084
+      }
+     },
+     "XLE": {
+      "shares": 7,
+      "avgCost": 62.42898464285714,
+      "lastPrice": 62.255,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 49.804
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "AMD",
+      "XLE",
+      "KO",
+      "XOM",
+      "AAPL"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "SPY",
+     "shares": 5.295166,
+     "avgCost": 737.4272864920968,
+     "lastPrice": 736.87
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "SPY",
+     "action": "buy",
+     "shares": 5.295166,
+     "price": 737.238435,
+     "refPrice": 736.87,
+     "fee": 1.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "AMD",
+     "action": "buy",
+     "shares": 1,
+     "price": 474.091927,
+     "refPrice": 473.855,
+     "fee": 1.0,
+     "bucket": "growth"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "XLE",
+     "action": "buy",
+     "shares": 7,
+     "price": 62.286127,
+     "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    }
+   ]
+  },
+  "stop-35": {
+   "label": "Emergency stop at 35%",
+   "why": "Leaves almost everything to the monthly check, for the opposite reason: fewer sales on ordinary dips.",
+   "settings": {
+    "picks": 5,
+    "keep": 10,
+    "stop_pct": 35.0
+   },
+   "state": {
+    "cash": 1691.1052850947901,
+    "startingCash": 6508.0,
+    "positions": {
+     "AMD": {
+      "shares": 1,
+      "avgCost": 475.0919275,
+      "lastPrice": 473.855,
+      "bucket": "growth",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 308.00575
+      }
+     },
+     "XLE": {
+      "shares": 7,
+      "avgCost": 62.42898464285714,
+      "lastPrice": 62.255,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 40.46575
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "AMD",
+      "XLE",
+      "KO",
+      "XOM",
+      "AAPL"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "SPY",
+     "shares": 5.295166,
+     "avgCost": 737.4272864920968,
+     "lastPrice": 736.87
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "SPY",
+     "action": "buy",
+     "shares": 5.295166,
+     "price": 737.238435,
+     "refPrice": 736.87,
+     "fee": 1.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "AMD",
+     "action": "buy",
+     "shares": 1,
+     "price": 474.091927,
+     "refPrice": 473.855,
+     "fee": 1.0,
+     "bucket": "growth"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "XLE",
+     "action": "buy",
+     "shares": 7,
+     "price": 62.286127,
+     "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    }
+   ]
+  },
+  "keep-5": {
+   "label": "Sells anything outside the top 5",
+   "why": "Always holds the current five strongest instead of waiting for a share to leave the top 10. Fresher picks, more trading costs.",
+   "settings": {
+    "picks": 5,
+    "keep": 5,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 1691.1052850947901,
+    "startingCash": 6508.0,
+    "positions": {
+     "AMD": {
+      "shares": 1,
+      "avgCost": 475.0919275,
+      "lastPrice": 473.855,
+      "bucket": "growth",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 355.39125
+      }
+     },
+     "XLE": {
+      "shares": 7,
+      "avgCost": 62.42898464285714,
+      "lastPrice": 62.255,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 46.69125
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "AMD",
+      "XLE",
+      "KO",
+      "XOM",
+      "AAPL"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "SPY",
+     "shares": 5.295166,
+     "avgCost": 737.4272864920968,
+     "lastPrice": 736.87
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "SPY",
+     "action": "buy",
+     "shares": 5.295166,
+     "price": 737.238435,
+     "refPrice": 736.87,
+     "fee": 1.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "AMD",
+     "action": "buy",
+     "shares": 1,
+     "price": 474.091927,
+     "refPrice": 473.855,
+     "fee": 1.0,
+     "bucket": "growth"
+    },
+    {
+     "date": "2026-12-28T15:11:20Z",
+     "ticker": "XLE",
+     "action": "buy",
+     "shares": 7,
+     "price": 62.286127,
+     "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    }
+   ]
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-28",
+   "index": 736.87,
+   "main": 6502.59,
+   "versions": {
+    "control": 6502.59,
+    "picks-3": 6502.44,
+    "picks-8": 6502.69,
+    "stop-20": 6502.59,
+    "stop-35": 6502.59,
+    "keep-5": 6502.59
+   }
+  }
+ ],
+ "errors": []
+}
