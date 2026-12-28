@@ -10,17 +10,9 @@
    "money": 0.3,
    "about": "All in every session, on whichever of its ideas has been working best.",
    "state": {
-    "cash": 40.11983750000013,
+    "cash": 1959.0593875000004,
     "startingCash": 1952.4,
-    "positions": {
-     "TSLA": {
-      "shares": 5,
-      "avgCost": 382.4560325,
-      "lastPrice": 383.77,
-      "bucket": "growth",
-      "openedDate": "2026-12-28"
-     }
-    },
+    "positions": {},
     "brain": {
      "scores": {
       "up-today/1/swap": -0.0029165,
@@ -61,271 +53,127 @@
       "down-week/5/hold": -0.0062472
      },
      "days": 724,
-     "learnedFrom": 107244,
+     "learnedFrom": 107352,
      "pastDays": 724,
      "using": "down-today/1/hold",
      "today": {
-      "up-today/1/swap": -0.001561024158206868,
-      "up-today/1/hold": 0.0033728960643447077,
-      "up-today/3/swap": 0.0008896651838545591,
-      "up-today/3/hold": 0.0022439432819895606,
-      "up-today/5/swap": -0.002094017660780826,
-      "up-today/5/hold": -0.0008730728959791573,
-      "down-today/1/swap": 0.0013354535854397066,
-      "down-today/1/hold": 0.0034474411999850215,
-      "down-today/3/swap": -4.325936975145572e-05,
-      "down-today/3/hold": 0.001311018728383546,
-      "down-today/5/swap": -0.0015723361433996777,
-      "down-today/5/hold": -0.00033930910564088654,
-      "up-hours/1/swap": -0.0037111307056620557,
-      "up-hours/1/hold": -0.0016901859408603873,
-      "up-hours/3/swap": -0.005816066388239401,
-      "up-hours/3/hold": -0.0017532320938343955,
-      "up-hours/5/swap": -0.008841780369509604,
-      "up-hours/5/hold": -0.0027370565455012634,
-      "down-hours/1/swap": 0.005295264781080591,
-      "down-hours/1/hold": 0.007316209545882259,
-      "down-hours/3/swap": -0.001729654541990447,
-      "down-hours/3/hold": 0.002333179752414558,
-      "down-hours/5/swap": -0.006975938583348801,
-      "down-hours/5/hold": -0.0008712147593404589,
-      "up-week/1/swap": -0.0003934031256565575,
-      "up-week/1/hold": -0.0003934031256565575,
-      "up-week/3/swap": -0.0009058757149343792,
-      "up-week/3/hold": -0.0009058757149343792,
-      "up-week/5/swap": -0.0019499526376168391,
-      "up-week/5/hold": -0.0019499526376168391,
-      "down-week/1/swap": 0.001867391608778299,
-      "down-week/1/hold": 0.001867391608778299,
-      "down-week/3/swap": 0.0007208700912496728,
-      "down-week/3/hold": 0.0020751481893846744,
-      "down-week/5/swap": -0.00026409938752667596,
-      "down-week/5/hold": -0.00026409938752667596
+      "up-today/1/swap": -0.0032338765692177984,
+      "up-today/1/hold": 0.0017000436533337773,
+      "up-today/3/swap": 0.0016834054107267358,
+      "up-today/3/hold": 9.550591086527997e-05,
+      "up-today/5/swap": -0.003203093317903757,
+      "up-today/5/hold": -0.004132868060649171,
+      "down-today/1/swap": 0.004343982690073233,
+      "down-today/1/hold": 0.003505850681769579,
+      "down-today/3/swap": 0.0003949094497940125,
+      "down-today/3/hold": 0.0031176698306158,
+      "down-today/5/swap": -0.0005135341064255107,
+      "down-today/5/hold": 0.0007194929313332804,
+      "up-hours/1/swap": 0.001701516500358879,
+      "up-hours/1/hold": -0.002982770250948808,
+      "up-hours/3/swap": -0.0023734283491605498,
+      "up-hours/3/hold": -0.0005990769155123613,
+      "up-hours/5/swap": -0.009223629152399989,
+      "up-hours/5/hold": -0.004053653002518651,
+      "down-hours/1/swap": 0.007416176204524059,
+      "down-hours/1/hold": 0.012728856751903194,
+      "down-hours/3/swap": -0.002907612803668881,
+      "down-hours/3/hold": 0.0018367724800256568,
+      "down-hours/5/swap": -0.009617673277901627,
+      "down-hours/5/hold": -0.0028950535719396847,
+      "up-week/1/swap": 0.0009137972323040205,
+      "up-week/1/hold": 0.0009137972323040205,
+      "up-week/3/swap": -0.0027373616450833754,
+      "up-week/3/hold": -0.0027373616450833754,
+      "up-week/5/swap": -0.0045265372163084535,
+      "up-week/5/hold": -0.0045265372163084535,
+      "down-week/1/swap": 0.007280038814799232,
+      "down-week/1/hold": 0.007280038814799232,
+      "down-week/3/swap": 0.0025275211934819262,
+      "down-week/3/hold": 0.006664426093508121,
+      "down-week/5/swap": 0.002627022188436105,
+      "down-week/5/hold": 0.002627022188436105
      },
      "held": {
-      "up-today/1/swap": {
-       "KO": 95.035
-      },
-      "up-today/1/hold": {
-       "KO": 95.035
-      },
-      "up-today/3/swap": {
-       "KO": 95.035,
-       "UNH": 353.8,
-       "INTC": 57.454
-      },
-      "up-today/3/hold": {
-       "KO": 95.035,
-       "UNH": 353.8,
-       "XOM": 161.1
-      },
-      "up-today/5/swap": {
-       "KO": 95.035,
-       "UNH": 353.8,
-       "INTC": 57.454,
-       "XOM": 161.1,
-       "XLE": 62.235
-      },
-      "up-today/5/hold": {
-       "KO": 95.035,
-       "UNH": 353.8,
-       "XOM": 161.1,
-       "XLE": 62.235,
-       "PEP": 142.07
-      },
-      "down-today/1/swap": {
-       "ORCL": 116.96
-      },
-      "down-today/1/hold": {
-       "TSLA": 383.77
-      },
-      "down-today/3/swap": {
-       "ORCL": 116.96,
-       "TSLA": 383.77,
-       "NFLX": 64.735
-      },
-      "down-today/3/hold": {
-       "TSLA": 383.77,
-       "ORCL": 116.96,
-       "AMD": 475.198
-      },
-      "down-today/5/swap": {
-       "ORCL": 116.96,
-       "NFLX": 64.735,
-       "CRM": 154.91,
-       "NVDA": 140.51,
-       "GOOGL": 290.382
-      },
-      "down-today/5/hold": {
-       "ORCL": 116.96,
-       "GOOGL": 290.382,
-       "NVDA": 140.51,
-       "NFLX": 64.735,
-       "CRM": 154.91
-      },
-      "up-hours/1/swap": {
-       "AMD": 475.198
-      },
-      "up-hours/1/hold": {
-       "UNH": 353.8
-      },
-      "up-hours/3/swap": {
-       "AMD": 475.198,
-       "INTC": 57.454,
-       "GOOGL": 290.382
-      },
-      "up-hours/3/hold": {
-       "UNH": 353.8,
-       "KO": 95.035,
-       "NVDA": 140.51
-      },
-      "up-hours/5/swap": {
-       "INTC": 57.454,
-       "GOOGL": 290.382,
-       "ORCL": 116.96,
-       "ADBE": 208.14,
-       "XLK": 166.6
-      },
-      "up-hours/5/hold": {
-       "UNH": 353.8,
-       "KO": 95.035,
-       "NVDA": 140.51,
-       "DIS": 135.49,
-       "XOM": 161.1
-      },
-      "down-hours/1/swap": {
-       "CRM": 154.91
-      },
-      "down-hours/1/hold": {
-       "AMD": 475.198
-      },
-      "down-hours/3/swap": {
-       "CRM": 154.91,
-       "MSFT": 464.69,
-       "V": 447.11
-      },
-      "down-hours/3/hold": {
-       "AMD": 475.198,
-       "ADBE": 208.14,
-       "HD": 331.61
-      },
-      "down-hours/5/swap": {
-       "CRM": 154.91,
-       "PG": 175.8,
-       "XLE": 62.235,
-       "PEP": 142.07,
-       "UNH": 353.8
-      },
-      "down-hours/5/hold": {
-       "ADBE": 208.14,
-       "HD": 331.61,
-       "AMZN": 273.87,
-       "XLK": 166.6,
-       "ORCL": 116.96
-      },
-      "up-week/1/swap": {
-       "NFLX": 64.735
-      },
-      "up-week/1/hold": {
-       "NFLX": 64.735
-      },
-      "up-week/3/swap": {
-       "NFLX": 64.735,
-       "DIS": 135.49,
-       "V": 447.11
-      },
-      "up-week/3/hold": {
-       "NFLX": 64.735,
-       "DIS": 135.49,
-       "V": 447.11
-      },
-      "up-week/5/swap": {
-       "NFLX": 64.735,
-       "DIS": 135.49,
-       "XOM": 161.1,
-       "XLE": 62.235,
-       "AMZN": 273.87
-      },
-      "up-week/5/hold": {
-       "NFLX": 64.735,
-       "DIS": 135.49,
-       "XOM": 161.1,
-       "XLE": 62.235,
-       "AMZN": 273.87
-      },
-      "down-week/1/swap": {
-       "AMD": 475.198
-      },
-      "down-week/1/hold": {
-       "AMD": 475.198
-      },
-      "down-week/3/swap": {
-       "AMD": 475.198,
-       "ORCL": 116.96,
-       "TSLA": 383.77
-      },
-      "down-week/3/hold": {
-       "AMD": 475.198,
-       "ORCL": 116.96,
-       "INTC": 57.454
-      },
-      "down-week/5/swap": {
-       "ORCL": 116.96,
-       "INTC": 57.454,
-       "CRM": 154.91,
-       "XLK": 166.6,
-       "NVDA": 140.51
-      },
-      "down-week/5/hold": {
-       "ORCL": 116.96,
-       "INTC": 57.454,
-       "CRM": 154.91,
-       "XLK": 166.6,
-       "NVDA": 140.51
-      }
+      "up-today/1/swap": {},
+      "up-today/1/hold": {},
+      "up-today/3/swap": {},
+      "up-today/3/hold": {},
+      "up-today/5/swap": {},
+      "up-today/5/hold": {},
+      "down-today/1/swap": {},
+      "down-today/1/hold": {},
+      "down-today/3/swap": {},
+      "down-today/3/hold": {},
+      "down-today/5/swap": {},
+      "down-today/5/hold": {},
+      "up-hours/1/swap": {},
+      "up-hours/1/hold": {},
+      "up-hours/3/swap": {},
+      "up-hours/3/hold": {},
+      "up-hours/5/swap": {},
+      "up-hours/5/hold": {},
+      "down-hours/1/swap": {},
+      "down-hours/1/hold": {},
+      "down-hours/3/swap": {},
+      "down-hours/3/hold": {},
+      "down-hours/5/swap": {},
+      "down-hours/5/hold": {},
+      "up-week/1/swap": {},
+      "up-week/1/hold": {},
+      "up-week/3/swap": {},
+      "up-week/3/hold": {},
+      "up-week/5/swap": {},
+      "up-week/5/hold": {},
+      "down-week/1/swap": {},
+      "down-week/1/hold": {},
+      "down-week/3/swap": {},
+      "down-week/3/hold": {},
+      "down-week/5/swap": {},
+      "down-week/5/hold": {}
      },
      "last": {
-      "GOOGL": 290.382,
-      "AMZN": 273.87,
-      "NVDA": 140.51,
-      "META": 729.93,
-      "TSLA": 383.77,
-      "AVGO": 399.84,
-      "ADBE": 208.14,
-      "CRM": 154.91,
-      "AMD": 475.198,
-      "NFLX": 64.735,
-      "ORCL": 116.96,
-      "QQQ": 676.91,
-      "XLK": 166.6,
-      "AAPL": 344.32,
-      "MSFT": 464.69,
-      "JPM": 311.19,
-      "V": 447.11,
-      "UNH": 353.8,
-      "XOM": 161.1,
-      "LLY": 1348.55,
-      "COST": 1055.34,
-      "HD": 331.61,
-      "PG": 175.8,
-      "KO": 95.035,
-      "PEP": 142.07,
-      "INTC": 57.454,
-      "DIS": 135.49,
-      "SPY": 737.775,
-      "VTI": 363.595,
-      "XLF": 56.0,
-      "XLE": 62.235
+      "GOOGL": 290.55,
+      "AMZN": 273.95,
+      "NVDA": 141.985,
+      "META": 729.325,
+      "TSLA": 384.18,
+      "AVGO": 401.19,
+      "ADBE": 207.45,
+      "CRM": 155.395,
+      "AMD": 478.25,
+      "NFLX": 64.885,
+      "ORCL": 117.43,
+      "QQQ": 678.05,
+      "XLK": 167.04,
+      "AAPL": 344.42,
+      "MSFT": 464.537,
+      "JPM": 311.27,
+      "V": 447.0,
+      "UNH": 353.7,
+      "XOM": 161.195,
+      "LLY": 1349.46,
+      "COST": 1055.995,
+      "HD": 332.105,
+      "PG": 175.78,
+      "KO": 94.972,
+      "PEP": 141.88,
+      "INTC": 57.995,
+      "DIS": 135.29,
+      "SPY": 738.63,
+      "VTI": 363.985,
+      "XLF": 56.015,
+      "XLE": 62.275
      },
      "day": "2026-12-28",
      "diary": []
     }
    },
    "totals": {
-    "trades": 1,
-    "sells": 0,
-    "wins": 0,
-    "costs": 1.96
+    "trades": 2,
+    "sells": 1,
+    "wins": 1,
+    "costs": 3.92
    },
    "trades": [
     {
@@ -335,6 +183,15 @@
      "shares": 5,
      "price": 382.256033,
      "fee": 1.0
+    },
+    {
+     "date": "2026-12-28T20:11:00Z",
+     "ticker": "TSLA",
+     "action": "sell",
+     "shares": 5,
+     "price": 383.98791,
+     "fee": 1.0,
+     "realizedPnL": 6.66
     }
    ],
    "learned": {
@@ -376,7 +233,7 @@
     ],
     "days": 724,
     "pastDays": 724,
-    "learnedFrom": 107244,
+    "learnedFrom": 107352,
     "diary": []
    }
   },
@@ -392,7 +249,7 @@
      "ticker": "SPY",
      "shares": 3.525483,
      "avgCost": 738.4848157877997,
-     "lastPrice": 737.775
+     "lastPrice": 738.63
     }
    },
    "totals": {
@@ -424,12 +281,12 @@
  "history": [
   {
    "date": "2026-12-28",
-   "index": 737.775,
-   "main": 6505.22,
-   "daytrader": 1958.97,
-   "cautious": 6505.5
+   "index": 738.63,
+   "main": 6513.11,
+   "daytrader": 1959.06,
+   "cautious": 6508.51
   }
  ],
  "errors": [],
- "lastUpdated": "2026-12-28T19:11:21Z"
+ "lastUpdated": "2026-12-28T20:11:00Z"
 }
