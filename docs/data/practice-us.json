@@ -15,13 +15,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1691.1052850947901,
+    "cash": 986.5641900947902,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 473.855,
+      "lastPrice": 471.273,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -32,12 +32,34 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.255,
+      "lastPrice": 62.305,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 46.69125
+      }
+     },
+     "KO": {
+      "shares": 4,
+      "avgCost": 95.3125075,
+      "lastPrice": 95.015,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 71.26125
+      }
+     },
+     "XOM": {
+      "shares": 2,
+      "avgCost": 161.6455325,
+      "lastPrice": 161.065,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 120.79875
       }
      }
     },
@@ -58,7 +80,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 736.87
+     "lastPrice": 737.24
     }
    },
    "trades": [
@@ -91,6 +113,26 @@
      "refPrice": 62.255,
      "fee": 1.0,
      "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "KO",
+     "action": "buy",
+     "shares": 4,
+     "price": 95.062507,
+     "refPrice": 95.015,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "XOM",
+     "action": "buy",
+     "shares": 2,
+     "price": 161.145533,
+     "refPrice": 161.065,
+     "fee": 1.0,
+     "bucket": "core"
     }
    ]
   },
@@ -103,13 +145,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1379.67464759479,
+    "cash": 713.2370950947901,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 473.855,
+      "lastPrice": 471.273,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -120,12 +162,23 @@
      "XLE": {
       "shares": 12,
       "avgCost": 62.369460833333335,
-      "lastPrice": 62.255,
+      "lastPrice": 62.305,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 46.69125
+      }
+     },
+     "KO": {
+      "shares": 7,
+      "avgCost": 95.20536464285713,
+      "lastPrice": 95.015,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 71.26125
       }
      }
     },
@@ -144,7 +197,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 736.87
+     "lastPrice": 737.24
     }
    },
    "trades": [
@@ -177,6 +230,16 @@
      "refPrice": 62.255,
      "fee": 1.0,
      "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "KO",
+     "action": "buy",
+     "shares": 7,
+     "price": 95.062507,
+     "refPrice": 95.015,
+     "fee": 1.0,
+     "bucket": "core"
     }
    ]
   },
@@ -189,13 +252,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1877.96366759479,
+    "cash": 1524.69312009479,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 473.855,
+      "lastPrice": 471.273,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -206,12 +269,34 @@
      "XLE": {
       "shares": 4,
       "avgCost": 62.5361275,
-      "lastPrice": 62.255,
+      "lastPrice": 62.305,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 46.69125
+      }
+     },
+     "KO": {
+      "shares": 2,
+      "avgCost": 95.5625075,
+      "lastPrice": 95.015,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 71.26125
+      }
+     },
+     "XOM": {
+      "shares": 1,
+      "avgCost": 162.1455325,
+      "lastPrice": 161.065,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 120.79875
       }
      }
     },
@@ -235,7 +320,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 736.87
+     "lastPrice": 737.24
     }
    },
    "trades": [
@@ -268,6 +353,26 @@
      "refPrice": 62.255,
      "fee": 1.0,
      "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "KO",
+     "action": "buy",
+     "shares": 2,
+     "price": 95.062507,
+     "refPrice": 95.015,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "XOM",
+     "action": "buy",
+     "shares": 1,
+     "price": 161.145533,
+     "refPrice": 161.065,
+     "fee": 1.0,
+     "bucket": "core"
     }
    ]
   },
@@ -280,13 +385,13 @@
     "stop_pct": 20.0
    },
    "state": {
-    "cash": 1691.1052850947901,
+    "cash": 986.5641900947902,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 473.855,
+      "lastPrice": 471.273,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -297,12 +402,34 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.255,
+      "lastPrice": 62.305,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 49.804
+      }
+     },
+     "KO": {
+      "shares": 4,
+      "avgCost": 95.3125075,
+      "lastPrice": 95.015,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 76.012
+      }
+     },
+     "XOM": {
+      "shares": 2,
+      "avgCost": 161.6455325,
+      "lastPrice": 161.065,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 128.852
       }
      }
     },
@@ -323,7 +450,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 736.87
+     "lastPrice": 737.24
     }
    },
    "trades": [
@@ -354,6 +481,26 @@
      "shares": 7,
      "price": 62.286127,
      "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "KO",
+     "action": "buy",
+     "shares": 4,
+     "price": 95.062507,
+     "refPrice": 95.015,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "XOM",
+     "action": "buy",
+     "shares": 2,
+     "price": 161.145533,
+     "refPrice": 161.065,
      "fee": 1.0,
      "bucket": "core"
     }
@@ -368,13 +515,13 @@
     "stop_pct": 35.0
    },
    "state": {
-    "cash": 1691.1052850947901,
+    "cash": 986.5641900947902,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 473.855,
+      "lastPrice": 471.273,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -385,12 +532,34 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.255,
+      "lastPrice": 62.305,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 40.46575
+      }
+     },
+     "KO": {
+      "shares": 4,
+      "avgCost": 95.3125075,
+      "lastPrice": 95.015,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 61.75975
+      }
+     },
+     "XOM": {
+      "shares": 2,
+      "avgCost": 161.6455325,
+      "lastPrice": 161.065,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 104.69225
       }
      }
     },
@@ -411,7 +580,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 736.87
+     "lastPrice": 737.24
     }
    },
    "trades": [
@@ -442,6 +611,26 @@
      "shares": 7,
      "price": 62.286127,
      "refPrice": 62.255,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "KO",
+     "action": "buy",
+     "shares": 4,
+     "price": 95.062507,
+     "refPrice": 95.015,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "XOM",
+     "action": "buy",
+     "shares": 2,
+     "price": 161.145533,
+     "refPrice": 161.065,
      "fee": 1.0,
      "bucket": "core"
     }
@@ -456,13 +645,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1691.1052850947901,
+    "cash": 986.5641900947902,
     "startingCash": 6508.0,
     "positions": {
      "AMD": {
       "shares": 1,
       "avgCost": 475.0919275,
-      "lastPrice": 473.855,
+      "lastPrice": 471.273,
       "bucket": "growth",
       "openedDate": "2026-12-28",
       "plan": {
@@ -473,12 +662,34 @@
      "XLE": {
       "shares": 7,
       "avgCost": 62.42898464285714,
-      "lastPrice": 62.255,
+      "lastPrice": 62.305,
       "bucket": "core",
       "openedDate": "2026-12-28",
       "plan": {
        "kind": "strength",
        "stop": 46.69125
+      }
+     },
+     "KO": {
+      "shares": 4,
+      "avgCost": 95.3125075,
+      "lastPrice": 95.015,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 71.26125
+      }
+     },
+     "XOM": {
+      "shares": 2,
+      "avgCost": 161.6455325,
+      "lastPrice": 161.065,
+      "bucket": "core",
+      "openedDate": "2026-12-28",
+      "plan": {
+       "kind": "strength",
+       "stop": 120.79875
       }
      }
     },
@@ -499,7 +710,7 @@
      "ticker": "SPY",
      "shares": 5.295166,
      "avgCost": 737.4272864920968,
-     "lastPrice": 736.87
+     "lastPrice": 737.24
     }
    },
    "trades": [
@@ -532,6 +743,26 @@
      "refPrice": 62.255,
      "fee": 1.0,
      "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "KO",
+     "action": "buy",
+     "shares": 4,
+     "price": 95.062507,
+     "refPrice": 95.015,
+     "fee": 1.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-28T17:11:11Z",
+     "ticker": "XOM",
+     "action": "buy",
+     "shares": 2,
+     "price": 161.145533,
+     "refPrice": 161.065,
+     "fee": 1.0,
+     "bucket": "core"
     }
    ]
   }
@@ -539,15 +770,15 @@
  "history": [
   {
    "date": "2026-12-28",
-   "index": 736.87,
-   "main": 6502.59,
+   "index": 737.24,
+   "main": 6499.97,
    "versions": {
-    "control": 6502.59,
-    "picks-3": 6502.44,
-    "picks-8": 6502.69,
-    "stop-20": 6502.59,
-    "stop-35": 6502.59,
-    "keep-5": 6502.59
+    "control": 6499.97,
+    "picks-3": 6501.08,
+    "picks-8": 6500.09,
+    "stop-20": 6499.97,
+    "stop-35": 6499.97,
+    "keep-5": 6499.97
    }
   }
  ],

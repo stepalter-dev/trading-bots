@@ -1,12 +1,12 @@
 {
  "state": {
-  "cash": 1691.1052850947901,
+  "cash": 986.5641900947902,
   "startingCash": 6508.0,
   "positions": {
    "AMD": {
     "shares": 1,
     "avgCost": 475.0919275,
-    "lastPrice": 473.855,
+    "lastPrice": 471.273,
     "bucket": "growth",
     "openedDate": "2026-12-28",
     "plan": {
@@ -17,19 +17,41 @@
    "XLE": {
     "shares": 7,
     "avgCost": 62.42898464285714,
-    "lastPrice": 62.255,
+    "lastPrice": 62.305,
     "bucket": "core",
     "openedDate": "2026-12-28",
     "plan": {
      "kind": "strength",
      "stop": 46.69125
     }
+   },
+   "KO": {
+    "shares": 4,
+    "avgCost": 95.3125075,
+    "lastPrice": 95.015,
+    "bucket": "core",
+    "openedDate": "2026-12-28",
+    "plan": {
+     "kind": "strength",
+     "stop": 71.26125
+    }
+   },
+   "XOM": {
+    "shares": 2,
+    "avgCost": 161.6455325,
+    "lastPrice": 161.065,
+    "bucket": "core",
+    "openedDate": "2026-12-28",
+    "plan": {
+     "kind": "strength",
+     "stop": 120.79875
+    }
    }
   },
   "freshStart": "2026-12-28",
   "dataFeedFailures": 0,
   "dataFeedAlert": null,
-  "lastRunNotes": "Checked AMD, XLE, KO, XOM, and AAPL for serious confirmed problems. AMD faces a November short-seller report (Hunterbrook) alleging China export violations, which AMD denies, plus a law firm 'investigation' announcement - allegations, not confirmed fraud, so not a veto. No trading halts, insolvency, or confirmed fraud found for any of the five; proceeding with all buys as scheduled.",
+  "lastRunNotes": "No confirmed serious problems (fraud, insolvency, trading halt, or fixed-price takeover) found for KO, XOM, or AAPL. KO had routine leadership changes (new CEO transition, Howard Buffett rejoining the board) and a minor price dip on tepid revenue outlook; XOM and AAPL show only normal market moves and analyst commentary. Proceeding with all three buys, no vetoes.",
   "strength": {
    "month": "2026-12",
    "picks": [
@@ -47,20 +69,20 @@
    "ticker": "SPY",
    "shares": 5.295166,
    "avgCost": 737.4272864920968,
-   "lastPrice": 736.87
+   "lastPrice": 737.24
   },
-  "lastUpdated": "2026-12-28T15:11:20Z"
+  "lastUpdated": "2026-12-28T17:11:11Z"
  },
  "nav_history": [
   {
    "date": "2026-12-28",
-   "nav": 6502.59,
-   "cash": 1691.11,
-   "positionsValue": 4811.49,
-   "benchmarkNav": 6508.0,
-   "benchmarkClose": 736.87,
-   "growthValue": 473.86,
-   "coreValue": 435.79,
+   "nav": 6499.97,
+   "cash": 986.56,
+   "positionsValue": 5513.41,
+   "benchmarkNav": 6511.27,
+   "benchmarkClose": 737.24,
+   "growthValue": 471.27,
+   "coreValue": 1138.32,
    "daytradeValue": 0.0
   }
  ],
@@ -111,6 +133,40 @@
    },
    "horizon": "Checked at the start of each month",
    "rationale": "One of this month's strongest: number 2 for 12-month strength and above its 200-day average."
+  },
+  {
+   "id": "2026-12-28-KO-s63496",
+   "ticker": "KO",
+   "action": "buy",
+   "shares": 4,
+   "price": 95.062507,
+   "refPrice": 95.015,
+   "fee": 1.0,
+   "date": "2026-12-28T17:11:11Z",
+   "bucket": "core",
+   "plan": {
+    "kind": "strength",
+    "stop": 71.26125
+   },
+   "horizon": "Checked at the start of each month",
+   "rationale": "One of this month's strongest: number 3 for 12-month strength and above its 200-day average."
+  },
+  {
+   "id": "2026-12-28-XOM-oewzep",
+   "ticker": "XOM",
+   "action": "buy",
+   "shares": 2,
+   "price": 161.145533,
+   "refPrice": 161.065,
+   "fee": 1.0,
+   "date": "2026-12-28T17:11:11Z",
+   "bucket": "core",
+   "plan": {
+    "kind": "strength",
+    "stop": 120.79875
+   },
+   "horizon": "Checked at the start of each month",
+   "rationale": "One of this month's strongest: number 4 for 12-month strength and above its 200-day average."
   }
  ],
  "journal": [],
