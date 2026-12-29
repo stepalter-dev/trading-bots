@@ -21,7 +21,7 @@
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.65,
+      "lastPrice": 9.64,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -32,7 +32,7 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.37,
+      "lastPrice": 51.315,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
@@ -54,7 +54,7 @@
      "WDS.AX": {
       "shares": 20,
       "avgCost": 33.511548,
-      "lastPrice": 33.295,
+      "lastPrice": 33.28,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -80,7 +80,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.42
+     "lastPrice": 81.37
     }
    },
    "trades": [
@@ -151,7 +151,7 @@
      "STO.AX": {
       "shares": 120,
       "avgCost": 9.737743999999998,
-      "lastPrice": 9.65,
+      "lastPrice": 9.64,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -162,7 +162,7 @@
      "CPU.AX": {
       "shares": 22,
       "avgCost": 51.703839272727265,
-      "lastPrice": 51.37,
+      "lastPrice": 51.315,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
@@ -197,7 +197,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.42
+     "lastPrice": 81.37
     }
    },
    "trades": [
@@ -252,13 +252,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1429.383971488288,
+    "cash": 991.713911488288,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 45,
       "avgCost": 9.821077333333333,
-      "lastPrice": 9.65,
+      "lastPrice": 9.64,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -269,7 +269,7 @@
      "CPU.AX": {
       "shares": 8,
       "avgCost": 52.181112,
-      "lastPrice": 51.37,
+      "lastPrice": 51.315,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
@@ -291,7 +291,7 @@
      "WDS.AX": {
       "shares": 13,
       "avgCost": 33.67308646153846,
-      "lastPrice": 33.295,
+      "lastPrice": 33.28,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -302,7 +302,7 @@
      "SUN.AX": {
       "shares": 19,
       "avgCost": 22.303365473684206,
-      "lastPrice": 21.97,
+      "lastPrice": 21.95,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -313,12 +313,23 @@
      "TNE.AX": {
       "shares": 13,
       "avgCost": 33.412878461538455,
-      "lastPrice": 32.925,
+      "lastPrice": 32.955,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 24.69375
+      }
+     },
+     "IAG.AX": {
+      "shares": 45,
+      "avgCost": 9.726001333333333,
+      "lastPrice": 9.585,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 7.18875
       }
      }
     },
@@ -342,7 +353,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.42
+     "lastPrice": 81.37
     }
    },
    "trades": [
@@ -415,6 +426,16 @@
      "refPrice": 32.925,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T04:11:11Z",
+     "ticker": "IAG.AX",
+     "action": "buy",
+     "shares": 45,
+     "price": 9.592668,
+     "refPrice": 9.585,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   },
@@ -433,7 +454,7 @@
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.65,
+      "lastPrice": 9.64,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -444,7 +465,7 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.37,
+      "lastPrice": 51.315,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
@@ -466,7 +487,7 @@
      "WDS.AX": {
       "shares": 20,
       "avgCost": 33.511548,
-      "lastPrice": 33.295,
+      "lastPrice": 33.28,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -492,7 +513,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.42
+     "lastPrice": 81.37
     }
    },
    "trades": [
@@ -563,7 +584,7 @@
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.65,
+      "lastPrice": 9.64,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -574,7 +595,7 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.37,
+      "lastPrice": 51.315,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
@@ -596,7 +617,7 @@
      "WDS.AX": {
       "shares": 20,
       "avgCost": 33.511548,
-      "lastPrice": 33.295,
+      "lastPrice": 33.28,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -622,7 +643,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.42
+     "lastPrice": 81.37
     }
    },
    "trades": [
@@ -693,7 +714,7 @@
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.65,
+      "lastPrice": 9.64,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -704,7 +725,7 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.37,
+      "lastPrice": 51.315,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
@@ -726,7 +747,7 @@
      "WDS.AX": {
       "shares": 20,
       "avgCost": 33.511548,
-      "lastPrice": 33.295,
+      "lastPrice": 33.28,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -752,7 +773,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.42
+     "lastPrice": 81.37
     }
    },
    "trades": [
@@ -812,15 +833,15 @@
  "history": [
   {
    "date": "2026-12-29",
-   "index": 81.42,
-   "main": 9954.19,
+   "index": 81.37,
+   "main": 9948.78,
    "versions": {
-    "control": 9954.19,
-    "picks-3": 9957.94,
-    "picks-8": 9941.25,
-    "stop-20": 9954.19,
-    "stop-35": 9954.19,
-    "keep-5": 9954.19
+    "control": 9948.78,
+    "picks-3": 9951.86,
+    "picks-8": 9930.16,
+    "stop-20": 9948.78,
+    "stop-35": 9948.78,
+    "keep-5": 9948.78
    }
   }
  ],
