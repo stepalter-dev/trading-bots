@@ -6,7 +6,7 @@
    "AMD": {
     "shares": 1,
     "avgCost": 475.0919275,
-    "lastPrice": 477.48,
+    "lastPrice": 475.96,
     "bucket": "growth",
     "openedDate": "2026-12-28",
     "plan": {
@@ -17,7 +17,7 @@
    "XLE": {
     "shares": 7,
     "avgCost": 62.42898464285714,
-    "lastPrice": 62.939,
+    "lastPrice": 63.0,
     "bucket": "core",
     "openedDate": "2026-12-28",
     "plan": {
@@ -28,7 +28,7 @@
    "KO": {
     "shares": 4,
     "avgCost": 95.3125075,
-    "lastPrice": 94.63,
+    "lastPrice": 94.715,
     "bucket": "core",
     "openedDate": "2026-12-28",
     "plan": {
@@ -39,7 +39,7 @@
    "XOM": {
     "shares": 2,
     "avgCost": 161.6455325,
-    "lastPrice": 162.97,
+    "lastPrice": 163.05,
     "bucket": "core",
     "openedDate": "2026-12-28",
     "plan": {
@@ -50,7 +50,7 @@
    "AAPL": {
     "shares": 1,
     "avgCost": 345.49215999999996,
-    "lastPrice": 343.25,
+    "lastPrice": 343.64,
     "bucket": "core",
     "openedDate": "2026-12-28",
     "plan": {
@@ -62,7 +62,7 @@
   "freshStart": "2026-12-28",
   "dataFeedFailures": 0,
   "dataFeedAlert": null,
-  "lastRunNotes": "Nothing is waiting to be bought this month, so no news research was needed. Holdings (AMD, XLE, KO, XOM, AAPL) are unchanged; the fund is essentially flat versus the S&P 500 with no closed trades yet to evaluate.",
+  "lastRunNotes": "No new names are waiting to be bought this cycle, so no veto research was needed. All 5 held positions (AMD, XLE, KO, XOM, AAPL) continue unchanged under the fixed monthly-pick rules.",
   "strength": {
    "month": "2026-12",
    "picks": [
@@ -80,9 +80,9 @@
    "ticker": "SPY",
    "shares": 5.295166,
    "avgCost": 737.4272864920968,
-   "lastPrice": 735.83
+   "lastPrice": 735.48
   },
-  "lastUpdated": "2026-12-29T17:11:13Z"
+  "lastUpdated": "2026-12-29T19:11:07Z"
  },
  "nav_history": [
   {
@@ -98,13 +98,13 @@
   },
   {
    "date": "2026-12-29",
-   "nav": 6503.18,
+   "nav": 6501.12,
    "cash": 641.07,
-   "positionsValue": 5862.1,
-   "benchmarkNav": 6498.82,
-   "benchmarkClose": 735.83,
-   "growthValue": 477.48,
-   "coreValue": 1488.28,
+   "positionsValue": 5860.05,
+   "benchmarkNav": 6495.73,
+   "benchmarkClose": 735.48,
+   "growthValue": 475.96,
+   "coreValue": 1489.6,
    "daytradeValue": 0.0
   }
  ],
