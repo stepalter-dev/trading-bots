@@ -1,0 +1,555 @@
+{
+ "about": "Practice versions of the share rules. Pretend money. They never affect the main bot. See bot/practice.py.",
+ "start": "2026-12-29",
+ "startedLate": false,
+ "startingCash": 10000.0,
+ "mainStart": 10000.0,
+ "indexStart": 81.58,
+ "versions": {
+  "control": {
+   "label": "Same rules, no news hold-backs",
+   "why": "The like-for-like yardstick: the only thing a version changes against it is its one setting.",
+   "settings": {
+    "picks": 5,
+    "keep": 10,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 2621.878019488288,
+    "startingCash": 10000.0,
+    "positions": {
+     "STO.AX": {
+      "shares": 72,
+      "avgCost": 9.77107733333333,
+      "lastPrice": 9.68,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 7.26
+      }
+     },
+     "CPU.AX": {
+      "shares": 13,
+      "avgCost": 51.892650461538466,
+      "lastPrice": 51.39,
+      "bucket": "growth",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 38.5425
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "STO.AX",
+      "CPU.AX",
+      "QBE.AX",
+      "WDS.AX",
+      "BHP.AX"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "STW.AX",
+     "shares": 73.415158,
+     "avgCost": 81.72699099158395,
+     "lastPrice": 81.58
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STW.AX",
+     "action": "buy",
+     "shares": 73.415158,
+     "price": 81.645264,
+     "refPrice": 81.58,
+     "fee": 6.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STO.AX",
+     "action": "buy",
+     "shares": 72,
+     "price": 9.687744,
+     "refPrice": 9.68,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "CPU.AX",
+     "action": "buy",
+     "shares": 13,
+     "price": 51.431112,
+     "refPrice": 51.39,
+     "fee": 6.0,
+     "bucket": "growth"
+    }
+   ]
+  },
+  "picks-3": {
+   "label": "Holds 3 shares",
+   "why": "If strength really carries on, the very strongest few should do best. The risk is one bad share hurting more.",
+   "settings": {
+    "picks": 3,
+    "keep": 10,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 1693.986299488288,
+    "startingCash": 10000.0,
+    "positions": {
+     "STO.AX": {
+      "shares": 120,
+      "avgCost": 9.737743999999998,
+      "lastPrice": 9.68,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 7.26
+      }
+     },
+     "CPU.AX": {
+      "shares": 22,
+      "avgCost": 51.703839272727265,
+      "lastPrice": 51.39,
+      "bucket": "growth",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 38.5425
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "STO.AX",
+      "CPU.AX",
+      "QBE.AX"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "STW.AX",
+     "shares": 73.415158,
+     "avgCost": 81.72699099158395,
+     "lastPrice": 81.58
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STW.AX",
+     "action": "buy",
+     "shares": 73.415158,
+     "price": 81.645264,
+     "refPrice": 81.58,
+     "fee": 6.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STO.AX",
+     "action": "buy",
+     "shares": 120,
+     "price": 9.687744,
+     "refPrice": 9.68,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "CPU.AX",
+     "action": "buy",
+     "shares": 22,
+     "price": 51.431112,
+     "refPrice": 51.39,
+     "fee": 6.0,
+     "bucket": "growth"
+    }
+   ]
+  },
+  "picks-8": {
+   "label": "Holds 8 shares",
+   "why": "Spreads the same money wider, so one bad share hurts less. Costs more in minimum fees and dilutes the strongest.",
+   "settings": {
+    "picks": 8,
+    "keep": 10,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 3140.602667488288,
+    "startingCash": 10000.0,
+    "positions": {
+     "STO.AX": {
+      "shares": 45,
+      "avgCost": 9.821077333333333,
+      "lastPrice": 9.68,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 7.26
+      }
+     },
+     "CPU.AX": {
+      "shares": 8,
+      "avgCost": 52.181112,
+      "lastPrice": 51.39,
+      "bucket": "growth",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 38.5425
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "STO.AX",
+      "CPU.AX",
+      "QBE.AX",
+      "WDS.AX",
+      "BHP.AX",
+      "SUN.AX",
+      "TNE.AX",
+      "IAG.AX"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "STW.AX",
+     "shares": 73.415158,
+     "avgCost": 81.72699099158395,
+     "lastPrice": 81.58
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STW.AX",
+     "action": "buy",
+     "shares": 73.415158,
+     "price": 81.645264,
+     "refPrice": 81.58,
+     "fee": 6.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STO.AX",
+     "action": "buy",
+     "shares": 45,
+     "price": 9.687744,
+     "refPrice": 9.68,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "CPU.AX",
+     "action": "buy",
+     "shares": 8,
+     "price": 51.431112,
+     "refPrice": 51.39,
+     "fee": 6.0,
+     "bucket": "growth"
+    }
+   ]
+  },
+  "stop-20": {
+   "label": "Emergency stop at 20%",
+   "why": "Gets out of a falling share sooner. The risk is selling on an ordinary dip and missing the recovery.",
+   "settings": {
+    "picks": 5,
+    "keep": 10,
+    "stop_pct": 20.0
+   },
+   "state": {
+    "cash": 2621.878019488288,
+    "startingCash": 10000.0,
+    "positions": {
+     "STO.AX": {
+      "shares": 72,
+      "avgCost": 9.77107733333333,
+      "lastPrice": 9.68,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 7.744
+      }
+     },
+     "CPU.AX": {
+      "shares": 13,
+      "avgCost": 51.892650461538466,
+      "lastPrice": 51.39,
+      "bucket": "growth",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 41.112
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "STO.AX",
+      "CPU.AX",
+      "QBE.AX",
+      "WDS.AX",
+      "BHP.AX"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "STW.AX",
+     "shares": 73.415158,
+     "avgCost": 81.72699099158395,
+     "lastPrice": 81.58
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STW.AX",
+     "action": "buy",
+     "shares": 73.415158,
+     "price": 81.645264,
+     "refPrice": 81.58,
+     "fee": 6.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STO.AX",
+     "action": "buy",
+     "shares": 72,
+     "price": 9.687744,
+     "refPrice": 9.68,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "CPU.AX",
+     "action": "buy",
+     "shares": 13,
+     "price": 51.431112,
+     "refPrice": 51.39,
+     "fee": 6.0,
+     "bucket": "growth"
+    }
+   ]
+  },
+  "stop-35": {
+   "label": "Emergency stop at 35%",
+   "why": "Leaves almost everything to the monthly check, for the opposite reason: fewer sales on ordinary dips.",
+   "settings": {
+    "picks": 5,
+    "keep": 10,
+    "stop_pct": 35.0
+   },
+   "state": {
+    "cash": 2621.878019488288,
+    "startingCash": 10000.0,
+    "positions": {
+     "STO.AX": {
+      "shares": 72,
+      "avgCost": 9.77107733333333,
+      "lastPrice": 9.68,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 6.292
+      }
+     },
+     "CPU.AX": {
+      "shares": 13,
+      "avgCost": 51.892650461538466,
+      "lastPrice": 51.39,
+      "bucket": "growth",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 33.4035
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "STO.AX",
+      "CPU.AX",
+      "QBE.AX",
+      "WDS.AX",
+      "BHP.AX"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "STW.AX",
+     "shares": 73.415158,
+     "avgCost": 81.72699099158395,
+     "lastPrice": 81.58
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STW.AX",
+     "action": "buy",
+     "shares": 73.415158,
+     "price": 81.645264,
+     "refPrice": 81.58,
+     "fee": 6.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STO.AX",
+     "action": "buy",
+     "shares": 72,
+     "price": 9.687744,
+     "refPrice": 9.68,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "CPU.AX",
+     "action": "buy",
+     "shares": 13,
+     "price": 51.431112,
+     "refPrice": 51.39,
+     "fee": 6.0,
+     "bucket": "growth"
+    }
+   ]
+  },
+  "keep-5": {
+   "label": "Sells anything outside the top 5",
+   "why": "Always holds the current five strongest instead of waiting for a share to leave the top 10. Fresher picks, more trading costs.",
+   "settings": {
+    "picks": 5,
+    "keep": 5,
+    "stop_pct": 25.0
+   },
+   "state": {
+    "cash": 2621.878019488288,
+    "startingCash": 10000.0,
+    "positions": {
+     "STO.AX": {
+      "shares": 72,
+      "avgCost": 9.77107733333333,
+      "lastPrice": 9.68,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 7.26
+      }
+     },
+     "CPU.AX": {
+      "shares": 13,
+      "avgCost": 51.892650461538466,
+      "lastPrice": 51.39,
+      "bucket": "growth",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 38.5425
+      }
+     }
+    },
+    "strength": {
+     "month": "2026-12",
+     "picks": [
+      "STO.AX",
+      "CPU.AX",
+      "QBE.AX",
+      "WDS.AX",
+      "BHP.AX"
+     ],
+     "sells": [],
+     "vetoes": {},
+     "stopped": {}
+    },
+    "anchor": {
+     "ticker": "STW.AX",
+     "shares": 73.415158,
+     "avgCost": 81.72699099158395,
+     "lastPrice": 81.58
+    }
+   },
+   "trades": [
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STW.AX",
+     "action": "buy",
+     "shares": 73.415158,
+     "price": 81.645264,
+     "refPrice": 81.58,
+     "fee": 6.0,
+     "bucket": "anchor"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "STO.AX",
+     "action": "buy",
+     "shares": 72,
+     "price": 9.687744,
+     "refPrice": 9.68,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T00:11:23Z",
+     "ticker": "CPU.AX",
+     "action": "buy",
+     "shares": 13,
+     "price": 51.431112,
+     "refPrice": 51.39,
+     "fee": 6.0,
+     "bucket": "growth"
+    }
+   ]
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-29",
+   "index": 81.58,
+   "main": 9976.12,
+   "versions": {
+    "control": 9976.12,
+    "picks-3": 9975.37,
+    "picks-8": 9976.53,
+    "stop-20": 9976.12,
+    "stop-35": 9976.12,
+    "keep-5": 9976.12
+   }
+  }
+ ],
+ "errors": []
+}
