@@ -2,12 +2,12 @@
  "markets": {
   "us": {
    "prices": {
-    "AMD": 484.13,
-    "XLE": 62.3,
-    "KO": 94.86,
-    "XOM": 161.4,
-    "AAPL": 343.76,
-    "SPY": 738.58
+    "AMD": 475.925,
+    "XLE": 63.03,
+    "KO": 94.705,
+    "XOM": 163.1,
+    "AAPL": 343.595,
+    "SPY": 735.49
    },
    "benchmark": "SPY"
   },
@@ -23,10 +23,10 @@
   },
   "crypto": {
    "prices": {
-    "BTC-USD": 48254.45
+    "BTC-USD": 47855.17
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-12-29T11:41:27Z"
+ "updatedAt": "2026-12-29T19:10:14Z"
 }
