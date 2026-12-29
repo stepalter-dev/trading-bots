@@ -15,13 +15,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 2621.878019488288,
+    "cash": 1273.1645034882881,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.68,
+      "lastPrice": 9.63,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -32,12 +32,34 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.39,
+      "lastPrice": 51.22,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 38.5425
+      }
+     },
+     "QBE.AX": {
+      "shares": 23,
+      "avgCost": 29.49924156521739,
+      "lastPrice": 29.215,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 21.91125
+      }
+     },
+     "WDS.AX": {
+      "shares": 20,
+      "avgCost": 33.511548,
+      "lastPrice": 33.185,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 24.88875
       }
      }
     },
@@ -58,7 +80,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.58
+     "lastPrice": 81.48
     }
    },
    "trades": [
@@ -91,6 +113,26 @@
      "refPrice": 51.39,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "QBE.AX",
+     "action": "buy",
+     "shares": 23,
+     "price": 29.238372,
+     "refPrice": 29.215,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "WDS.AX",
+     "action": "buy",
+     "shares": 20,
+     "price": 33.211548,
+     "refPrice": 33.185,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   },
@@ -103,13 +145,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 1693.986299488288,
+    "cash": 547.6897914882882,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 120,
       "avgCost": 9.737743999999998,
-      "lastPrice": 9.68,
+      "lastPrice": 9.63,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -120,12 +162,23 @@
      "CPU.AX": {
       "shares": 22,
       "avgCost": 51.703839272727265,
-      "lastPrice": 51.39,
+      "lastPrice": 51.22,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 38.5425
+      }
+     },
+     "QBE.AX": {
+      "shares": 39,
+      "avgCost": 29.39221815384615,
+      "lastPrice": 29.215,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 21.91125
       }
      }
     },
@@ -144,7 +197,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.58
+     "lastPrice": 81.48
     }
    },
    "trades": [
@@ -177,6 +230,16 @@
      "refPrice": 51.39,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "QBE.AX",
+     "action": "buy",
+     "shares": 39,
+     "price": 29.238372,
+     "refPrice": 29.215,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   },
@@ -189,13 +252,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 3140.602667488288,
+    "cash": 2287.5153354882877,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 45,
       "avgCost": 9.821077333333333,
-      "lastPrice": 9.68,
+      "lastPrice": 9.63,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -206,12 +269,34 @@
      "CPU.AX": {
       "shares": 8,
       "avgCost": 52.181112,
-      "lastPrice": 51.39,
+      "lastPrice": 51.22,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 38.5425
+      }
+     },
+     "QBE.AX": {
+      "shares": 14,
+      "avgCost": 29.666943428571425,
+      "lastPrice": 29.215,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 21.91125
+      }
+     },
+     "WDS.AX": {
+      "shares": 13,
+      "avgCost": 33.67308646153846,
+      "lastPrice": 33.185,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 24.88875
       }
      }
     },
@@ -235,7 +320,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.58
+     "lastPrice": 81.48
     }
    },
    "trades": [
@@ -268,6 +353,26 @@
      "refPrice": 51.39,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "QBE.AX",
+     "action": "buy",
+     "shares": 14,
+     "price": 29.238372,
+     "refPrice": 29.215,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "WDS.AX",
+     "action": "buy",
+     "shares": 13,
+     "price": 33.211548,
+     "refPrice": 33.185,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   },
@@ -280,13 +385,13 @@
     "stop_pct": 20.0
    },
    "state": {
-    "cash": 2621.878019488288,
+    "cash": 1273.1645034882881,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.68,
+      "lastPrice": 9.63,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -297,12 +402,34 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.39,
+      "lastPrice": 51.22,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 41.112
+      }
+     },
+     "QBE.AX": {
+      "shares": 23,
+      "avgCost": 29.49924156521739,
+      "lastPrice": 29.215,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 23.372
+      }
+     },
+     "WDS.AX": {
+      "shares": 20,
+      "avgCost": 33.511548,
+      "lastPrice": 33.185,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 26.548
       }
      }
     },
@@ -323,7 +450,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.58
+     "lastPrice": 81.48
     }
    },
    "trades": [
@@ -356,6 +483,26 @@
      "refPrice": 51.39,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "QBE.AX",
+     "action": "buy",
+     "shares": 23,
+     "price": 29.238372,
+     "refPrice": 29.215,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "WDS.AX",
+     "action": "buy",
+     "shares": 20,
+     "price": 33.211548,
+     "refPrice": 33.185,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   },
@@ -368,13 +515,13 @@
     "stop_pct": 35.0
    },
    "state": {
-    "cash": 2621.878019488288,
+    "cash": 1273.1645034882881,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.68,
+      "lastPrice": 9.63,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -385,12 +532,34 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.39,
+      "lastPrice": 51.22,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 33.4035
+      }
+     },
+     "QBE.AX": {
+      "shares": 23,
+      "avgCost": 29.49924156521739,
+      "lastPrice": 29.215,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 18.98975
+      }
+     },
+     "WDS.AX": {
+      "shares": 20,
+      "avgCost": 33.511548,
+      "lastPrice": 33.185,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 21.57025
       }
      }
     },
@@ -411,7 +580,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.58
+     "lastPrice": 81.48
     }
    },
    "trades": [
@@ -444,6 +613,26 @@
      "refPrice": 51.39,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "QBE.AX",
+     "action": "buy",
+     "shares": 23,
+     "price": 29.238372,
+     "refPrice": 29.215,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "WDS.AX",
+     "action": "buy",
+     "shares": 20,
+     "price": 33.211548,
+     "refPrice": 33.185,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   },
@@ -456,13 +645,13 @@
     "stop_pct": 25.0
    },
    "state": {
-    "cash": 2621.878019488288,
+    "cash": 1273.1645034882881,
     "startingCash": 10000.0,
     "positions": {
      "STO.AX": {
       "shares": 72,
       "avgCost": 9.77107733333333,
-      "lastPrice": 9.68,
+      "lastPrice": 9.63,
       "bucket": "core",
       "openedDate": "2026-12-29",
       "plan": {
@@ -473,12 +662,34 @@
      "CPU.AX": {
       "shares": 13,
       "avgCost": 51.892650461538466,
-      "lastPrice": 51.39,
+      "lastPrice": 51.22,
       "bucket": "growth",
       "openedDate": "2026-12-29",
       "plan": {
        "kind": "strength",
        "stop": 38.5425
+      }
+     },
+     "QBE.AX": {
+      "shares": 23,
+      "avgCost": 29.49924156521739,
+      "lastPrice": 29.215,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 21.91125
+      }
+     },
+     "WDS.AX": {
+      "shares": 20,
+      "avgCost": 33.511548,
+      "lastPrice": 33.185,
+      "bucket": "core",
+      "openedDate": "2026-12-29",
+      "plan": {
+       "kind": "strength",
+       "stop": 24.88875
       }
      }
     },
@@ -499,7 +710,7 @@
      "ticker": "STW.AX",
      "shares": 73.415158,
      "avgCost": 81.72699099158395,
-     "lastPrice": 81.58
+     "lastPrice": 81.48
     }
    },
    "trades": [
@@ -532,6 +743,26 @@
      "refPrice": 51.39,
      "fee": 6.0,
      "bucket": "growth"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "QBE.AX",
+     "action": "buy",
+     "shares": 23,
+     "price": 29.238372,
+     "refPrice": 29.215,
+     "fee": 6.0,
+     "bucket": "core"
+    },
+    {
+     "date": "2026-12-29T01:11:06Z",
+     "ticker": "WDS.AX",
+     "action": "buy",
+     "shares": 20,
+     "price": 33.211548,
+     "refPrice": 33.185,
+     "fee": 6.0,
+     "bucket": "core"
     }
    ]
   }
@@ -539,15 +770,15 @@
  "history": [
   {
    "date": "2026-12-29",
-   "index": 81.58,
-   "main": 9976.12,
+   "index": 81.48,
+   "main": 9949.9,
    "versions": {
-    "control": 9976.12,
-    "picks-3": 9975.37,
-    "picks-8": 9976.53,
-    "stop-20": 9976.12,
-    "stop-35": 9976.12,
-    "keep-5": 9976.12
+    "control": 9949.9,
+    "picks-3": 9951.38,
+    "picks-8": 9952.91,
+    "stop-20": 9949.9,
+    "stop-35": 9949.9,
+    "keep-5": 9949.9
    }
   }
  ],
