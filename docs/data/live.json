@@ -13,20 +13,20 @@
   },
   "asx": {
    "prices": {
-    "STO.AX": 9.74,
-    "CPU.AX": 51.6,
-    "QBE.AX": 29.54,
-    "WDS.AX": 33.73,
-    "STW.AX": 80.65
+    "STO.AX": 9.78,
+    "CPU.AX": 51.83,
+    "QBE.AX": 29.66,
+    "WDS.AX": 33.98,
+    "STW.AX": 80.79
    },
    "benchmark": "STW.AX"
   },
   "crypto": {
    "prices": {
-    "BTC-USD": 48057.46
+    "BTC-USD": 48514.65
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-12-30T00:36:44Z"
+ "updatedAt": "2026-12-30T07:19:04Z"
 }
