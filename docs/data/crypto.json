@@ -6,7 +6,7 @@
   "freshStart": "2026-12-25",
   "dataFeedFailures": 0,
   "dataFeedAlert": null,
-  "lastRunNotes": "This slice follows a fixed BTC/cash trend rule with no discretionary choices, so per the briefing no research or vetoes are needed this round. No positions are currently held and there are no closed trades to review yet.",
+  "lastRunNotes": "This slice follows a fixed trend rule on Bitcoin only, so there is no discretionary decision to make here. No open positions and no closed trades yet, so there is nothing to veto or review.",
   "strength": {
    "month": "2026-12",
    "picks": [],
@@ -18,9 +18,9 @@
    "ticker": "BTC-USD",
    "shares": 0.039363,
    "avgCost": 49674.885511645705,
-   "lastPrice": 48755.42
+   "lastPrice": 48357.98
   },
-  "lastUpdated": "2026-12-30T14:11:02Z"
+  "lastUpdated": "2026-12-30T20:10:49Z"
  },
  "nav_history": [
   {
@@ -80,11 +80,11 @@
   },
   {
    "date": "2026-12-30",
-   "nav": 6481.81,
+   "nav": 6466.16,
    "cash": 4562.65,
-   "positionsValue": 1919.16,
-   "benchmarkNav": 6420.39,
-   "benchmarkClose": 48755.42,
+   "positionsValue": 1903.52,
+   "benchmarkNav": 6368.05,
+   "benchmarkClose": 48357.98,
    "growthValue": 0.0,
    "coreValue": 0.0,
    "daytradeValue": 0.0
@@ -466,7 +466,7 @@
   },
   {
    "date": "2026-12-30",
-   "rank": 66
+   "rank": 70
   }
  ]
 }
