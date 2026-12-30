@@ -2,31 +2,31 @@
  "markets": {
   "us": {
    "prices": {
-    "AMD": 475.925,
-    "XLE": 63.03,
-    "KO": 94.705,
-    "XOM": 163.1,
-    "AAPL": 343.595,
-    "SPY": 735.49
+    "AMD": 476.95,
+    "XLE": 63.11,
+    "KO": 94.7,
+    "XOM": 162.84,
+    "AAPL": 343.4,
+    "SPY": 736.27
    },
    "benchmark": "SPY"
   },
   "asx": {
    "prices": {
-    "STO.AX": 9.67,
-    "CPU.AX": 51.32,
-    "QBE.AX": 29.37,
-    "WDS.AX": 33.37,
-    "STW.AX": 81.35
+    "STO.AX": 9.74,
+    "CPU.AX": 51.6,
+    "QBE.AX": 29.54,
+    "WDS.AX": 33.73,
+    "STW.AX": 80.65
    },
    "benchmark": "STW.AX"
   },
   "crypto": {
    "prices": {
-    "BTC-USD": 47855.17
+    "BTC-USD": 48057.46
    },
    "benchmark": "BTC-USD"
   }
  },
- "updatedAt": "2026-12-29T19:10:14Z"
+ "updatedAt": "2026-12-30T00:36:44Z"
 }
