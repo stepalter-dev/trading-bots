@@ -6,7 +6,7 @@
    "STO.AX": {
     "shares": 72,
     "avgCost": 9.77107733333333,
-    "lastPrice": 9.795,
+    "lastPrice": 9.805,
     "bucket": "core",
     "openedDate": "2026-12-29",
     "plan": {
@@ -17,7 +17,7 @@
    "CPU.AX": {
     "shares": 13,
     "avgCost": 51.892650461538466,
-    "lastPrice": 51.82,
+    "lastPrice": 51.83,
     "bucket": "growth",
     "openedDate": "2026-12-29",
     "plan": {
@@ -28,7 +28,7 @@
    "QBE.AX": {
     "shares": 23,
     "avgCost": 29.49924156521739,
-    "lastPrice": 29.65,
+    "lastPrice": 29.64,
     "bucket": "core",
     "openedDate": "2026-12-29",
     "plan": {
@@ -39,7 +39,7 @@
    "WDS.AX": {
     "shares": 20,
     "avgCost": 33.511548,
-    "lastPrice": 33.895,
+    "lastPrice": 33.92,
     "bucket": "core",
     "openedDate": "2026-12-29",
     "plan": {
@@ -51,7 +51,7 @@
   "freshStart": "2026-12-29",
   "dataFeedFailures": 0,
   "dataFeedAlert": null,
-  "lastRunNotes": "Checked BHP.AX for serious confirmed problems before this month's buy. No trading halt, fraud, insolvency or takeover found; only routine items (an already-settled 2015 dam class action and a CEO transition completed back in July 2026). No reason to hold back the purchase.",
+  "lastRunNotes": "No veto for BHP.AX: the main December news is a US$4.3bn final investment decision on the Vicuna copper project with Lundin Mining, plus routine commodity-driven share moves as iron ore and copper eased. Found no trading halt, fraud, insolvency, or agreed takeover. No open positions are being reviewed since there are no closed trades yet.",
   "strength": {
    "month": "2026-12",
    "picks": [
@@ -69,9 +69,9 @@
    "ticker": "STW.AX",
    "shares": 73.415158,
    "avgCost": 81.72699099158395,
-   "lastPrice": 80.77
+   "lastPrice": 80.78
   },
-  "lastUpdated": "2026-12-30T03:11:16Z"
+  "lastUpdated": "2026-12-30T04:11:14Z"
  },
  "nav_history": [
   {
@@ -87,13 +87,13 @@
   },
   {
    "date": "2026-12-30",
-   "nav": 9941.66,
+   "nav": 9943.51,
    "cash": 1273.16,
-   "positionsValue": 8668.49,
-   "benchmarkNav": 9900.71,
-   "benchmarkClose": 80.77,
-   "growthValue": 673.66,
-   "coreValue": 2065.09,
+   "positionsValue": 8670.35,
+   "benchmarkNav": 9901.94,
+   "benchmarkClose": 80.78,
+   "growthValue": 673.79,
+   "coreValue": 2066.08,
    "daytradeValue": 0.0
   }
  ],
