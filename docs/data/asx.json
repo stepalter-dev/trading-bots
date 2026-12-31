@@ -6,7 +6,7 @@
    "STO.AX": {
     "shares": 72,
     "avgCost": 9.77107733333333,
-    "lastPrice": 9.73,
+    "lastPrice": 9.72,
     "bucket": "core",
     "openedDate": "2026-12-29",
     "plan": {
@@ -17,7 +17,7 @@
    "CPU.AX": {
     "shares": 13,
     "avgCost": 51.892650461538466,
-    "lastPrice": 51.78,
+    "lastPrice": 51.31,
     "bucket": "growth",
     "openedDate": "2026-12-29",
     "plan": {
@@ -28,7 +28,7 @@
    "QBE.AX": {
     "shares": 23,
     "avgCost": 29.49924156521739,
-    "lastPrice": 29.52,
+    "lastPrice": 29.2,
     "bucket": "core",
     "openedDate": "2026-12-29",
     "plan": {
@@ -39,7 +39,7 @@
    "WDS.AX": {
     "shares": 20,
     "avgCost": 33.511548,
-    "lastPrice": 33.64,
+    "lastPrice": 33.71,
     "bucket": "core",
     "openedDate": "2026-12-29",
     "plan": {
@@ -51,7 +51,7 @@
   "freshStart": "2026-12-29",
   "dataFeedFailures": 0,
   "dataFeedAlert": null,
-  "lastRunNotes": "BHP.AX news this period is routine: approval of the Vicuna Stage 1 copper project investment and a quarterly report showing lower copper output due to ore grades, with no production guidance change. No fraud, insolvency, trading halt, or takeover found, and social sentiment is broadly positive. No reason to hold back the buy.",
+  "lastRunNotes": "BHP's main December 2026 news is the approved Vicuna Stage 1 copper-gold project FID (US$4.3B BHP share) in Argentina, a normal growth investment, not a risk flag. No fraud, insolvency, trading halt, or agreed takeover news found; prior Anglo American takeover talk ended over a year ago with no live deal. Reddit/market sentiment is mixed-to-neutral with no red flags.",
   "strength": {
    "month": "2026-12",
    "picks": [
@@ -69,9 +69,9 @@
    "ticker": "STW.AX",
    "shares": 73.415158,
    "avgCost": 81.72699099158395,
-   "lastPrice": 80.18
+   "lastPrice": 80.04
   },
-  "lastUpdated": "2026-12-31T01:11:29Z"
+  "lastUpdated": "2026-12-31T03:11:23Z"
  },
  "nav_history": [
   {
@@ -98,13 +98,13 @@
   },
   {
    "date": "2026-12-31",
-   "nav": 9885.05,
+   "nav": 9861.98,
    "cash": 1273.16,
-   "positionsValue": 8611.89,
-   "benchmarkNav": 9828.39,
-   "benchmarkClose": 80.18,
-   "growthValue": 673.14,
-   "coreValue": 2052.32,
+   "positionsValue": 8588.82,
+   "benchmarkNav": 9811.23,
+   "benchmarkClose": 80.04,
+   "growthValue": 667.03,
+   "coreValue": 2045.64,
    "daytradeValue": 0.0
   }
  ],
