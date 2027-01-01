@@ -16,35 +16,35 @@
      "UNI7083-USD": {
       "shares": 83.956978,
       "avgCost": 4.656214732150447,
-      "lastPrice": 4.8123,
+      "lastPrice": 4.8868,
       "bucket": "growth",
       "openedDate": "2026-12-27"
      },
      "ETH-USD": {
       "shares": 0.242982,
       "avgCost": 1609.3171001814126,
-      "lastPrice": 1598.89,
+      "lastPrice": 1616.85,
       "bucket": "core",
       "openedDate": "2026-12-27"
      },
      "NEAR-USD": {
       "shares": 158.154142,
       "avgCost": 2.3176192595747542,
-      "lastPrice": 2.5898,
+      "lastPrice": 2.6951,
       "bucket": "growth",
       "openedDate": "2026-12-30"
      },
      "BTC-USD": {
       "shares": 0.007257,
       "avgCost": 51033.15114781865,
-      "lastPrice": 49332.48,
+      "lastPrice": 49363.65,
       "bucket": "core",
       "openedDate": "2026-12-31"
      },
      "ATOM-USD": {
       "shares": 371.890048,
       "avgCost": 0.9563329340986806,
-      "lastPrice": 0.9619,
+      "lastPrice": 0.9648,
       "bucket": "growth",
       "openedDate": "2027-01-01"
      }
@@ -89,248 +89,248 @@
       "down-week/5/hold": -0.005619864516718522
      },
      "days": 724,
-     "learnedFrom": 101228,
+     "learnedFrom": 101243,
      "pastDays": 719,
      "using": "up-week/5/hold",
      "today": {
-      "up-today/1/swap": 0.002246841727882819,
-      "up-today/1/hold": 0.002246918623229244,
-      "up-today/3/swap": -0.010256538201333092,
-      "up-today/3/hold": -0.005310713163058048,
-      "up-today/5/swap": -0.006555316748905673,
-      "up-today/5/hold": -0.006555004327416725,
-      "down-today/1/swap": 0.0036597771468869426,
-      "down-today/1/hold": 0.01085981479039334,
-      "down-today/3/swap": -0.0028385534126497422,
-      "down-today/3/hold": 0.0005117918918493228,
-      "down-today/5/swap": 0.0034335931564976273,
-      "down-today/5/hold": -0.001799594426434327,
-      "up-hours/1/swap": -0.03508575866065753,
-      "up-hours/1/hold": -0.007528110985927872,
-      "up-hours/3/swap": -0.02714902735865553,
-      "up-hours/3/hold": -0.0023542369489615907,
-      "up-hours/5/swap": -0.02427212371903795,
-      "up-hours/5/hold": 0.0049380287248642785,
-      "down-hours/1/swap": -0.017739343704262202,
-      "down-hours/1/hold": -0.0041991710011370816,
-      "down-hours/3/swap": 0.001363018406200249,
-      "down-hours/3/hold": 0.001782501718969889,
-      "down-hours/5/swap": -0.005762919687645872,
-      "down-hours/5/hold": 0.002449832167096896,
-      "up-week/1/swap": 0.03472583570712717,
-      "up-week/1/hold": 0.03472583570712717,
-      "up-week/3/swap": 0.008025583502629972,
-      "up-week/3/hold": 0.01191156174192143,
-      "up-week/5/swap": 0.0038385441764345433,
-      "up-week/5/hold": 0.0075630770103945,
-      "down-week/1/swap": -0.0041991710011370816,
-      "down-week/1/hold": 0.0030007897470228917,
-      "down-week/3/swap": 0.002243412748307295,
-      "down-week/3/hold": 0.004643460054823301,
-      "down-week/5/swap": 0.0013353486981173552,
-      "down-week/5/hold": -0.0015445935693740257
+      "up-today/1/swap": 0.042906352114785336,
+      "up-today/1/hold": 0.005261785033459099,
+      "up-today/3/swap": 0.00954715681713161,
+      "up-today/3/hold": 0.0003684775765164473,
+      "up-today/5/swap": 0.01755293018179502,
+      "up-today/5/hold": -0.0005760084782483587,
+      "down-today/1/swap": 0.005947262828063723,
+      "down-today/1/hold": 0.03379645701637558,
+      "down-today/3/swap": 0.0052669289417234515,
+      "down-today/3/hold": 0.01945984751911268,
+      "down-today/5/swap": 0.009097226546401448,
+      "down-today/5/hold": 0.015166691591814926,
+      "up-hours/1/swap": 0.0055737517262449895,
+      "up-hours/1/hold": 0.011710834592303487,
+      "up-hours/3/swap": 0.003548795244802221,
+      "up-hours/3/hold": 0.01970209221550861,
+      "up-hours/5/swap": -0.00016387678833725558,
+      "up-hours/5/hold": 0.028931805479902276,
+      "down-hours/1/swap": -0.015451858023085421,
+      "down-hours/1/hold": 0.008363855392485641,
+      "down-hours/3/swap": 0.0017788357896004886,
+      "down-hours/3/hold": 0.008098427531265082,
+      "down-hours/5/swap": -0.0028744569282078787,
+      "down-hours/5/hold": 0.00868458995157156,
+      "up-week/1/swap": 0.07538534609402969,
+      "up-week/1/hold": 0.07538534609402969,
+      "up-week/3/swap": 0.025344118730274326,
+      "up-week/3/hold": 0.034369383738719415,
+      "up-week/5/swap": 0.023615673696057004,
+      "up-week/5/hold": 0.021767110541192566,
+      "down-week/1/swap": 0.001163818679577074,
+      "down-week/1/hold": 0.015563816140645614,
+      "down-week/3/swap": 0.01250970155461827,
+      "down-week/3/hold": 0.012968242617440376,
+      "down-week/5/swap": 0.011912995074961996,
+      "down-week/5/hold": 0.009033052807470614
      },
      "held": {
       "up-today/1/swap": {
-       "NEAR-USD": 2.5898
+       "NEAR-USD": 2.6951
       },
       "up-today/1/hold": {
-       "ATOM-USD": 0.9619
+       "ATOM-USD": 0.9648
       },
       "up-today/3/swap": {
-       "NEAR-USD": 2.5898,
-       "DOT-USD": 0.5319,
-       "ATOM-USD": 0.9619
+       "NEAR-USD": 2.6951,
+       "ADA-USD": 0.13027,
+       "DOT-USD": 0.5441
       },
       "up-today/3/hold": {
-       "ATOM-USD": 0.9619,
-       "ETH-USD": 1598.89,
-       "BNB-USD": 462.38
+       "ATOM-USD": 0.9648,
+       "ETH-USD": 1616.85,
+       "BNB-USD": 463.67
       },
       "up-today/5/swap": {
-       "NEAR-USD": 2.5898,
-       "DOT-USD": 0.5319,
-       "ATOM-USD": 0.9619,
-       "ADA-USD": 0.12578,
-       "AVAX-USD": 5.544
+       "NEAR-USD": 2.6951,
+       "ADA-USD": 0.13027,
+       "DOT-USD": 0.5441,
+       "AVAX-USD": 5.685,
+       "LINK-USD": 7.572
       },
       "up-today/5/hold": {
-       "ATOM-USD": 0.9619,
-       "ETH-USD": 1598.89,
-       "BNB-USD": 462.38,
-       "TRX-USD": 0.28590593,
-       "LTC-USD": 39.631
+       "ATOM-USD": 0.9648,
+       "ETH-USD": 1616.85,
+       "BNB-USD": 463.67,
+       "TRX-USD": 0.2868694,
+       "LTC-USD": 40.007
       },
       "down-today/1/swap": {
-       "LTC-USD": 39.631
+       "BTC-USD": 49363.65
       },
       "down-today/1/hold": {
-       "DOT-USD": 0.5319
+       "DOT-USD": 0.5441
       },
       "down-today/3/swap": {
-       "LTC-USD": 39.631,
-       "AAVE-USD": 94.08,
-       "BNB-USD": 462.38
+       "BTC-USD": 49363.65,
+       "LTC-USD": 40.007,
+       "BNB-USD": 463.67
       },
       "down-today/3/hold": {
-       "DOT-USD": 0.5319,
-       "LINK-USD": 7.435,
-       "UNI7083-USD": 4.8123
+       "DOT-USD": 0.5441,
+       "LINK-USD": 7.572,
+       "UNI7083-USD": 4.8868
       },
       "down-today/5/swap": {
-       "LTC-USD": 39.631,
-       "AAVE-USD": 94.08,
-       "BNB-USD": 462.38,
-       "TRX-USD": 0.28590593,
-       "BTC-USD": 49332.48
+       "BTC-USD": 49363.65,
+       "LTC-USD": 40.007,
+       "BNB-USD": 463.67,
+       "TRX-USD": 0.2868694,
+       "BCH-USD": 184.67
       },
       "down-today/5/hold": {
-       "DOT-USD": 0.5319,
-       "LINK-USD": 7.435,
-       "UNI7083-USD": 4.8123,
-       "XRP-USD": 0.743,
-       "AAVE-USD": 94.08
+       "DOT-USD": 0.5441,
+       "LINK-USD": 7.572,
+       "UNI7083-USD": 4.8868,
+       "XRP-USD": 0.7495,
+       "AAVE-USD": 95.89
       },
       "up-hours/1/swap": {
-       "NEAR-USD": 2.5898
+       "NEAR-USD": 2.6951
       },
       "up-hours/1/hold": {
-       "AAVE-USD": 94.08
+       "AAVE-USD": 95.89
       },
       "up-hours/3/swap": {
-       "NEAR-USD": 2.5898,
-       "DOT-USD": 0.5319,
-       "ADA-USD": 0.12578
+       "NEAR-USD": 2.6951,
+       "ADA-USD": 0.13027,
+       "AVAX-USD": 5.685
       },
       "up-hours/3/hold": {
-       "AAVE-USD": 94.08,
-       "ETH-USD": 1598.89,
-       "ADA-USD": 0.12578
+       "AAVE-USD": 95.89,
+       "ETH-USD": 1616.85,
+       "ADA-USD": 0.13027
       },
       "up-hours/5/swap": {
-       "NEAR-USD": 2.5898,
-       "DOT-USD": 0.5319,
-       "ADA-USD": 0.12578,
-       "AVAX-USD": 5.544,
-       "ATOM-USD": 0.9619
+       "NEAR-USD": 2.6951,
+       "ADA-USD": 0.13027,
+       "AVAX-USD": 5.685,
+       "DOT-USD": 0.5441,
+       "AAVE-USD": 95.89
       },
       "up-hours/5/hold": {
-       "AAVE-USD": 94.08,
-       "ETH-USD": 1598.89,
-       "ADA-USD": 0.12578,
-       "SOL-USD": 60.12,
-       "NEAR-USD": 2.5898
+       "AAVE-USD": 95.89,
+       "ETH-USD": 1616.85,
+       "ADA-USD": 0.13027,
+       "SOL-USD": 60.91,
+       "NEAR-USD": 2.6951
       },
       "down-hours/1/swap": {
-       "LTC-USD": 39.631
+       "BTC-USD": 49363.65
       },
       "down-hours/1/hold": {
-       "XLM-USD": 0.106503
+       "XLM-USD": 0.107841
       },
       "down-hours/3/swap": {
-       "LTC-USD": 39.631,
-       "BNB-USD": 462.38,
-       "TRX-USD": 0.28590593
+       "BTC-USD": 49363.65,
+       "BNB-USD": 463.67,
+       "ATOM-USD": 0.9648
       },
       "down-hours/3/hold": {
-       "XLM-USD": 0.106503,
-       "ATOM-USD": 0.9619,
-       "TRX-USD": 0.28590593
+       "XLM-USD": 0.107841,
+       "ATOM-USD": 0.9648,
+       "TRX-USD": 0.2868694
       },
       "down-hours/5/swap": {
-       "LTC-USD": 39.631,
-       "BNB-USD": 462.38,
-       "TRX-USD": 0.28590593,
-       "BTC-USD": 49332.48,
-       "XLM-USD": 0.106503
+       "BTC-USD": 49363.65,
+       "BNB-USD": 463.67,
+       "ATOM-USD": 0.9648,
+       "TRX-USD": 0.2868694,
+       "BCH-USD": 184.67
       },
       "down-hours/5/hold": {
-       "XLM-USD": 0.106503,
-       "ATOM-USD": 0.9619,
-       "TRX-USD": 0.28590593,
-       "BCH-USD": 184.03,
-       "XRP-USD": 0.743
+       "XLM-USD": 0.107841,
+       "ATOM-USD": 0.9648,
+       "TRX-USD": 0.2868694,
+       "BCH-USD": 184.67,
+       "XRP-USD": 0.7495
       },
       "up-week/1/swap": {
-       "NEAR-USD": 2.5898
+       "NEAR-USD": 2.6951
       },
       "up-week/1/hold": {
-       "NEAR-USD": 2.5898
+       "NEAR-USD": 2.6951
       },
       "up-week/3/swap": {
-       "NEAR-USD": 2.5898,
-       "UNI7083-USD": 4.8123,
-       "ATOM-USD": 0.9619
+       "NEAR-USD": 2.6951,
+       "UNI7083-USD": 4.8868,
+       "ADA-USD": 0.13027
       },
       "up-week/3/hold": {
-       "NEAR-USD": 2.5898,
-       "UNI7083-USD": 4.8123,
-       "ETH-USD": 1598.89
+       "NEAR-USD": 2.6951,
+       "UNI7083-USD": 4.8868,
+       "ETH-USD": 1616.85
       },
       "up-week/5/swap": {
-       "NEAR-USD": 2.5898,
-       "UNI7083-USD": 4.8123,
-       "ATOM-USD": 0.9619,
-       "ADA-USD": 0.12578,
-       "ETH-USD": 1598.89
+       "NEAR-USD": 2.6951,
+       "UNI7083-USD": 4.8868,
+       "ADA-USD": 0.13027,
+       "ATOM-USD": 0.9648,
+       "DOT-USD": 0.5441
       },
       "up-week/5/hold": {
-       "NEAR-USD": 2.5898,
-       "UNI7083-USD": 4.8123,
-       "ETH-USD": 1598.89,
-       "ATOM-USD": 0.9619,
-       "BTC-USD": 49332.48
+       "NEAR-USD": 2.6951,
+       "UNI7083-USD": 4.8868,
+       "ETH-USD": 1616.85,
+       "ATOM-USD": 0.9648,
+       "BTC-USD": 49363.65
       },
       "down-week/1/swap": {
-       "XLM-USD": 0.106503
+       "XRP-USD": 0.7495
       },
       "down-week/1/hold": {
-       "XLM-USD": 0.106503
+       "XLM-USD": 0.107841
       },
       "down-week/3/swap": {
-       "XLM-USD": 0.106503,
-       "XRP-USD": 0.743,
-       "LTC-USD": 39.631
+       "XRP-USD": 0.7495,
+       "XLM-USD": 0.107841,
+       "LTC-USD": 40.007
       },
       "down-week/3/hold": {
-       "XLM-USD": 0.106503,
-       "XRP-USD": 0.743,
-       "DOGE-USD": 0.04641
+       "XLM-USD": 0.107841,
+       "XRP-USD": 0.7495,
+       "DOGE-USD": 0.04658
       },
       "down-week/5/swap": {
-       "XLM-USD": 0.106503,
-       "XRP-USD": 0.743,
-       "LTC-USD": 39.631,
-       "LINK-USD": 7.435,
-       "DOGE-USD": 0.04641
+       "XRP-USD": 0.7495,
+       "XLM-USD": 0.107841,
+       "LTC-USD": 40.007,
+       "DOGE-USD": 0.04658,
+       "LINK-USD": 7.572
       },
       "down-week/5/hold": {
-       "XLM-USD": 0.106503,
-       "XRP-USD": 0.743,
-       "DOGE-USD": 0.04641,
-       "LINK-USD": 7.435,
-       "LTC-USD": 39.631
+       "XLM-USD": 0.107841,
+       "XRP-USD": 0.7495,
+       "DOGE-USD": 0.04658,
+       "LINK-USD": 7.572,
+       "LTC-USD": 40.007
       }
      },
      "last": {
-      "SOL-USD": 60.12,
-      "ADA-USD": 0.12578,
-      "AVAX-USD": 5.544,
-      "LINK-USD": 7.435,
-      "DOGE-USD": 0.04641,
-      "DOT-USD": 0.5319,
-      "ATOM-USD": 0.9619,
-      "NEAR-USD": 2.5898,
-      "UNI7083-USD": 4.8123,
-      "AAVE-USD": 94.08,
-      "BTC-USD": 49332.48,
-      "ETH-USD": 1598.89,
-      "BNB-USD": 462.38,
-      "XRP-USD": 0.743,
-      "LTC-USD": 39.631,
-      "BCH-USD": 184.03,
-      "TRX-USD": 0.28590593,
-      "XLM-USD": 0.106503
+      "SOL-USD": 60.91,
+      "ADA-USD": 0.13027,
+      "AVAX-USD": 5.685,
+      "LINK-USD": 7.572,
+      "DOGE-USD": 0.04658,
+      "DOT-USD": 0.5441,
+      "ATOM-USD": 0.9648,
+      "NEAR-USD": 2.6951,
+      "UNI7083-USD": 4.8868,
+      "AAVE-USD": 95.89,
+      "BTC-USD": 49363.65,
+      "ETH-USD": 1616.85,
+      "BNB-USD": 463.67,
+      "XRP-USD": 0.7495,
+      "LTC-USD": 40.007,
+      "BCH-USD": 184.67,
+      "TRX-USD": 0.2868694,
+      "XLM-USD": 0.107841
      },
      "day": "2027-01-01",
      "diary": [
@@ -600,7 +600,7 @@
     ],
     "days": 724,
     "pastDays": 719,
-    "learnedFrom": 101228,
+    "learnedFrom": 101243,
     "diary": [
      {
       "date": "2026-12-27",
@@ -696,12 +696,12 @@
   },
   {
    "date": "2027-01-01",
-   "index": 49332.48,
-   "main": 6504.52,
-   "daytrader": 1917.99,
+   "index": 49363.65,
+   "main": 6505.75,
+   "daytrader": 1946.56,
    "cautious": 6518.0
   }
  ],
  "errors": [],
- "lastUpdated": "2027-01-01T08:10:47Z"
+ "lastUpdated": "2027-01-01T14:10:52Z"
 }
